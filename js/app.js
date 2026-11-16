@@ -423,7 +423,6 @@ async function viewProgress() {
   const here = location.hash;
   // grades and feedback this student has not seen yet: marked NEW on this visit (then they count as seen)
   let fresh = new Set(newGrades(store.get(`dal3_cfg_${uid()}`)).map((x) => `${x.tag}|${x.act}`));
-  const openDays = store.get(`dal3_progdays_${uid()}`, null);           // days the student opened or closed by hand
   let shown = store.get(ck);
   if (shown) draw(shown);
   else body.replaceChildren(el("p", { class: "muted" }, "Loading your progress…"));
@@ -499,29 +498,53 @@ async function viewProgress() {
       return { kind: "closed", text: "", note: "Not open yet" };
     };
 
-    // ---- 1. summary: activities done, score on graded work, waiting, last active
-    let gotPts = 0, gradedMax = 0, done = 0, waiting = 0, last = 0;
+    // ---- 1. totals: activities done, graded, waiting, score on graded work, last active
+    let gotPts = 0, gradedMax = 0, done = 0, waiting = 0, gradedN = 0, last = 0;
     for (const s of Object.values(latest)) {
       const q = pointsOf(s);
-      if (q.graded) { gotPts += q.pts; gradedMax += q.max; } else waiting++;
+      if (q.graded) { gotPts += q.pts; gradedMax += q.max; gradedN++; } else waiting++;
       done++;
     }
     for (const s of subs) last = Math.max(last, t(s.ts));
     for (const l of p.live) last = Math.max(last, t(l.updated));
     const totalItems = days.reduce((n, d) => n + d.activities.length + 1, 0);
     const pct = gradedMax ? Math.round(100 * gotPts / gradedMax) : null;
-    const summary = el("div", { class: "psum" },
-      el("div", { class: "psum-main" },
-        el("div", { class: "k" }, "Activities and quizzes done"),
-        el("div", { class: "v" }, el("b", {}, String(done)), ` of ${totalItems}`),
-        el("div", { class: "pbar", role: "progressbar", "aria-valuemin": 0, "aria-valuemax": totalItems, "aria-valuenow": done },
-          el("span", { style: `width:${Math.round(100 * done / Math.max(1, totalItems))}%` }))),
-      el("div", { class: "psum-stats" },
-        el("div", {}, el("div", { class: "k" }, "Score"), el("div", { class: "v " + (pct == null ? "" : band(pct / 100)) }, pct == null ? "—" : `${pct}%`),
-          el("div", { class: "s" }, gradedMax ? `${round(gotPts)} of ${round(gradedMax)} graded points` : "No graded work yet")),
-        el("div", {}, el("div", { class: "k" }, "Waiting"), el("div", { class: "v" + (waiting ? " wait" : "") }, String(waiting)),
-          el("div", { class: "s" }, waiting ? "for your trainer to grade" : "nothing to grade")),
-        el("div", {}, el("div", { class: "k" }, "Last active"), el("div", { class: "v sm" }, last ? timeAgo(last) : "—"))));
+
+    // Per day: every item's status, plus done / graded / waiting counts and the day's score on graded work.
+    const dayStats = (day) => {
+      const items = itemsOf(day), sts = items.map((it) => statusOf(day, it));
+      let dPts = 0, dMax = 0;
+      for (const x of sts) if (x.s && x.q && x.q.graded) { dPts += x.q.pts; dMax += x.q.max; }
+      return { day, items, sts, done: sts.filter((x) => x.s && x.kind !== "redo").length,
+        graded: sts.filter((x) => x.s && x.q && x.q.graded).length, waiting: sts.filter((x) => x.kind === "wait").length,
+        todo: sts.filter((x) => ["open", "draft", "redo"].includes(x.kind)).length,
+        pts: dPts, max: dMax, pct: dMax ? Math.round(100 * dPts / dMax) : null };
+    };
+    const stats = days.map(dayStats);
+    const active = stats.filter((d) => d.sts.some((x) => x.kind !== "closed"));
+    // "You are here": the latest day with something open, else the latest day with any work
+    const hereSt = active.filter((d) => d.items.some((it) => open(d.day.tag, it.id))).pop() || active[active.length - 1] || null;
+
+    const ring = (frac, cls, big, small) => el("div", { class: "pring " + (cls || ""), style: `--p:${Math.round(100 * Math.max(0, Math.min(1, frac)))}`,
+      role: "img", "aria-label": `${big} ${small}` }, el("div", { class: "in" }, el("b", {}, big), el("span", {}, small)));
+    /** One coloured segment per activity: where the student is in the day at a glance. */
+    const segBar = (ds) => el("div", { class: "pseg", "aria-hidden": "true" }, ...ds.sts.map((x, i) =>
+      el("span", { class: x.kind, title: `${ds.items[i].id === "quiz" ? "Quiz" : ds.items[i].id}: ${x.note}` })));
+    const hero = el("section", { class: "phero" },
+      el("div", { class: "phero-where" },
+        el("div", { class: "k" }, icon("chart"), "You are here"),
+        hereSt ? el("div", { class: "t" }, el("span", { class: "dn mono" }, `Day ${hereSt.day.day}`), hereSt.day.title) : el("div", { class: "t" }, "No activities are open yet"),
+        hereSt ? el("div", { class: "s" }, `${hereSt.done} of ${hereSt.items.length} done today · ${hereSt.graded} graded` +
+          (hereSt.waiting ? ` · ${hereSt.waiting} waiting for your trainer` : "")) : "",
+        hereSt ? segBar(hereSt) : ""),
+      el("div", { class: "phero-rings" },
+        ring(done / Math.max(1, totalItems), "", `${Math.round(100 * done / Math.max(1, totalItems))}%`, `${done} of ${totalItems} done`),
+        ring(pct == null ? 0 : pct / 100, pct == null ? "none" : band(pct / 100), pct == null ? "—" : `${pct}%`, "my score")));
+    const tile = (k, v, s, cls) => el("div", { class: "ptile " + (cls || "") }, el("div", { class: "k" }, k), el("div", { class: "v" }, v), el("div", { class: "s" }, s));
+    const summary = el("div", { class: "ptiles" },
+      tile("Graded", String(gradedN), gradedN ? `${round(gotPts)} of ${round(gradedMax)} pts` : "nothing graded yet", gradedN ? "good" : ""),
+      tile("Waiting", String(waiting), waiting ? "for your trainer to grade" : "nothing to grade", waiting ? "wait" : ""),
+      tile("Last active", last ? timeAgo(last) : "—", "submitted or saved", "sm"));
 
     // ---- 2. next step: continue work in progress, else the first open item not done yet
     // next step, in this order: a redo the trainer asked for, then work in progress, then the first open item not started
@@ -558,38 +581,78 @@ async function viewProgress() {
       notes.length > 3 && !all ? el("button", { class: "btn small pmore", type: "button", onclick: () => drawNotes(true) }, `Show all ${notes.length}`) : "");
     drawNotes(false);
 
-    // ---- 4. one card per day: progress bar + every activity in plain words. Tap a row to open it.
-    const relevant = days.filter((day) => itemsOf(day).some((it) => open(day.tag, it.id) || latest[`${day.tag}|${it.id}`] || working[`${day.tag}|${it.id}`]));
-    const current = relevant.filter((d) => itemsOf(d).some((it) => open(d.tag, it.id))).pop() || relevant[relevant.length - 1];
-    const dayCards = relevant.map((day) => {
-      const items = itemsOf(day), sts = items.map((it) => statusOf(day, it));
-      const dDone = sts.filter((x) => x.s && x.kind !== "redo").length;
-      let dPts = 0, dMax = 0;
-      for (const x of sts) if (x.s && x.q && x.q.graded) { dPts += x.q.pts; dMax += x.q.max; }
-      const rows = items.map((it, i) => {
-        const st = sts[i], isOpen = open(day.tag, it.id), k = `${day.tag}|${it.id}`;
-        const tags = [st.s && st.s.late ? el("span", { class: "tag warn" }, "LATE") : "", st.s && count[k] > 1 ? el("span", { class: "tag" }, `${count[k]} tries`) : ""];
-        const inner = [el("span", { class: "id mono" }, it.id === "quiz" ? "Quiz" : it.id),
-          el("span", { class: "nm" }, el("span", { class: "t" }, it.id === "quiz" ? (it.title || "Quiz") : it.title), el("span", { class: "n" }, st.note, ...tags)),
-          el("span", { class: "st " + st.kind }, st.kind === "closed" ? icon("padlock") : st.text, st.kind === "open" ? icon("chev") : "")];
-        return isOpen ? el("a", { class: "pitem " + st.kind, href: href(day.day, it.id) }, ...inner) : el("div", { class: "pitem " + st.kind }, ...inner);
-      });
-      const isOpenCard = openDays && day.tag in openDays ? openDays[day.tag] : day === current;
-      const card = el("details", { class: "pdaycard", open: isOpenCard || null },
-        el("summary", {},
-          el("span", { class: "dnum mono" }, `DAY ${String(day.day).padStart(2, "0")}`),
-          el("span", { class: "dtx" }, el("span", { class: "t" }, day.title),
-            el("span", { class: "pbar sm" }, el("span", { style: `width:${Math.round(100 * dDone / items.length)}%` }))),
-          el("span", { class: "dmeta" }, el("b", {}, `${dDone}/${items.length}`), " done", dMax ? el("span", { class: "s" }, `${Math.round(100 * dPts / dMax)}% score`) : ""),
-          el("span", { class: "chev" }, icon("chev"))),
-        el("div", { class: "pitems" }, ...rows));
-      card.addEventListener("toggle", () => {
-        const m = store.get(`dal3_progdays_${uid()}`, {}) || {};
-        m[day.tag] = card.open;
-        store.set(`dal3_progdays_${uid()}`, m);
-      });
-      return card;
-    });
+    // ---- 4. my days: a strip of day chips (done ring + score), then the chosen day's activities with their grade and %
+    const pillOf = (st) => ({ good: "Graded", half: "Graded", bad: "Graded", wait: "Waiting for trainer", draft: "In progress",
+      open: "Not started", closed: "Locked", redo: "Redo asked" })[st.kind] || "";
+    const itemRow = (ds, it, st) => {
+      const k = `${ds.day.tag}|${it.id}`, isOpen = open(ds.day.tag, it.id);
+      const tags = [st.s && st.s.late ? el("span", { class: "tag warn" }, "LATE") : "", st.s && count[k] > 1 ? el("span", { class: "tag" }, `${count[k]} tries`) : "",
+        fresh.has(k) && st.s ? el("span", { class: "tag solid" }, "NEW") : ""];
+      let meter = "", right;
+      if (st.q && st.q.graded && st.kind !== "redo") {
+        const f = st.q.pts / Math.max(1, st.q.max);
+        meter = el("div", { class: "pmeter " + band(f) }, el("span", { style: `width:${Math.round(100 * f)}%` }));
+        right = el("div", { class: "pscore " + band(f) }, el("b", {}, `${Math.round(100 * f)}%`), el("span", {}, `${round(st.q.pts)}/${round(st.q.max)} pts`));
+      } else if (st.kind === "wait") {
+        const am = Number(st.s.autoMax) || 0, f = am ? Number(st.s.auto || 0) / am : 0;
+        meter = am ? el("div", { class: "pmeter wait" }, el("span", { style: `width:${Math.round(100 * f)}%` })) : "";
+        right = el("div", { class: "pscore wait" }, el("b", {}, am ? `${Math.round(100 * f)}%` : "Sent"),
+          el("span", {}, am ? `auto-checked ${round(st.s.auto)}/${round(am)}` : "being graded"));
+      } else if (st.kind === "draft") {
+        meter = el("div", { class: "pmeter draft" }, el("span", { style: `width:${Math.max(0, Math.min(100, Number(st.l.pct) || 0))}%` }));
+        right = el("span", { class: "pgo" }, "Continue", icon("chev"));
+      } else if (st.kind === "redo") right = el("span", { class: "pgo redo" }, "Redo", icon("chev"));
+      else if (st.kind === "open") right = el("span", { class: "pgo" }, "Start", icon("chev"));
+      else right = el("span", { class: "plock" }, icon("padlock"));
+      const fb = st.s && st.s.feedback && st.kind !== "redo" ? el("div", { class: "pfbk" }, `“${st.s.feedback}”`) : "";
+      const inner = [el("span", { class: "pid mono" }, it.id === "quiz" ? "Quiz" : it.id),
+        el("div", { class: "pmain" },
+          el("div", { class: "pt" }, it.id === "quiz" ? (it.title || "Quiz") : it.title),
+          el("div", { class: "pmeta" }, el("span", { class: "ppill " + st.kind }, pillOf(st)),
+            st.kind === "draft" ? el("span", {}, `${st.l.pct}% correct so far`) : st.kind === "redo" ? el("span", {}, st.note.replace(/^Your trainer asked for a redo:?\s*/, "") || "your answers are still there") : "",
+            ...tags),
+          meter, fb),
+        right];
+      return isOpen ? el("a", { class: "prow " + st.kind, href: href(ds.day.day, it.id) }, ...inner) : el("div", { class: "prow " + st.kind }, ...inner);
+    };
+    const pickKey = `dal3_progday_${uid()}`;
+    let pick = active.find((d) => d.day.tag === store.get(pickKey)) || hereSt;
+    let dfilter = "all";
+    const panel = el("div", { class: "pdaypanel" });
+    const strip = el("div", { class: "pstrip", role: "tablist", "aria-label": "Training days" });
+    const drawPanel = () => {
+      if (!pick) return panel.replaceChildren(el("p", { class: "muted" }, "No activities are open yet."));
+      const ds = pick;
+      const want = { all: () => true, graded: (x) => !!(x.s && x.q && x.q.graded && x.kind !== "redo"), wait: (x) => x.kind === "wait",
+        todo: (x) => ["open", "draft", "redo"].includes(x.kind) };
+      const idx2 = ds.items.map((_, i) => i).filter((i) => want[dfilter](ds.sts[i]));
+      const fchips = el("div", { class: "pfilters" }, ...[["all", "All", ds.items.length], ["graded", "Graded", ds.graded], ["wait", "Waiting", ds.waiting], ["todo", "To do", ds.todo]]
+        .map(([v, txt, n]) => el("button", { type: "button", class: "chip" + (v === dfilter ? " on" : ""), "aria-pressed": String(v === dfilter),
+          onclick: () => { dfilter = v; drawPanel(); } }, txt, el("span", { class: "c" }, String(n)))));
+      panel.replaceChildren(
+        el("div", { class: "pdayhead" },
+          el("div", { class: "l" }, el("div", { class: "k mono" }, `DAY ${String(ds.day.day).padStart(2, "0")}`), el("div", { class: "t" }, ds.day.title), segBar(ds)),
+          el("div", { class: "pdaynums" },
+            el("div", {}, el("b", {}, `${ds.done}/${ds.items.length}`), el("span", {}, "done")),
+            el("div", {}, el("b", {}, `${ds.graded}`), el("span", {}, "graded")),
+            el("div", { class: ds.pct == null ? "" : band(ds.pct / 100) }, el("b", {}, ds.pct == null ? "—" : `${ds.pct}%`), el("span", {}, "day score")))),
+        fchips,
+        el("div", { class: "prows" }, ...(idx2.length ? idx2.map((i) => itemRow(ds, ds.items[i], ds.sts[i]))
+          : [el("div", { class: "prow empty" }, el("span", { class: "muted" }, { graded: "Nothing graded yet for this day.", wait: "Nothing is waiting for your trainer.", todo: "Nothing left to do. Galing!" }[dfilter] || ""))])));
+    };
+    const drawStrip = () => strip.replaceChildren(...stats.map((ds) => {
+      const locked = !active.includes(ds), on = ds === pick;
+      const b = el("button", { type: "button", role: "tab", class: "pdchip" + (on ? " on" : "") + (locked ? " locked" : "") + (ds === hereSt ? " here" : ""),
+        "aria-selected": String(on), disabled: locked || null, title: locked ? "Not open yet" : ds.day.title },
+        el("span", { class: "pring sm " + (ds.pct == null ? "" : band(ds.pct / 100)), style: `--p:${Math.round(100 * ds.done / ds.items.length)}` },
+          el("span", { class: "in" }, locked ? icon("padlock") : ds.done === ds.items.length ? icon("check") : el("b", {}, String(ds.day.day)))),
+        el("span", { class: "tx" }, el("b", {}, `Day ${ds.day.day}`), el("span", {}, locked ? "Locked" : ds.pct == null ? `${ds.done}/${ds.items.length} done` : `${ds.pct}% score`)));
+      b.addEventListener("click", () => { pick = ds; dfilter = "all"; store.set(pickKey, ds.day.tag); drawStrip(); drawPanel(); });
+      return b;
+    }));
+    drawStrip();
+    drawPanel();
+    requestAnimationFrame(() => { const on = strip.querySelector(".pdchip.on"); if (on) strip.scrollLeft = on.offsetLeft - 16; });
 
     // ---- 5. activity log (newest first, grouped by date) with filters
     const dayOf = (tag) => days.find((x) => x.tag === tag);
@@ -657,12 +720,15 @@ async function viewProgress() {
       }));
     drawLog();
 
-    body.replaceChildren(summary, nextCard,
+    const logBox = el("details", { class: "plogbox", open: store.get(`dal3_proglog_${uid()}`) ? true : null },
+      el("summary", {}, el("span", {}, "Activity log"), el("span", { class: "small muted" }, `${events.length} entries`), el("span", { class: "chev" }, icon("chev"))),
+      chips, logList);
+    logBox.addEventListener("toggle", () => store.set(`dal3_proglog_${uid()}`, logBox.open));
+    body.replaceChildren(hero, nextCard, summary,
+      el("div", { class: "label" }, "My days"), strip, panel,
       notes.length ? el("div", { class: "label" }, "From your trainer", fresh.size ? el("span", { class: "tag solid lbltag" }, `${[...fresh].filter((k) => latest[k]).length || fresh.size} NEW`) : "") : "",
       notes.length ? noteBox : "",
-      el("div", { class: "label" }, "My days"),
-      dayCards.length ? el("div", { class: "pdays" }, ...dayCards) : el("p", { class: "muted" }, "No activities are open yet."),
-      el("div", { class: "label" }, "Activity log"), chips, logList,
+      logBox,
       p.partial ? el("p", { class: "small muted", style: "margin-top:10px" }, "The full history of every attempt appears after your trainer updates the lab server.") : "");
   }
 }
@@ -1167,8 +1233,9 @@ async function viewActivity(n, actId, shareId) {
   const partEls = {};
   const form = el("div", { class: "parts" });
   const hasSql = act.parts.some((p) => p.type === "sql");
+  const sqlEds = {};                                               // part id -> its SQL editor (filled by the parts loop below)
   if (hasSql) {
-    form.append(schemaPanel((t) => insertAtCursor(null, t + " ")));
+    form.append(sqlUploadBox(), schemaPanel((t) => insertAtCursor(null, t + " ")));
     loadSql().catch((e) => toast(e.message, "bad"));
   } else if (act.sqlpad) {
     // Explore the database here (the lab's SQLTools): tables + a practice SQL box. Not graded; the query is kept on this phone.
@@ -1234,6 +1301,7 @@ async function viewActivity(n, actId, shareId) {
       const cur = ans[p.id] && typeof ans[p.id] === "object" ? ans[p.id] : {};
       const ed = sqlEditor({ value: cur.sql || "", rows: 3,
         onInput: (t) => { ans[p.id] = { sql: t, fp: "" }; touch(); } });
+      sqlEds[p.id] = ed;
       box.append(ed);
     } else if (p.type === "num" || p.type === "list") {
       const i = el("input", { type: "text", inputmode: p.type === "num" ? "decimal" : "text", value: ans[p.id] ?? "", placeholder: p.type === "list" ? "e.g. 30, 115, 120" : "Type a number" });
@@ -1440,6 +1508,78 @@ async function viewActivity(n, actId, shareId) {
       box.classList.add(r.frac === 1 ? "good" : r.frac > 0 ? "half" : "bad");
     }
     ui && ui.setMarks(marks);
+  }
+  /** SQL activities: upload the .sql file written in VS Code (one "-- Q5" line above each query). Its queries go into the
+   *  answer boxes, then Check runs. A blank answer file for this activity can be downloaded first. */
+  function sqlUploadBox() {
+    const sqlParts = act.parts.filter((p) => p.type === "sql"), ids = sqlParts.map((p) => p.id);
+    const out = el("div", { class: "sqlup-out", "aria-live": "polite" });
+    const file = el("input", { type: "file", accept: ".sql,.txt,text/plain,application/sql", hidden: true });
+    const pickBtn = el("button", { class: "btn small primary", type: "button", onclick: () => file.click() }, icon("upload"), "Upload my .sql file");
+    const tplBtn = el("button", { class: "btn small", type: "button", onclick: () => downloadSqlTemplate() }, icon("download"), "Download answer file");
+    const last = ans.sqlfile;
+    if (last && last.name) out.append(el("p", { class: "small muted" }, `Last upload: ${last.name} · ${timeAgo(last.at)} (${(last.got || []).join(", ") || "no answers"})`));
+    file.addEventListener("change", async () => {
+      const f = file.files && file.files[0];
+      file.value = "";
+      if (!f) return;
+      if (f.size > 256 * 1024) return showUp(el("p", { class: "sqlerr" }, `${f.name} is too big (${Math.round(f.size / 1024)} KB). A .sql answer file is usually under 10 KB.`));
+      let text;
+      try { text = await f.text(); } catch { return showUp(el("p", { class: "sqlerr" }, "This file cannot be read. Save it again in VS Code (Ctrl + S) and try again.")); }
+      if (/[\u0000-\u0008]/.test(text.slice(0, 2000))) return showUp(el("p", { class: "sqlerr" }, `${f.name} is not a text file. Upload the .sql file you saved in VS Code.`));
+      const r = parseSqlFile(text, ids);
+      const got = ids.filter((id) => r.found[id]);
+      if (!got.length) return showUp(el("p", { class: "sqlerr" }, r.markers
+        ? `No answers for ${ids.join(", ")} in ${f.name}. It has ${r.other.join(", ") || "no questions"}: is it the file for another activity?`
+        : `The lab cannot tell which query is which in ${f.name}. Put a comment line like  -- ${ids[0]}  above each query (download the answer file to see how).`));
+      const before = {};
+      for (const id of got) before[id] = ans[id] && typeof ans[id] === "object" ? { ...ans[id] } : ans[id];
+      const beforeFile = ans.sqlfile;
+      for (const id of got) {
+        ans[id] = { sql: r.found[id], fp: "" };
+        if (sqlEds[id]) sqlEds[id].textarea.value = r.found[id];
+      }
+      ans.sqlfile = { name: f.name.slice(0, 120), at: Date.now(), got };
+      touch();
+      const undo = el("button", { class: "btn small", type: "button" }, icon("undo"), "Undo");
+      undo.addEventListener("click", () => {
+        for (const id of got) {
+          if (before[id] == null) delete ans[id]; else ans[id] = before[id];
+          if (sqlEds[id]) sqlEds[id].textarea.value = (ans[id] && ans[id].sql) || "";
+        }
+        if (beforeFile) ans.sqlfile = beforeFile; else delete ans.sqlfile;
+        touch();
+        showUp(el("p", { class: "small muted" }, "Undone: your answers are back to what they were before the upload."));
+        btnCheck.click();
+      });
+      showUp(el("div", { class: "sqlup-res" },
+        el("div", { class: "hd" }, el("b", {}, f.name), el("span", { class: "small muted" }, ` · ${got.length} of ${ids.length} answers loaded`), undo),
+        el("ul", {}, ...ids.map((id) => el("li", { class: r.found[id] ? "ok" : "miss" }, r.found[id] ? icon("check") : "–", el("b", {}, id),
+          r.found[id] ? " loaded" : " not in the file: your answer here was kept"))),
+        r.dup.length ? el("p", { class: "small muted" }, `${r.dup.join(", ")} appear more than once: the last one was used.`) : "",
+        r.other.length ? el("p", { class: "small muted" }, `Skipped ${r.other.join(", ")}: they belong to another activity.`) : "",
+        r.byOrder ? el("p", { class: "small muted" }, "No -- Q lines were found, so the queries were matched in order. Check that each one is in the right box.") : ""));
+      btnCheck.click();                                  // run every query and show which ones are correct
+    });
+    function showUp(node) { out.replaceChildren(node); }
+    return el("div", { class: "part sqlup", "data-part": "sqlfile" },
+      el("div", { class: "phead" }, el("span", { class: "pprompt" }, "Worked in VS Code? Upload your .sql file"), el("span", { class: "ppts" }, "optional")),
+      el("p", { class: "small muted" }, `Write each answer under its own comment line, like  -- ${ids[0]}  then the query. The lab puts each query in its box below and checks them. `,
+        "Not sure how? Tap ", el("b", {}, "Download answer file"), ", open it in VS Code, write your queries, save (Ctrl + S), then upload it here."),
+      el("div", { class: "btnrow" }, pickBtn, tplBtn), file, out);
+  }
+  /** A ready-to-fill .sql file for this activity: one "-- Qn. question" line per answer, with any answers already written. */
+  function downloadSqlTemplate() {
+    const me = session.get() || {};
+    const lines = [`-- Day ${n} · Activity ${act.id} · ${act.title}`, `-- Name: ${me.name || ""}   ID: ${me.id || ""}`,
+      "-- Write each answer under its -- Q line. Keep the -- Q lines: the lab uses them to find your answers.",
+      "-- In VS Code: select a query, press Ctrl+E, Ctrl+E to run it. Save with Ctrl+S, then upload this file in the lab.", ""];
+    for (const p of act.parts) if (p.type === "sql") {
+      const prompt = String(p.prompt || "").replace(/\s+/g, " ").replace(new RegExp(`^${p.id}\\.?\\s*`, "i"), "");
+      lines.push(`-- ${p.id}. ${prompt}`, String((ans[p.id] && ans[p.id].sql) || "").trim(), "");
+    }
+    const blob = new Blob([lines.join("\r\n")], { type: "application/sql;charset=utf-8" });
+    downloadBlob(blob, `Day${String(n).padStart(2, "0")}_Activity_${act.id}_${(me.id || "answers").replace(/[^\w-]+/g, "")}.sql`);
   }
   if (afterShare === "submit") setTimeout(() => btnSubmit.click(), 400);
   else if (afterShare === "review") toast("Your teammate's answers are in place. Review them, then tap Submit when you are ready.", "good");
@@ -1699,12 +1839,64 @@ function buildSub(act, wb, ans) {
   const answers = {};
   for (const p of act.parts) if (ans[p.id] != null) answers[p.id] = ans[p.id];
   if (ans.worklink) answers.worklink = ans.worklink;                   // worked in Google Sheets / Excel instead
+  if (ans.sqlfile && act.parts.some((p) => p.type === "sql")) answers.sqlfile = ans.sqlfile;   // answers loaded from a .sql file (name + which Qs)
   if (ans.partners && ans.partners.length) answers.partners = ans.partners;
   if (ans.sharedFrom) answers.sharedFrom = ans.sharedFrom;               // used work a teammate shared (the trainer sees it)
   const textcells = act.parts.filter((p) => p.type === "textcells").flatMap((p) => p.cells);
   const sub = { cells: wb ? wb.cellsFor(refs) : {}, answers, specs: wb ? wb.specs : {} };
   if (textcells.length && wb) sub.answers.insights = textcells.map((r) => String(sub.cells[r]?.v ?? "")).join("\n");
   return sub;
+}
+/**
+ * Split an uploaded .sql file into answers. A comment line such as "-- Q5", "-- Q5 (Activity 4.3). …", "--Q5:" or "/* Q5 *\/"
+ * starts the answer to Q5; the query is everything up to the next such line, without the comment lines.
+ * With no Q lines at all, the statements are matched to the questions in order, but only when the counts are equal.
+ * Returns { found: {Q5: sql}, other: [Q ids not in this activity], dup: [...], markers: bool, byOrder: bool }.
+ */
+function parseSqlFile(text, ids) {
+  const src = String(text).replace(/^﻿/, "").replace(/\r\n?/g, "\n");
+  const norm = (x) => String(x).toUpperCase().replace(/\s+/g, "");
+  const want = new Map(ids.map((id) => [norm(id), id]));
+  const mark = /^\s*(?:--+|#|\/\*+)\s*(?:Q|QUESTION|QN)\s*\.?\s*(\d+)\b/i;
+  const clean = (s) => s.replace(/\/\*[\s\S]*?\*\//g, "").split("\n").filter((l) => !/^\s*--/.test(l)).join("\n").trim();
+  const all = {}, dup = [];
+  let cur = null, buf = [], markers = false;
+  const flush = () => {
+    if (cur == null) return;
+    const q = clean(buf.join("\n"));
+    if (q) { if (all[cur] && !dup.includes(cur)) dup.push(cur); all[cur] = q; }
+    buf = [];
+  };
+  for (const line of src.split("\n")) {
+    const m = line.match(mark);
+    if (m) {
+      flush(); markers = true; cur = "Q" + Number(m[1]);
+      if (/^\s*\/\*/.test(line)) {                      // "/* Q5 */ SELECT …" or a block comment that goes on below
+        const end = line.indexOf("*/");
+        buf.push(end >= 0 ? line.slice(end + 2) : "/*");
+      }
+      continue;
+    }
+    if (cur != null) buf.push(line);
+  }
+  flush();
+  const found = {}, other = [];
+  for (const [k, q] of Object.entries(all)) { const id = want.get(norm(k)); if (id) found[id] = q; else other.push(k); }
+  let byOrder = false;
+  if (!markers) {                                       // no Q lines: split on ; outside quotes and match in order
+    const stmts = [];
+    let s = "", quote = "";
+    const body = clean(src);
+    for (let i = 0; i < body.length; i++) {
+      const c = body[i];
+      s += c;
+      if (quote) { if (c === quote) quote = ""; } else if (c === "'" || c === '"') quote = c;
+      else if (c === ";") { if (s.trim() !== ";") stmts.push(s.trim()); s = ""; }
+    }
+    if (s.trim()) stmts.push(s.trim());
+    if (stmts.length === ids.length) { ids.forEach((id, i) => { found[id] = stmts[i]; }); byOrder = true; }
+  }
+  return { found, other, dup: dup.filter((k) => want.has(norm(k))), markers, byOrder };
 }
 function summarizeRefs(refs) {
   const by = {};
@@ -2528,6 +2720,9 @@ async function openDetail(st, day, item, s, l, opts = {}) {
   if (older) kids.push(el("p", { class: "note" }, `You are looking at an older attempt (#${d.final.attempt}). Grades and feedback go on the latest attempt.`));
   const sharedFrom = String(((payload.sub || {}).answers || {}).sharedFrom || "");
   if (sharedFrom) kids.push(el("p", { class: "note small" }, el("b", {}, "Shared work: "), `${st.name} used the answers that ${nameOf(sharedFrom)} (${sharedFrom}) shared in their team, then submitted them.`));
+  const sqlfile = ((payload.sub || {}).answers || {}).sqlfile;
+  if (sqlfile && sqlfile.name) kids.push(el("p", { class: "note small" }, el("b", {}, "From a .sql file: "),
+    `${st.name} uploaded ${sqlfile.name}` + (sqlfile.at ? ` (${timeAgo(sqlfile.at)})` : "") + `, which filled ${(sqlfile.got || []).join(", ") || "no answers"}. The queries below are what was checked.`));
   const worklink = String(((payload.sub || {}).answers || {}).worklink || "").trim();
   if (/^https:\/\//i.test(worklink)) kids.push(el("div", { class: "worklinkbox" },
     el("div", {}, el("b", {}, "The student worked in Google Sheets or Excel and shared this file:"), el("div", { class: "small mono wl" }, worklink),

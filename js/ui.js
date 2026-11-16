@@ -41,6 +41,7 @@ const P = {
   play: '<rect x="2.5" y="3.5" width="11" height="9"/><path d="m7 6 3 2-3 2z"/>',
   padlock: '<rect x="4" y="7.5" width="8" height="6"/><path d="M5.5 7.5V5.5a2.5 2.5 0 0 1 5 0v2"/>',
   download: '<path d="M8 2.5v8m-3-3 3 3 3-3M3 13.5h10"/>',
+  upload: '<path d="M8 10.5v-8m-3 3 3-3 3 3M3 13.5h10"/>',
   gear: '<circle cx="8" cy="8" r="2"/><path d="M8 1.5v2M8 12.5v2M1.5 8h2M12.5 8h2M3.4 3.4l1.4 1.4M11.2 11.2l1.4 1.4M3.4 12.6l1.4-1.4M11.2 4.8l1.4-1.4"/>',
   chev: '<path d="m6 3 5 5-5 5"/>',
   list: '<path d="M5.5 4h8M5.5 8h8M5.5 12h8M2.5 4h1M2.5 8h1M2.5 12h1"/>',
