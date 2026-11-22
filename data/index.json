@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-11T08:42:05.378Z",
+ "generated": "2026-11-22T17:06:30.192Z",
  "days": [
   {
    "day": 2,
@@ -205,6 +205,120 @@
      "mode": "Pair",
      "minutes": 40,
      "points": 25
+    }
+   ]
+  },
+  {
+   "day": 6,
+   "tag": "day06",
+   "title": "Clean Data Sets",
+   "unit": "Core Unit 2 · Prepare Data Sets",
+   "activities": [
+    {
+     "id": "6.0",
+     "title": "Warm-up: Name the Problem",
+     "mode": "Individual",
+     "minutes": 15,
+     "points": 10
+    },
+    {
+     "id": "6.1",
+     "title": "Profile the Messy Data",
+     "mode": "Individual",
+     "minutes": 25,
+     "points": 15
+    },
+    {
+     "id": "6.2",
+     "title": "Clean the Suki Sign-up Forms",
+     "mode": "Individual",
+     "minutes": 35,
+     "points": 20
+    },
+    {
+     "id": "6.3",
+     "title": "Standardize with a Fix List",
+     "mode": "Individual",
+     "minutes": 25,
+     "points": 15
+    },
+    {
+     "id": "6.4",
+     "title": "Duplicates, Missing Values and Outliers",
+     "mode": "Pair",
+     "minutes": 30,
+     "points": 15
+    },
+    {
+     "id": "6.5",
+     "title": "Power Query: Clean It Again, the Repeatable Way",
+     "mode": "Pair",
+     "minutes": 40,
+     "points": 15
+    },
+    {
+     "id": "6.6",
+     "title": "Data-Quality Report and Checklist",
+     "mode": "Group of 3–4",
+     "minutes": 25,
+     "points": 10
+    }
+   ]
+  },
+  {
+   "day": 7,
+   "tag": "day07",
+   "title": "Transform and Validate Data Sets",
+   "unit": "Core Unit 2 · Prepare Data Sets",
+   "activities": [
+    {
+     "id": "7.0",
+     "title": "Warm-up: Personal Data or Not?",
+     "mode": "Individual",
+     "minutes": 15,
+     "points": 10
+    },
+    {
+     "id": "7.1",
+     "title": "Derived Columns in SQL (Q1–Q5)",
+     "mode": "Individual",
+     "minutes": 30,
+     "points": 15
+    },
+    {
+     "id": "7.2",
+     "title": "Validate the Staging Table (Q6–Q12)",
+     "mode": "Pair",
+     "minutes": 40,
+     "points": 20
+    },
+    {
+     "id": "7.3",
+     "title": "Anonymize Customer Data (Q13–Q15)",
+     "mode": "Pair",
+     "minutes": 25,
+     "points": 15
+    },
+    {
+     "id": "7.4",
+     "title": "Derived Columns and Validation Rules in Excel",
+     "mode": "Individual",
+     "minutes": 35,
+     "points": 20
+    },
+    {
+     "id": "7.5",
+     "title": "Write a Data Dictionary",
+     "mode": "Pair",
+     "minutes": 25,
+     "points": 10
+    },
+    {
+     "id": "7.6",
+     "title": "Privacy, Ethics and Green Practices: Case Discussion",
+     "mode": "Group of 3–4",
+     "minutes": 25,
+     "points": 10
     }
    ]
   }

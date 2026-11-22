@@ -1,0 +1,253 @@
+﻿Receipt_No,Sale_Date,Branch,Product,Quantity,Unit_Price,Total_Amount,Payment_Method,Encoded_By
+CL-1022,2026-04-01,CALOOCAN,SkyFlakes Crackers (10s),2,55.00,110.00,GCash,JM
+CL-1043,2026-04-01,Caloocan,Surf Powder Detergent 70g (6s),1,60.00,60.00,Cash ,RV
+MK-1006,2026-04-01,Marikina,Joy Dishwashing Liquid 250ml,3,52.00,156.00,GCash,JM
+PS-1002,2026-04-01,Pasig,SkyFlakes Crackers (10s),2,55.00,110.00,debit/credit card,AB
+PS-1014,2026-04-01,Pasig,Joy Dishwashing Liquid 250ml,2,52.00,104.00,GCash,JM
+PS-1019,2026-04-01,Pasig,Safeguard Bar Soap,1,45.00,45.00,GCash,RV
+PS-1027,2026-04-01,Pasig,Load - Globe/Smart P50,3,50.00,150.00,Cash,KC
+PS-1033,2026-04-01,Pasig,Rice - Dinorado (1 kg),3,58.00,174.00,Cash,AB
+PS-1034,2026-04-01,Pasig,Nissin Cup Noodles,2,28.00,56.00,GCash,JM
+PS-1036,2026-04-01,Pasig, Silver Swan Soy Sauce 385ml ,1,24.00,24.00,GCash,JM
+PS-1042,2026-04-01,Pasig,Safeguard Bar Soap,2,45.00,90.00,CASH,RV
+PS-1051,2026-04-01,Pasig,Eggs (1 dozen),2,96.00,192.00,Cash,AB
+QC-1050,2026-04-01,Quezon City,Coca-Cola 1.5L,4,78.00,312.00,Maya,KC
+PS-1033,2026-04-01,Pasig,Rice - Dinorado (1 kg),3,58.00,174.00,Cash,AB
+CL-1003,2026-04-02,Caloocan ,Ligo Sardines 155g,1,25.00,25.00,GCash,AB
+CL-1004,2026-04-02,Caloocan,Load - Globe/Smart P100,1,100.00,100.00,Cash,RV
+CL-1039,2026-04-02,Caloocan,Magic Sarap 8g (12s),2,48.00,96.00,Debit/Credit Card,AB
+MK-1001,2026-04-02,MARIKINA,Argentina Corned Beef 150g,1,42.00,42.00,Cash,RV
+MK-1003,2026-04-02,Marikina,Alaska Evaporated Milk 370ml,2,45.00,₱90,GCash,JM
+MK-1017,2026-04-02,Marikina,Ligo Sardines 155g,1,25.00,25.00,Cash,KC
+MK-1031,2026-04-02,MARIKINA,Load - Globe/Smart P100,1,100.00,100.00,Maya,JM
+MK-1035,2026-04-02,Marikina,Joy Dishwashing Liquid 250ml,3,52.00,156.00,Cash,JM
+MK-1053,2026-04-02, Marikina,Nissin Cup Noodles,3,28.00,84.00,Cash,AB
+PS-1021,2026-04-02,Pasig,Nissin Cup Noodles,3,28.00,84.00,gcash,KC
+PS-1029,2026-04-02,pasig,Silver Swan Soy Sauce 385ml,5,24.00,120.00,Maya,RV
+PS-1035,2026-04-02,Pasig,Load - Globe/Smart P100,2,100.00,200.00,GCash,RV
+PS-1054,2026-04-02, Pasig,Silver Swan Soy Sauce 385ml,2,24.00,48.00,Cash,RV
+QC-1009,2026-04-02,Quezon City,Jack 'n Jill Piattos,3,22.00,66.00,GCash,RV
+QC-1011,2026-04-02,Quezon Cty,Lucky Me Pancit Canton,1,16.00,16.00,Cash,JM
+QC-1023,2026-04-02,Quezon City,Century Tuna Flakes 155g,1,38.00,₱38,Cash,AB
+QC-1027,2026-04-02,Quezon City,Oishi Prawn Crackers,1,12.00,12.00,Cash ,KC
+QC-1045,2026-04-02,Quezon City,Alaska Evaporated Milk 370ml,2,45.00,90.00,Cash,JM
+QC-1048,2026-04-02,Quezon City ,Ligo Sardines 155g,2,25.00,50.00,Maya,KC
+CL-1006,2026-04-03,Caloocan,Safeguard Bar Soap,2,45.00,90.00,Cash,AB
+CL-1013,2026-04-03,Caloocan,Ligo Sardines 155g,1,25.00,25.00,Cash,AB
+CL-1014,2026-04-03,Caloocan,Load - Globe/Smart P50,2,50.00,100.00,GCash,JM
+CL-1019,2026-04-03,Caloocan,Jack 'n Jill Piattos,2,22.00,44.00,GCash,KC
+CL-1023,2026-04-03,Caloocan ,Rice - Dinorado (1 kg),1,58.00,58.00,Maya,RV
+CL-1026,2026-04-03,Caloocan,Magic Sarap 8g (12s),100,48.00,4800.00,Cash,KC
+CL-1027,2026-04-03,Caloocan,Rice - Dinorado (1 kg),1,58.00,58.00,Cash,JM
+MK-1043,2026-04-03,Marikina,Silver Swan Soy Sauce 385ml,3,24.00,72.00,Gcash,JM
+PS-1009,2026-04-03,Pasig,Rice - Well-milled (5 kg),1,245.00,245.00,Cash,AB
+QC-1025,2026-04-03,Quezon City,Surf Powder Detergent 70g (6s),1,60.00,60.00,Cash,KC
+QC-1029,2026-04-03,Quezon City,Eggs (1 dozen),2,96.00,192.00,Cash,AB
+CL-1027,2026-04-03,Caloocan,Rice - Dinorado (1 kg),1,58.00,58.00,Cash,JM
+QC-1034,2026-04-03,Quezon City,Joy Dishwashing Liquid 250ml,1,52.00,52.00,GCash,RV
+QC-1039,2026-04-03,Quezon City,Gardenia Classic White Bread,1,82.00,82.00,,JM
+QC-1025,2026-04-03,Quezon City,Surf Powder Detergent 70g (6s),1,60.00,60.00,Cash,KC
+QC-1054,2026-04-03,quezon city,Bear Brand Powdered Milk 150g,2,62.00,124.00,GCash,JM
+QC-1067,2026-04-03,Quezon Cty,Datu Puti Vinegar 385ml,1,22.00,22.00,GCash,RV
+QC-1074,2026-04-03,QUEZON CITY,Absolute Distilled Water 1L,1,25.00,25.00,Cash,KC
+CL-1015,2026-04-04,Caloocan,Colgate Toothpaste 50ml,3,59.00,177.00,Cash,RV
+CL-1030,2026-04-04,Caloocan,Magic Sarap 8g (12s),1,48.00,48.00,GCash,AB
+MK-1013,2026-04-04,Marikina,Magic Sarap 8g (12s),1,48.00,84.00,GCash,JM
+MK-1015,2026-04-04,Marikina,Alaska Evaporated Milk 370ml,3,45.00,135.00,Cash,RV
+MK-1029,2026-04-04,Marikina,Cooking Oil 1L,4,110.00,440.00,GCash,RV
+MK-1044,2026-04-04,Marikina,Cooking Oil 1L,2,110.00,220.00,Cash,AB
+MK-1047,2026-04-04,Marikina,Magic Sarap 8g (12s),,48.00,96.00,Cash,KC
+MK-1054,2026-04-04,Marikna,Nescafe 3-in-1 Twin Pack,1,14.00,14.00,Cash,JM
+PS-1025,2026-04-04,Pasig,Rice - Well-milled (5 kg),1,245.00,245.00,Cash,AB
+QC-1019,2026-04-04,quezon city,Surf Powder Detergent 70g (6s),1,60.00,60.00,Maya,AB
+QC-1043,2026-04-04,Quezon City,Rice - Dinorado (1 kg),1,58.00,58.00,GCash,JM
+QC-1046,2026-04-04,Quezon City,Eggs (1 dozen),1,96.00,96.00,Cash,RV
+PS-1025,2026-04-04,Pasig,Rice - Well-milled (5 kg),1,245.00,245.00,Cash,AB
+QC-1053,2026-04-04,Quezon City,Rice - Well-milled (5 kg),1,245.00,245.00,Cash,AB
+QC-1059,2026-04-04,Quezon City,Absolute Distilled Water 1L,2,25.00,50.00,Cash ,AB
+QC-1076,2026-04-04,Quezon City,Gardenia Classic White Bread,2,82.00,164.00,GCash,JM
+CL-1007,2026-04-05,Caloocan,Safeguard Bar Soap,4,45.00,180.00,Cash ,AB
+CL-1021,2026-04-05,Caloocan,Colgate Toothpaste 50ml,1,59.00,59.00,GCash,AB
+CL-1031,2026-04-05,Caloocan,Gardenia Classic White Bread,2,82.00,164.00,GCash,AB
+CL-1032,2026-04-05,Caloocan,Eggs (1 dozen),3,96.00,288.00,Cash,RV
+MK-1004,2026-04-05,Marikina,Lucky Me Pancit Canton,3,16.00,48.00,Cash,JM
+MK-1005,2026-04-05,Marikina,Surf Powder Detergent 70g (6s),1,60.00,60.00,maya,RV
+MK-1007,2026-04-05,Marikina,Eggs (1 dozen),,96.00,192.00,Maya,JM
+MK-1008,2026-04-05,Marikina,Century Tuna Flakes 155g,2,38.00,76.00,GCash,RV
+MK-1021,2026-04-05,Marikina,Load - Globe/Smart P100,2,100.00,200.00,Maya,AB
+MK-1023,2026-04-05,Marikina,Bear Brand Powdered Milk 150g,2,62.00,124.00,GCash,AB
+MK-1021,2026-04-05,Marikina,Load - Globe/Smart P100,2,100.00,200.00,Maya,AB
+MK-1030,2026-04-05,Marikina,Rice - Dinorado (1 kg),1,58.00,58.00,GCash ,JM
+MK-1036,2026-04-05,Marikina,Surf Powder Detergent 70g (6s),2,60.00,120.00,GCash,RV
+MK-1040,2026-04-05,Marikina,Colgate Toothpaste 50ml,2,59.00,118.00,Cash,AB
+MK-1049,2026-04-05,Marikina,Rice - Well-milled (5 kg),4,245.00,980.00,Cash,AB
+MK-1052,2026-04-05,marikina,Colgate Toothpaste 50ml,4,59.00,236.00,GCash,KC
+PS-1006,2026-04-05,pasig,Silver Swan Soy Sauce 385ml,1,24.00,24.00,Cash,AB
+PS-1011,2026-04-05,PASIG,Load - Globe/Smart P50,3,50.00,150.00,GCash,JM
+PS-1024,2026-04-05,Pasig,Ligo Sardines 155g,2,25.00,50.00,GCash,RV
+PS-1037,2026-04-05,Pasig,Magic Sarap 8g (12s),1,48.00,48.00,Cash,JM
+QC-1021,2026-04-05,Quezon City,Colgate Toothpaste 50ml,3,59.00,177.00,GCash,KC
+QC-1055,2026-04-05,Quezon City ,Century Tuna Flakes 155g,2,38.00,76.00,Cash,KC
+PS-1037,2026-04-05,Pasig,Magic Sarap 8g (12s),1,48.00,48.00,Cash,JM
+QC-1082,2026-04-05,Quezon City,Bear Brand Powdered Milk 150g,1,62.00,62.00,Debit/Credit Card,KC
+CL-1002,2026-04-06,CALOOCAN,Load - Globe/Smart P100,2,100.00,200.00,Maya,KC
+CL-1035,2026-04-06,Caloocan,Gardenia Classic White Bread,1,82.00,82.00,Cash,JM
+MK-1014,2026-04-06,Marikina,Nissin Cup Noodles,1,28.00,28.00,GCash,JM
+MK-1027,2026-04-06,Marikina,Bear Brand Powdered Milk 150g,3,62.00,186.00,GCash,JM
+MK-1045,2026-04-06,Marikina,Safeguard Bar Soap,1,45.00,45.00,Cash,RV
+PS-1017,2026-04-06,Pasig,Nissin Cup Noodles,1,28.00,28.00,,KC
+MK-1027,2026-04-06,Marikina,Bear Brand Powdered Milk 150g,3,62.00,186.00,GCash,JM
+PS-1022,2026-04-06,Pasig ,Datu Puti Vinegar 385ml,1,22.00,22.00,Debit/Credit Card,AB
+PS-1028,2026-04-06,Pasig,Load - Globe/Smart P100,4,100.00,400.00,maya,KC
+PS-1052,2026-04-06,Pasig,Load - Globe/Smart P100,3,100.00,300.00,CASH,JM
+QC-1002,2026-04-06,Quezon City,Oishi Prawn Crackers,3,12.00,36.00,Cash,KC
+QC-1017,2026-04-06,Quezon City,Coca-Cola 1.5L  ,3,78.00,234.00,Cash,AB
+QC-1031,2026-04-06,Quezon City,Magic Sarap 8g (12s),1,48.00,48.00,,AB
+QC-1075,2026-04-06,Quezon City,Rice - Well-milled (5 kg),2,245.00,490.00,Cash,RV
+QC-1002,2026-04-06,Quezon City,Oishi Prawn Crackers,3,12.00,36.00,Cash,KC
+CL-1001,2026-04-07,CALOOCAN,Silver Swan Soy Sauce 385ml,5,24.00,120.00,GCash,AB
+CL-1020,2026-04-07,Caloocan,Alaska Evaporated Milk 370ml,120,45.00,5400.00,Cash,AB
+QC-1075,2026-04-06,Quezon City,Rice - Well-milled (5 kg),2,245.00,490.00,Cash,RV
+CL-1029,2026-04-07,Caloocan,Rice - Well-milled (5 kg),2,245.00,490.00,Cash,RV
+MK-1010,2026-04-07,Marikina,Century Tuna Flakes 155g,2,38.00,76.00,CASH,JM
+MK-1016,2026-04-07,Marikina,Surf Powder Detergent 70g (6s),1,60.00,60.00,Cash,AB
+MK-1018,2026-04-07,Marikina,Bear Brand Powdered Milk 150g,1,62.00,62.00,Cash,JM
+MK-1018,2026-04-07,Marikina,Bear Brand Powdered Milk 150g,1,62.00,62.00,Cash,JM
+MK-1019,2026-04-07,Marikina,Lucky Me Pancit Canton,1,16.00,16.00,Cash,KC
+MK-1032,2026-04-07,Marikina, Bear Brand Powdered Milk 150g ,2,62.00,124.00,Cash,JM
+MK-1042,2026-04-07,Marikina,Century Tuna Flakes 155g,1,38.00,38.00,Cash,KC
+PS-1004,2026-04-07,Pasig,Safeguard Bar Soap,1,45.00,45.00,GCash,JM
+PS-1008,2026-04-07,Pasig,Safeguard Bar Soap,1,45.00,45.00,Cash,RV
+PS-1018,2026-04-07,Pasig,Eggs (1 dozen),1,96.00,69.00,Cash,AB
+PS-1038,2026-04-07, Pasig,Magic Sarap 8g (12s),3,48.00,144.00,GCash,AB
+PS-1039,2026-04-07,Pasig,Eggs (1 dozen),1,96.00,96.00,Cash,AB
+PS-1046,2026-04-07,Pasig,Rice - Well-milled (5 kg),1,245.00,245.00,Cash ,JM
+PS-1048,2026-04-07,Pasig,Nissin Cup Noodles,2,28.00,56.00,Cash,KC
+QC-1008,2026-04-07,Quezon City,Cooking Oil 1L,1,110.00,110.00,GCash,AB
+QC-1044,2026-04-07,Quezon City,Lucky Me Pancit Canton,2,16.00,32.00,Debit/Credit Card,JM
+QC-1060,2026-04-07, Quezon City,Nissin Cup Noodles,2,28.00,56.00,Cash,KC
+QC-1068,2026-04-07,Quezon City,C2 Green Tea 500ml,1,30.00,30.00,Cash,JM
+QC-1070,2026-04-07,Quezon City,Absolute Distilled Water 1L,3,25.00,75.00,cash,KC
+MK-1034,2026-04-08, Marikina,Bear Brand Powdered Milk 150g,2,62.00,124.00,Cash,JM
+MK-1038,2026-04-08,Marikina,C2 Green Tea 500ml,2,30.00,60.00,Cash,KC
+MK-1046,2026-04-08,Marikina,Ligo Sardines 155g,1,25.00,₱25,Cash,KC
+MK-1050,2026-04-08,Marikina,Colgate Toothpaste 50ml  ,3,59.00,177.00,Debit/Credit Card,JM
+PS-1013,2026-04-08,Pasig,Alaska Evaporated Milk 370ml,1,45.00,45.00,GCash,JM
+PS-1015,2026-04-08,PASIG,Bear Brand Powdered Milk 150g,2,62.00,124.00,Cash,JM
+QC-1001,2026-04-08,Quezon City,Absolute Distilled Water 1L,3,25.00,75.00,Cash ,AB
+QC-1040,2026-04-08,Quezon City,C2 Green Tea 500ml,1,30.00,30.00,Maya,KC
+QC-1047,2026-04-08,Quezon City,Palmolive Shampoo Sachet (12s),3,72.00,216.00,Cash,KC
+QC-1061,2026-04-08,Quezon City,Lucky Me Pancit Canton,2,16.00,32.00,Cash,KC
+QC-1063,2026-04-08, Quezon City,Pandesal (10 pcs),1,50.00,50.00,Maya,AB
+QC-1064,2026-04-08, Quezon City,Load - Globe/Smart P100,1,100.00,100.00,Debit/Credit Card,KC
+QC-1069,2026-04-08,Quezon City,Load - Globe/Smart P100,1,100.00,100.00,Cash,RV
+CL-1016,2026-04-09,Caloocan,Gardenia Classic White Bread,,82.00,246.00,Cash,RV
+CL-1033,2026-04-09,Caloocan,Gardenia Classic White Bread,3,82.00,246.00,GCash,KC
+CL-1037,2026-04-09,Caloocan,Load - Globe/Smart P100,2,100.00,200.00,GCash,JM
+PS-1007,2026-04-09,Pasig,Datu Puti Vinegar 385ml,1,22.00,22.00,GCash,KC
+PS-1012,2026-04-09,PASIG,Nissin Cup Noodles,1,28.00,28.00,Cash,JM
+PS-1032,2026-04-09,Pasig,  Ligo Sardines 155g,1,25.00,25.00,Cash,JM
+PS-1047,2026-04-09,Pasig,Rice - Well-milled (5 kg),3,245.00,735.00,GCash,RV
+PS-1055,2026-04-09,Pasig,Magic Sarap 8g (12s),4,48.00,192.00,cash,RV
+PS-1007,2026-04-09,Pasig,Datu Puti Vinegar 385ml,1,22.00,22.00,GCash,KC
+QC-1033,2026-04-09,Quezon Cty,SkyFlakes Crackers (10s),2,55.00,110.00,GCash,AB
+QC-1037,2026-04-09,Quezon City ,Colgate Toothpaste 50ml,3,59.00,177.00,Cash,KC
+QC-1038,2026-04-09,Quezon City,Century Tuna Flakes 155g,2,38.00,76.00,,AB
+QC-1062,2026-04-09,Quezon City,Coca-Cola 1.5L,1,78.00,78.00,Cash,RV
+QC-1065,2026-04-09,Quezon City,Silver Swan Soy Sauce 385ml,3,24.00,72.00,Cash,JM
+CL-1038,2026-04-10,Caloocan,Colgate Toothpaste 50ml,2,59.00,118.00,Cash,AB
+CL-1040,2026-04-10,Caloocan,Rice - Well-milled (5 kg),1,245.00,245.00,maya,JM
+MK-1025,2026-04-10,Marikina,Magic Sarap 8g (12s),1,48.00,48.00,,RV
+MK-1039,2026-04-10,Marikina,Datu Puti Vinegar 385ml,1,22.00,22.00,CASH,KC
+MK-1051,2026-04-10,MARIKINA,Oishi Prawn Crackers,1,12.00,12.00,GCash,KC
+PS-1040,2026-04-10,Pasig,C2 Green Tea 500ml,1,30.00,30.00,Cash,JM
+PS-1056,2026-04-10,Pasig,Rice - Dinorado (1 kg),1,58.00,58.00,GCash ,AB
+QC-1024,2026-04-10,Quezon City,C2 Green Tea 500ml,1,30.00,30.00,Cash ,JM
+QC-1030,2026-04-10,quezon city,Silver Swan Soy Sauce 385ml,2,24.00,48.00,Cash,AB
+QC-1035,2026-04-10,Quezon City,Colgate Toothpaste 50ml,3,59.00,177.00,Cash,AB
+QC-1036,2026-04-10,Quezon City ,Absolute Distilled Water 1L,1,25.00,25.00,GCash,AB
+QC-1042,2026-04-10,Quezon City,Cooking Oil 1L,2,110.00,220.00,GCash,RV
+QC-1056,2026-04-10,quezon city,Rice - Dinorado (1 kg),1,58.00,58.00,GCash,AB
+QC-1073,2026-04-10,Quezon City,Silver Swan Soy Sauce 385ml,3,24.00,72.00,Cash,JM
+QC-1078,2026-04-10, Quezon City,Bear Brand Powdered Milk 150g,1,62.00,62.00,Maya,KC
+CL-1010,2026-04-11,Caloocan,Lucky Me Pancit Canton,4,16.00,64.00,cash,RV
+CL-1036,2026-04-11,caloocan,Rice - Dinorado (1 kg),1,58.00,58.00,Cash,JM
+CL-1042,2026-04-11,Caloocan,Nissin Cup Noodles,3,28.00,84.00,Cash,RV
+MK-1011,2026-04-11,Marikina,Cooking Oil 1L,,110.00,110.00,Debit/Credit Card,JM
+MK-1026,2026-04-11,Marikina,SkyFlakes Crackers (10s),3,55.00,165.00,GCash,KC
+MK-1048,2026-04-11,Marikina,Eggs (1 dozen),1,96.00,69.00,Cash,AB
+MK-1055,2026-04-11, Marikina,Absolute Distilled Water 1L,2,25.00,50.00,Cash,RV
+MK-1056,2026-04-11,Marikna,Rice - Dinorado (1 kg),3,58.00,174.00,Cash,AB
+PS-1005,2026-04-11,Pasig,Eggs (1 dozen),1,96.00,96.00,Cash,AB
+PS-1023,2026-04-11,Pasig,Lucky Me Pancit Canton,1,16.00,16.00,,KC
+PS-1045,2026-04-11,Pasig,Rice - Well-milled (5 kg),2,245.00,490.00,Cash,KC
+PS-1049,2026-04-11,pasig,Load - Globe/Smart P50,2,50.00,100.00,Maya,RV
+QC-1004,2026-04-11,Quezon City,Surf Powder Detergent 70g (6s),3,60.00,180.00,GCash,AB
+QC-1010,2026-04-11,Quezon City,Joy Dishwashing Liquid 250ml,1,52.00,52.00,Cash,RV
+QC-1015,2026-04-11,Quezon City,Palmolive Shampoo Sachet (12s),3,72.00,₱216,Cash,RV
+QC-1026,2026-04-11,Quezon City,Gardenia Classic White Bread,4,82.00,328.00,MAYA,KC
+QC-1051,2026-04-11,Quezon City,Load - Globe/Smart P50,1,50.00,50.00,Cash,JM
+QC-1057,2026-04-11,Quezon City,Absolute Distilled Water 1L,2,25.00,50.00,Cash ,AB
+QC-1066,2026-04-11,Quezon City,Alaska Evaporated Milk 370ml,3,45.00,₱135,Cash,JM
+QC-1077,2026-04-11,Quezon City,Lucky Me Pancit Canton,1,16.00,16.00,GCash,KC
+QC-1079,2026-04-11,Quezon City,Eggs (1 dozen),2,96.00,192.00,GCash,RV
+CL-1005,2026-04-12,Caloocan,C2 Green Tea 500ml,1,30.00,30.00,GCash,JM
+CL-1008,2026-04-12,Caloocan,Nissin Cup Noodles,2,28.00,56.00,Cash ,RV
+CL-1011,2026-04-12,Caloocan,Lucky Me Pancit Canton,100,16.00,1600.00,Cash,AB
+CL-1018,2026-04-12,Caloocan,Magic Sarap 8g (12s),3,48.00,144.00,GCash,JM
+CL-1024,2026-04-12,CALOOCAN,C2 Green Tea 500ml,1,30.00,30.00,GCash,JM
+CL-1028,2026-04-12,Caloocan,Lucky Me Pancit Canton,2,16.00,32.00,Cash,KC
+MK-1002,2026-04-12,Marikina,Jack 'n Jill Piattos,3,22.00,66.00,Cash,KC
+MK-1012,2026-04-12,Marikina,  SkyFlakes Crackers (10s),1,55.00,55.00,Cash,KC
+MK-1020,2026-04-12,Marikina,Alaska Evaporated Milk 370ml,2,45.00,90.00,GCash,AB
+MK-1028,2026-04-12, Marikina,Bear Brand Powdered Milk 150g,1,62.00,62.00,Debit/Credit Card,JM
+MK-1037,2026-04-12,Marikina,Datu Puti Vinegar 385ml,2,22.00,44.00,GCash,RV
+PS-1001,2026-04-12,Pasig,Load - Globe/Smart P100,2,100.00,200.00,Cash,AB
+PS-1016,2026-04-12,pasig,Rice - Dinorado (1 kg),1,58.00,58.00,GCash,AB
+PS-1043,2026-04-12,Pasig ,Alaska Evaporated Milk 370ml,2,45.00,90.00,GCash,JM
+PS-1044,2026-04-12,Pasig,  Magic Sarap 8g (12s),2,48.00,96.00,Debit/Credit Card,KC
+PS-1053,2026-04-12,Pasig,Argentina Corned Beef 150g,3,42.00,126.00,GCash,JM
+QC-1003,2026-04-12,Quezon City,Silver Swan Soy Sauce 385ml,2,24.00,48.00,GCASH,JM
+QC-1006,2026-04-12,Quezon City,Colgate Toothpaste 50ml,1,59.00,59.00,debit/credit card,JM
+QC-1012,2026-04-12,Quezon Cty,Jack 'n Jill Piattos,2,22.00,44.00,Maya,KC
+QC-1013,2026-04-12,Quezon City,Datu Puti Vinegar 385ml,2,22.00,44.00,Maya,JM
+QC-1016,2026-04-12,Quezon City,Alaska Evaporated Milk 370ml,3,45.00,135.00,GCash,RV
+QC-1018,2026-04-12,Quezon City,Lucky Me Pancit Canton,2,16.00,32.00,Debit/Credit Card,JM
+QC-1020,2026-04-12,Quezon City,Century Tuna Flakes 155g,2,38.00,76.00,GCash ,KC
+QC-1022,2026-04-12,Quezon City,Ligo Sardines 155g,4,25.00,100.00,GCash,JM
+QC-1028,2026-04-12,Quezon City,Joy Dishwashing Liquid 250ml,1,52.00,52.00,maya,JM
+QC-1071,2026-04-12,Quezon City,Nissin Cup Noodles,2,28.00,56.00,CASH,KC
+QC-1072,2026-04-12,Quezon City,Bear Brand Powdered Milk 150g,3,62.00,186.00,Cash,JM
+CL-1017,2026-04-13,Caloocan,Rice - Dinorado (1 kg),1,58.00,58.00,Cash,AB
+CL-1025,2026-04-13,Caloocan,Silver Swan Soy Sauce 385ml,3,24.00,72.00,,RV
+CL-1044,2026-04-13,Caloocan, SkyFlakes Crackers (10s) ,3,55.00,165.00,Cash,AB
+CL-1017,2026-04-13,Caloocan,Rice - Dinorado (1 kg),1,58.00,58.00,Cash,AB
+MK-1009,2026-04-13,Marikina,Alaska Evaporated Milk 370ml,1,45.00,45.00,GCash,KC
+MK-1022,2026-04-13,Marikina,Rice - Dinorado (1 kg),1,58.00,85.00,Cash,AB
+MK-1024,2026-04-13,Marikina,Load - Globe/Smart P100,2,100.00,200.00,Cash,AB
+MK-1033,2026-04-13,Marikina,C2 Green Tea 500ml,1,30.00,30.00,Cash,RV
+MK-1041,2026-04-13,Marikina,Absolute Distilled Water 1L,1,25.00,25.00,GCash ,KC
+PS-1003,2026-04-13,Pasig,Surf Powder Detergent 70g (6s),2,60.00,₱120,Cash,RV
+PS-1010,2026-04-13,Pasig,Colgate Toothpaste 50ml,2,59.00,118.00,Cash,AB
+PS-1030,2026-04-13,Pasig,Safeguard Bar Soap,2,45.00,90.00,Debit/Credit Card,RV
+PS-1031,2026-04-13,Pasig,Nescafe 3-in-1 Twin Pack,1,14.00,14.00,Cash,AB
+PS-1050,2026-04-13,Pasig,C2 Green Tea 500ml,2,30.00,60.00,Cash,JM
+QC-1005,2026-04-13,Quezon City,Oishi Prawn Crackers,1,12.00,12.00,GCash,AB
+QC-1007,2026-04-13,Quezon City,Pandesal (10 pcs),1,50.00,50.00,GCash,JM
+QC-1032,2026-04-13,Quezon City,Surf Powder Detergent 70g (6s),1,60.00,60.00,Cash,JM
+QC-1052,2026-04-13,Quezon City,Rice - Well-milled (5 kg),3,245.00,735.00,Cash,KC
+QC-1058,2026-04-13,Quezon City,Rice - Well-milled (5 kg),1,245.00,245.00,Cash,JM
+CL-1009,2026-04-14,Caloocan,Load - Globe/Smart P50,1,50.00,50.00,Cash,AB
+CL-1012,2026-04-14,Caloocan,Colgate Toothpaste 50ml,,59.00,59.00,Debit/Credit Card,RV
+CL-1034,2026-04-14,Caloocan,Silver Swan Soy Sauce 385ml,1,24.00,24.00,Cash,AB
+CL-1041,2026-04-14,Caloocan,Gardenia Classic White Bread,1,82.00,82.00,maya,RV
+CL-1045,2026-04-14,Caloocan,Magic Sarap 8g (12s),1,48.00,48.00,Cash,RV
+PS-1020,2026-04-14,Pasig,Silver Swan Soy Sauce 385ml,1,24.00,24.00,Cash,JM
+PS-1026,2026-04-14,Pasig,Lucky Me Pancit Canton,2,16.00,32.00,Maya,KC
+PS-1041,2026-04-14,Pasig,SkyFlakes Crackers (10s),3,55.00,165.00,gcash,RV
+PS-1057,2026-04-14,Pasig,Rice - Well-milled (5 kg),1,245.00,245.00,Cash,JM
+QC-1014,2026-04-14, Quezon City,Gardenia Classic White Bread,2,82.00,164.00,GCash,KC
+QC-1041,2026-04-14,Quezon City,Gardenia Classic White Bread,2,82.00,164.00,Cash,RV
+QC-1049,2026-04-14,Quezon City,Coca-Cola 1.5L,2,78.00,156.00,GCash,AB
+QC-1080,2026-04-14,Quezon City,Load - Globe/Smart P100,1,100.00,100.00,Cash,AB
+QC-1081,2026-04-14,Quezon City,Safeguard Bar Soap,1,45.00,45.00,Gcash,JM

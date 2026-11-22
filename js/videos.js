@@ -228,6 +228,108 @@ export const VIDEOS = {
         "clip": "video/d05_c4.mp4"
       }
     ]
+  },
+  "6": {
+    "url": "",
+    "length": "13:24",
+    "intro": {
+      "title": "Introduction",
+      "start": "0:00",
+      "end": "0:42",
+      "parts": [],
+      "clip": "video/d06_c0.mp4"
+    },
+    "chapters": [
+      {
+        "title": "Chapter 1 · Look at the dirty data and profile it",
+        "start": "0:42",
+        "end": "3:12",
+        "parts": [
+          "Part 1",
+          "Part 2",
+          "Part 3"
+        ],
+        "clip": "video/d06_c1.mp4"
+      },
+      {
+        "title": "Chapter 2 · Clean text with TRIM, PROPER and SUBSTITUTE",
+        "start": "3:12",
+        "end": "5:38",
+        "parts": [
+          "Part 4"
+        ],
+        "clip": "video/d06_c2.mp4"
+      },
+      {
+        "title": "Chapter 3 · Fix list, duplicates and outliers",
+        "start": "5:38",
+        "end": "8:42",
+        "parts": [
+          "Part 5",
+          "Part 6"
+        ],
+        "clip": "video/d06_c3.mp4"
+      },
+      {
+        "title": "Chapter 4 · Power Query: the cleaning recipe",
+        "start": "8:42",
+        "end": "13:24",
+        "parts": [
+          "Part 7"
+        ],
+        "clip": "video/d06_c4.mp4"
+      }
+    ]
+  },
+  "7": {
+    "url": "",
+    "length": "9:53",
+    "intro": {
+      "title": "Introduction",
+      "start": "0:00",
+      "end": "0:40",
+      "parts": [],
+      "clip": "video/d07_c0.mp4"
+    },
+    "chapters": [
+      {
+        "title": "Chapter 1 · Derived columns with CASE and ||",
+        "start": "0:40",
+        "end": "2:35",
+        "parts": [
+          "Part 1"
+        ],
+        "clip": "video/d07_c1.mp4"
+      },
+      {
+        "title": "Chapter 2 · Validation rules: find the bad rows",
+        "start": "2:35",
+        "end": "4:47",
+        "parts": [
+          "Part 3"
+        ],
+        "clip": "video/d07_c2.mp4"
+      },
+      {
+        "title": "Chapter 3 · Protect personal data: initials and masks",
+        "start": "4:47",
+        "end": "6:28",
+        "parts": [
+          "Part 6",
+          "Part 7"
+        ],
+        "clip": "video/d07_c3.mp4"
+      },
+      {
+        "title": "Chapter 4 · Excel Data Validation and Circle Invalid Data",
+        "start": "6:28",
+        "end": "9:53",
+        "parts": [
+          "Part 4"
+        ],
+        "clip": "video/d07_c4.mp4"
+      }
+    ]
   }
 };
 

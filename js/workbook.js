@@ -298,6 +298,12 @@ export function formatValue(v, nf) {
   if (typeof v === "object") return v.value || "#ERROR!";
   if (typeof v === "boolean") return v ? "TRUE" : "FALSE";
   if (typeof v !== "number") return String(v);
+  if (nf && /y|d/i.test(nf) && !/0/.test(nf)) {         // a date format such as yyyy-mm-dd (v = Excel serial, 1900 system)
+    const d = new Date(Date.UTC(1899, 11, 30) + Math.round(v * 86400000));
+    const p2 = (n) => String(n).padStart(2, "0");
+    return nf.replace(/yyyy|yy|mm|dd|m|d/gi, (t) => ({ yyyy: d.getUTCFullYear(), yy: p2(d.getUTCFullYear() % 100), mm: p2(d.getUTCMonth() + 1),
+      dd: p2(d.getUTCDate()), m: d.getUTCMonth() + 1, d: d.getUTCDate() }[t.toLowerCase()]));
+  }
   if (nf) {
     const pct = nf.endsWith("%");
     const dec = ((nf.split(".")[1] || "").match(/0/g) || []).length;

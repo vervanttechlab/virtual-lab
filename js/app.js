@@ -1235,7 +1235,7 @@ async function viewActivity(n, actId, shareId) {
   const hasSql = act.parts.some((p) => p.type === "sql");
   const sqlEds = {};                                               // part id -> its SQL editor (filled by the parts loop below)
   if (hasSql) {
-    form.append(sqlUploadBox(), schemaPanel((t) => insertAtCursor(null, t + " ")));
+    form.append(sqlUploadBox(), schemaPanel((t) => insertAtCursor(null, t + " "), null, { day: day.day }));
     loadSql().catch((e) => toast(e.message, "bad"));
   } else if (act.sqlpad) {
     // Explore the database here (the lab's SQLTools): tables + a practice SQL box. Not graded; the query is kept on this phone.
@@ -1246,7 +1246,7 @@ async function viewActivity(n, actId, shareId) {
     form.append(el("div", { class: "part sqlpad", "data-part": "sqlpad" },
       el("div", { class: "phead" }, el("span", { class: "pprompt" }, "Explore the database"), el("span", { class: "ppts" }, "practice · not graded")),
       el("p", { class: "small muted" }, "The lab's SQLTools: open Tables to see each table's columns and keys, tap Show rows to peek at the data, and run your own queries in the box."),
-      schemaPanel((t) => insertAtCursor(pad.textarea, t + " "), (t) => peekTable(pad, t), { open: true }), pad));
+      schemaPanel((t) => insertAtCursor(pad.textarea, t + " "), (t) => peekTable(pad, t), { open: true, day: day.day }), pad));
     loadSql().catch((e) => toast(e.message, "bad"));
   }
   if (act.import && wb) {

@@ -1,6 +1,6 @@
 /* Extra Excel functions for HyperFormula, used by the DAL3 Virtual Lab.
    Adds MODE.SNGL/MODE, QUARTILE.INC/QUARTILE, PERCENTILE.INC/PERCENTILE, INTERCEPT, FORECAST.LINEAR/FORECAST,
-   XLOOKUP, AVERAGEIFS. TRUE and FALSE also work without parentheses (named expressions).
+   XLOOKUP, AVERAGEIFS, VALUE. TRUE and FALSE also work without parentheses (named expressions).
    Classic script: defines installHFExtras(lib) where lib is the HyperFormula module namespace. */
 (function (root) {
   function installHFExtras(lib) {
@@ -105,6 +105,20 @@
           return R[i] ?? err("NA");
         });
       }
+      value(ast, state) {
+        // Excel VALUE: text that looks like a number -> the number ("84", " 1,250.50 ", "45%"); anything else -> #VALUE!
+        return this.runFunction(ast.args, state, this.metadata("VALUE"), (v) => {
+          v = raw(v);
+          if (typeof v === "number") return v;
+          if (typeof v === "boolean" || v === null || v === undefined) return err("VALUE");
+          let t = String(v).trim().replace(/,(?=\d{3}(\D|$))/g, "");
+          let pct = false;
+          if (t.endsWith("%")) { pct = true; t = t.slice(0, -1).trim(); }
+          if (!/^[+-]?(\d+\.?\d*|\.\d+)([eE][+-]?\d+)?$/.test(t)) return err("VALUE");
+          const n = Number(t);
+          return pct ? n / 100 : n;
+        });
+      }
       averageifs(ast, state) {
         return this.runFunction(ast.args, state, this.metadata("AVERAGEIFS"), (avg, ...rest) => {
           const A = flat(avg);
@@ -127,6 +141,7 @@
       "FORECAST.LINEAR": { method: "forecast", parameters: [N, R, R] },
       XLOOKUP: { method: "xlookup", parameters: [{ argumentType: T.SCALAR }, R, R, { argumentType: T.SCALAR, optionalArg: true }] },
       AVERAGEIFS: { method: "averageifs", parameters: [R, R, { argumentType: T.SCALAR }], repeatLastArgs: 2 },
+      VALUE: { method: "value", parameters: [{ argumentType: T.SCALAR }] },
     };
     DAL3Extras.aliases = { MODE: "MODE.SNGL", QUARTILE: "QUARTILE.INC", PERCENTILE: "PERCENTILE.INC", FORECAST: "FORECAST.LINEAR" };
     const names = [...Object.keys(DAL3Extras.implementedFunctions), ...Object.keys(DAL3Extras.aliases)];

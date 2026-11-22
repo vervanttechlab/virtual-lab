@@ -2,6 +2,20 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v46",
+      "student": [
+        "Day 6 (Clean Data Sets) and Day 7 (Transform and Validate Data Sets) are in the lab, once your trainer opens them.",
+        "Day 7's SQL activities use a new table, april_staging: your cleaned April data, waiting to be checked. Tap Tables to see its columns.",
+        "Dates in the Day 6 and 7 workbooks are real dates now, so date formulas like =TEXT(B2,\"yyyy-mm\") and DATE(2026,4,1) work like in Excel.",
+        "New formula: VALUE turns text such as \"84\" into the number 84. New SQL word buttons: CASE WHEN, THEN, ELSE, END, NOT, ||, substr(, strftime(."
+      ],
+      "trainer": [
+        "Days 6 and 7 added (7 activities each, with quizzes). Open them on the board when you're ready. Paste the new Keys.gs into Apps Script and deploy a new version first.",
+        "Day 6.5 (Power Query) and Day 7.4 part B (Data Validation) need a PC; phone students answer the result questions and you grade their notes.",
+        "The lab database now also holds april_staging (used from Day 7; hidden from the Tables list on earlier days)."
+      ]
+    },
+    {
       "v": "dal3-lab-v45",
       "student": [
         "New My progress page: see where you are (your day and next step), each day's activities with their grade and percentage, and filters for Graded, Waiting and To do.",

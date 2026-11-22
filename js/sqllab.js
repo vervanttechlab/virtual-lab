@@ -37,7 +37,10 @@ const TABLES = {
   products: ["product_id", "product_name", "category", "unit_price", "supplier"],
   customers: ["customer_id", "first_name", "last_name", "age_group", "city", "mobile", "email", "joined_on"],
   sales: ["sale_id", "sale_date", "sale_time", "branch_id", "product_id", "customer_id", "quantity", "unit_price", "total_amount", "payment_method"],
+  april_staging: ["receipt_no", "sale_date", "branch_id", "product_id", "quantity", "unit_price", "total_amount", "payment_method", "encoded_by"],
 };
+// Tables that exist in the database but belong to a later day: hidden from the Tables list before that day.
+const SINCE = { april_staging: 7 };
 const PK = { branches: "branch_id", products: "product_id", customers: "customer_id", sales: "sale_id" };
 const FK = { "sales.branch_id": "branches", "sales.product_id": "products", "sales.customer_id": "customers" };
 
@@ -45,7 +48,7 @@ const FK = { "sales.branch_id": "branches", "sales.product_id": "products", "sal
 export function friendlyError(msg) {
   const m = String(msg || "").replace(/^Error:\s*/, "");
   let x;
-  if ((x = m.match(/no such table: (\S+)/i))) return `There is no table called "${x[1]}". The tables are: branches, products, customers, sales.`;
+  if ((x = m.match(/no such table: (\S+)/i))) return `There is no table called "${x[1]}". The tables are: branches, products, customers, sales (and april_staging from Day 7).`;
   if ((x = m.match(/no such column: (\S+)/i))) return `There is no column called "${x[1]}". Check the spelling in the Tables list (tap "Tables").`;
   if ((x = m.match(/ambiguous column name: (\S+)/i))) return `"${x[1]}" is in two of your tables. Put the table alias in front, e.g. s.${x[1].split(".").pop()}.`;
   if (/incomplete input/i.test(m)) return "The query is not finished. Check for a missing closing quote ' or bracket ).";
@@ -102,10 +105,11 @@ export function resultTable(res, max = 50) {
 /** Collapsible list of tables and columns (like the SQLTools tree). Tapping a name inserts it into the last editor. */
 /** The tables of aling_nena.db with their columns (PK / FK marked), like SQLTools' tree. Tap a name to insert it;
  *  with peek(table), each table also gets "Show rows" (SQLTools: right-click › Show Table Records). */
-export function schemaPanel(insert, peek, { open = false } = {}) {
+export function schemaPanel(insert, peek, { open = false, day = 0 } = {}) {
   const d = el("details", { class: "schema", open: open || null }, el("summary", {}, icon("db"), el("span", {}, "Tables"),
     el("span", { class: "small muted" }, "aling_nena.db · tap a name to insert it" + (peek ? " · Show rows to peek" : ""))));
   for (const [t, cols] of Object.entries(TABLES)) {
+    if (day && SINCE[t] && day < SINCE[t]) continue;
     const tb = el("button", { type: "button", class: "sname t" }, t);
     tb.addEventListener("click", () => insert(t));
     let pkBtn = "";
@@ -125,7 +129,7 @@ export function schemaPanel(insert, peek, { open = false } = {}) {
 
 const TOKENS = ["SELECT ", "* ", "FROM ", "WHERE ", "AND ", "OR ", "= ", "<> ", "> ", "< ", ">= ", "'", ", ", "; ", "( ", ") ", "% ", "LIKE ", "IN ",
   "BETWEEN ", "IS NULL ", "DISTINCT ", "ORDER BY ", "DESC ", "LIMIT ", "COUNT(*) ", "SUM(", "AVG(", "ROUND(", "MIN(", "MAX(", "AS ",
-  "INNER JOIN ", "LEFT JOIN ", "ON "];
+  "INNER JOIN ", "LEFT JOIN ", "ON ", "CASE WHEN ", "THEN ", "ELSE ", "END ", "NOT ", "|| ", "substr(", "strftime('%Y-%m', "];
 
 let lastEditor = null;
 export function insertAtCursor(ta, text) {
