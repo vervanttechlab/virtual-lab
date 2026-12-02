@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-22T17:06:30.192Z",
+ "generated": "2026-12-02T00:12:44.362Z",
  "days": [
   {
    "day": 2,
@@ -318,6 +318,63 @@
      "title": "Privacy, Ethics and Green Practices: Case Discussion",
      "mode": "Group of 3–4",
      "minutes": 25,
+     "points": 10
+    }
+   ]
+  },
+  {
+   "day": 8,
+   "tag": "day08",
+   "title": "Aggregate Data with PivotTables",
+   "unit": "Core Unit 3 · Summarize Data Sets",
+   "activities": [
+    {
+     "id": "8.0",
+     "title": "Warm-up: Which Box?",
+     "mode": "Individual",
+     "minutes": 15,
+     "points": 10
+    },
+    {
+     "id": "8.1",
+     "title": "Your First PivotTable: Revenue by Branch",
+     "mode": "Individual",
+     "minutes": 30,
+     "points": 15
+    },
+    {
+     "id": "8.2",
+     "title": "Group by Month: Month × Branch",
+     "mode": "Individual",
+     "minutes": 25,
+     "points": 15
+    },
+    {
+     "id": "8.3",
+     "title": "Categories and % of Total",
+     "mode": "Individual",
+     "minutes": 25,
+     "points": 15
+    },
+    {
+     "id": "8.4",
+     "title": "Calculated Field: Gross Profit and Margin",
+     "mode": "Pair",
+     "minutes": 35,
+     "points": 20
+    },
+    {
+     "id": "8.5",
+     "title": "Slicers, Report Connections and Refresh",
+     "mode": "Pair",
+     "minutes": 30,
+     "points": 15
+    },
+    {
+     "id": "8.6",
+     "title": "Brief Aling Nena in 2 Minutes",
+     "mode": "Group of 3–4",
+     "minutes": 30,
      "points": 10
     }
    ]
