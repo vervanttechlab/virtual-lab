@@ -1,7 +1,9 @@
-// Spreadsheet UI: grid, formula bar, symbol keypad, toolbar, sheet tabs, charts, Analysis ToolPak, Highlight rules.
+// Spreadsheet UI: grid, formula bar, symbol keypad, toolbar, sheet tabs, charts, Analysis ToolPak, Highlight rules,
+// PivotTables and slicers.
 // Works with touch (phones) and with mouse + keyboard (desktop shortcuts as in Excel).
 import { formatValue } from "./workbook.js";
 import * as ST from "./stats.js";
+import * as PV from "./pivot.js";
 import { el, modal, toast, esc, icon } from "./ui.js";
 
 const WB = window.WBCore;
@@ -107,8 +109,13 @@ export class SheetUI {
       ],
       Data: [
         grp(rb("analysis", "Data Analysis", "Analysis ToolPak: Descriptive Statistics, t-Test, Regression", () => this.analysisDialog())),
+        grp(rb("refresh", "Refresh All", "Refresh every PivotTable (Ctrl + Alt + F5)", () => {
+          const k = this.refreshPivots();
+          toast(k ? `Refreshed ${k} PivotTable(s).` : "There are no PivotTables to refresh.");
+        })),
       ],
       Insert: [
+        grp(rb("pivot", "PivotTable", "Insert › PivotTable: summarize a data list on a new sheet", () => this.pivotDialog())),
         grp(rb("chart", "Chart", "Insert a chart from the selection", () => this.chartDialog())),
       ],
     };
@@ -582,6 +589,7 @@ export class SheetUI {
       this.chartArea.append(card);
       try { this.charts.set(spec.id, this.drawChart(cv, spec)); } catch (e) { card.append(el("p", { class: "hint" }, "Chart error: " + e.message)); }
     }
+    this.renderPivotPanel();
   }
   drawChart(canvas, spec) { return drawChartOn(this.wb, canvas, spec); }
 
@@ -637,6 +645,237 @@ export class SheetUI {
         toast(err.message, "bad");
       }
     });
+  }
+
+  // ------------------------------------------------------------------ PivotTables (Insert › PivotTable) + slicers
+  /** Default source: the current sheet if it looks like a data list, else the biggest template sheet. */
+  pivotDefaultSource() {
+    const pick = (n) => { const d = this.wb.dims(n); return { n, rows: d.rows, cols: d.cols }; };
+    let best = pick(this.sheet);
+    if (best.rows < 20 || this.wb.extra[this.sheet]) {
+      best = this.wb.day.sheets.map((s) => pick(s.name)).sort((a, b) => b.rows - a.rows)[0] || best;
+    }
+    let cols = 0;
+    while (cols < best.cols && String(this.wb.value(best.n, 0, cols) ?? "").trim()) cols++;
+    let rows = best.rows;
+    while (rows > 1 && (this.wb.value(best.n, rows - 1, 0) === null || this.wb.value(best.n, rows - 1, 0) === "")) rows--;
+    return `${best.n}!A1:${WB.numToCol(Math.max(cols, 1))}${rows}`;
+  }
+  pivotSource(ref) {
+    const g = WB.parseRef(ref, this.sheet);
+    if (!g || this.wb.sid(g.sheet) === undefined) throw new Error(`Table/Range not found: ${ref}`);
+    if (g.r2 - g.r1 < 1) throw new Error("The range needs a header row and at least one data row.");
+    return PV.readSource((r, c) => this.wb.value(g.sheet, r, c), g);
+  }
+  /** Filters of a pivot = its Filters box + every slicer connected to it. */
+  pivotFilters(spec) {
+    const f = { ...(spec.filters || {}) };
+    for (const s of this.wb.specs.slicers) if (s.pivots.includes(spec.id) && s.items && s.items.length) f[s.field] = s.items;
+    return f;
+  }
+  runPivot(spec, isNew) {
+    const src = this.pivotSource(spec.src);
+    const res = PV.computePivot(src, { ...spec, filters: this.pivotFilters(spec), title: spec.title || spec.out });
+    const n = res.grid[res.grid.length - 1].length;
+    const colW = { A: 22 };
+    for (let c = 1; c < n; c++) colW[WB.numToCol(c + 1)] = 16;
+    const name = this.wb.putPivotSheet(spec.out, res, colW, isNew);
+    spec.out = name;
+    return res;
+  }
+  refreshPivots(ids) {
+    let k = 0;
+    for (const p of this.wb.specs.pivots) {
+      if (ids && !ids.includes(p.id)) continue;
+      try { this.runPivot(p, false); k++; } catch (e) { toast(`${p.out}: ${e.message}`, "bad"); }
+    }
+    return k;
+  }
+  pivotDialog(existing) {
+    let srcRef = existing ? existing.src : this.pivotDefaultSource();
+    let src;
+    try { src = this.pivotSource(srcRef); } catch (e) { toast(e.message, "bad"); return; }
+    const spec = existing ? JSON.parse(JSON.stringify(existing))
+      : { src: srcRef, out: "", rows: [], cols: null, values: [], group: {}, filters: {}, calc: [], sort: null, slicerFields: [] };
+    spec.calc = spec.calc || [];
+    spec.group = spec.group || {};
+    spec.slicerFields = this.wb.specs.slicers.filter((s) => existing && s.pivots.includes(existing.id)).map((s) => s.field);
+    const f = el("form", { class: "form pivotform" });
+    const opt = (list, cur, none) => (none ? [`<option value="">${none}</option>`] : []).concat(list.map((x) => `<option${x === cur ? " selected" : ""}>${esc(x)}</option>`)).join("");
+    const dateFields = () => src.fields.filter((x) => PV.looksLikeDate(x, src.records));
+    let read = () => {};
+    const draw = () => {
+      const fields = src.fields, all = [...fields, ...spec.calc.map((c) => c.name)];
+      const v = [0, 1, 2].map((i) => spec.values[i] || { field: "", fn: "sum", show: "none", name: "" });
+      const dates = dateFields().filter((d) => spec.rows.includes(d) || spec.cols === d);
+      const FMTS = [["", "Format: automatic"], ["#,##0.00", "Number 1,234.00"], ["0", "Whole number"], ["0.0%", "Percentage 0.0%"]];
+      const SHOW = [["none", "No Calculation"], ["grand", "% of Grand Total"], ["col", "% of Column Total"], ["row", "% of Row Total"]];
+      f.innerHTML = `
+        <p class="hint">Like Excel's <b>PivotTable Fields</b> pane: choose a field for each box. The result goes on its own sheet. Tap <b>Refresh</b> later if the data changes.</p>
+        <label>Table/Range <input name="src" value="${esc(srcRef)}"></label>
+        <label>New sheet name <input name="out" value="${esc(spec.out || "")}" placeholder="PivotTable" ${existing ? "disabled" : ""}></label>
+        <fieldset class="pvbox"><legend>ROWS</legend>
+          <select name="row1">${opt(fields, spec.rows[0], "(none)")}</select>
+          <select name="row2">${opt(fields, spec.rows[1], "(second row field: none)")}</select></fieldset>
+        <fieldset class="pvbox"><legend>COLUMNS</legend><select name="col">${opt(fields, spec.cols, "(none)")}</select></fieldset>
+        ${dates.length ? `<label class="row"><input name="grp" type="checkbox" ${dates.every((d) => spec.group[d] === "month") ? "checked" : ""}> Group ${esc(dates.join(", "))} by <b>Months</b> (right-click › Group… › Months)</label>` : ""}
+        <fieldset class="pvbox"><legend>VALUES</legend>
+          ${v.map((x, i) => `<div class="pvval">
+            <select name="vf${i}">${opt(all, x.field, i ? "(none)" : "(choose a field)")}</select>
+            <select name="vfn${i}" title="Summarize value field by">${["sum", "count", "average"].map((k) => `<option value="${k}"${x.fn === k ? " selected" : ""}>${PV.FN_LABEL[k]}</option>`).join("")}</select>
+            <select name="vsh${i}" title="Show Values As">${SHOW.map(([k, t]) => `<option value="${k}"${x.show === k ? " selected" : ""}>${t}</option>`).join("")}</select>
+            <select name="vfmt${i}" title="Value Field Settings › Number Format">${FMTS.map(([k, t]) => `<option value="${k}"${(x.fmt || "") === k ? " selected" : ""}>${t}</option>`).join("")}</select>
+            <input name="vnm${i}" value="${esc(x.name || "")}" placeholder="Custom name (e.g. Revenue)"></div>`).join("")}
+        </fieldset>
+        <fieldset class="pvbox"><legend>CALCULATED FIELDS</legend>
+          <p class="hint">PivotTable Analyze › Fields, Items &amp; Sets › Calculated Field. A calculated field always works on the <b>sums</b>.</p>
+          <div class="pvcalc">${spec.calc.map((c, i) => `<div class="pvcrow"><b>${esc(c.name)}</b> <code>${esc(c.formula)}</code> <button type="button" class="btn small" data-delcalc="${i}">Delete</button></div>`).join("")}</div>
+          <div class="pvval"><input name="cname" placeholder="Name, e.g. Gross_Profit"><input name="cform" placeholder="Formula, e.g. =Total_Amount - Cost_Amount"></div>
+          <div class="pvfields">${all.map((x) => `<button type="button" class="chip" data-ins="${esc(x)}">${esc(x)}</button>`).join("")}</div>
+          <button type="button" class="btn small" data-addcalc>Add</button></fieldset>
+        <fieldset class="pvbox"><legend>FILTERS · SLICERS</legend>
+          <p class="hint">Tick a field to get a <b>slicer</b> (buttons under the pivot). Tap a button to filter.</p>
+          <div class="pvfields">${fields.map((x) => `<label class="chip"><input type="checkbox" name="sl" value="${esc(x)}" ${spec.slicerFields.includes(x) ? "checked" : ""}> ${esc(x)}</label>`).join("")}</div></fieldset>
+        <label>Sort rows <select name="sort"><option value="">A → Z (as Excel shows them)</option>
+          <option value="desc"${spec.sort && spec.sort.dir === "desc" ? " selected" : ""}>Largest to Smallest (by the first value)</option>
+          <option value="asc"${spec.sort && spec.sort.dir === "asc" ? " selected" : ""}>Smallest to Largest (by the first value)</option></select></label>
+        <div class="actions"><button class="btn" type="button" data-cancel>Cancel</button><button class="btn primary" type="submit">OK</button></div>`;
+      f.querySelectorAll("[data-cancel]").forEach((c) => c.addEventListener("click", () => m && m.close()));
+      f.querySelectorAll("[data-ins]").forEach((b) => b.addEventListener("click", () => {
+        const t = f.cform, cur = t.value || "=";
+        t.value = cur + (/[=\s(+\-*/]$/.test(cur) ? "" : " ") + b.dataset.ins + " ";
+        t.focus();
+      }));
+      f.querySelectorAll("[data-delcalc]").forEach((b) => b.addEventListener("click", () => { read(); spec.calc.splice(Number(b.dataset.delcalc), 1); draw(); }));
+      f.querySelector("[data-addcalc]").addEventListener("click", () => {
+        read();
+        const name = f.cname.value.trim(), formula = f.cform.value.trim();
+        const names = [...src.fields, ...spec.calc.map((c) => c.name)];
+        if (!/^[A-Za-z_][A-Za-z0-9_]*$/.test(name)) return toast("Name: letters, numbers and _ only, e.g. Gross_Profit", "bad");
+        if (names.some((n) => n.toLowerCase() === name.toLowerCase())) return toast(`"${name}" is already a field name.`, "bad");
+        try { PV.compileFormula(formula, names); } catch (e) { return toast(e.message, "bad"); }
+        spec.calc.push({ name, formula: formula.startsWith("=") ? formula : "=" + formula });
+        draw();
+        toast(`Calculated field ${name} added. Choose it in VALUES.`);
+      });
+      f.src.addEventListener("change", () => {
+        try { src = this.pivotSource(f.src.value.trim()); srcRef = f.src.value.trim(); read(); draw(); } catch (e) { toast(e.message, "bad"); }
+      });
+      for (const n of ["row1", "row2", "col"]) f[n].addEventListener("change", () => {
+        read();
+        for (const d of dateFields()) if ((spec.rows.includes(d) || spec.cols === d) && spec.group[d] === undefined) spec.group[d] = "month";   // Excel 365 auto-groups dates
+        draw();
+      });
+    };
+    read = () => {
+      if (!f.row1) return;
+      spec.rows = [f.row1.value, f.row2.value].filter(Boolean);
+      spec.cols = f.col.value || null;
+      if (f.grp) for (const d of dateFields()) if (spec.rows.includes(d) || spec.cols === d) spec.group[d] = f.grp.checked ? "month" : "";
+      spec.values = [0, 1, 2].map((i) => ({ field: f["vf" + i].value, fn: f["vfn" + i].value, show: f["vsh" + i].value, fmt: f["vfmt" + i].value,
+        name: f["vnm" + i].value.trim() }))
+        .filter((x) => x.field);
+      spec.sort = f.sort.value ? { by: 0, dir: f.sort.value } : null;
+      spec.slicerFields = [...f.querySelectorAll("input[name=sl]:checked")].map((x) => x.value);
+      if (!existing) spec.out = f.out.value.trim();
+    };
+    let m = null;
+    draw();
+    m = modal(existing ? `PivotTable ${existing.out}` : "Insert PivotTable", f, { wide: true });
+    f.addEventListener("submit", (e) => {
+      e.preventDefault();
+      read();
+      spec.src = srcRef;
+      for (const k of Object.keys(spec.group)) if (!spec.group[k]) delete spec.group[k];
+      if (!spec.values.length) return toast("Choose at least one field in VALUES (e.g. Total_Amount).", "bad");
+      try {
+        if (!existing) {
+          spec.id = Math.random().toString(36).slice(2, 9);
+          spec.out = spec.out || "PivotTable";
+        }
+        PV.computePivot(src, { ...spec, filters: {} });          // check the fields and formulas before touching the sheet
+        const fields = spec.slicerFields;
+        delete spec.slicerFields;
+        // slicers: one per ticked field connected to this pivot; unticked ones are disconnected (and dropped if unused)
+        this.wb.specs.slicers = this.wb.specs.slicers
+          .map((s) => (s.pivots.includes(spec.id) && !fields.includes(s.field) ? { ...s, pivots: s.pivots.filter((x) => x !== spec.id) } : s))
+          .filter((s) => s.pivots.length);
+        for (const fld of fields) {
+          if (!this.wb.specs.slicers.some((s) => s.field === fld && s.pivots.includes(spec.id)))
+            this.wb.specs.slicers.push({ id: Math.random().toString(36).slice(2, 9), field: fld, items: [], pivots: [spec.id] });
+        }
+        const res = this.runPivot(spec, !existing);
+        this.wb.addSpec("pivots", spec);
+        m.close();
+        toast(`PivotTable on sheet "${spec.out}": ${res.info.rowItems} row item(s), ${res.info.records} of ${res.info.of} rows used.`);
+      } catch (err) {
+        toast(err.message, "bad");
+      }
+    });
+  }
+  /** Pivot toolbar + slicer panels under the grid of a pivot sheet. */
+  renderPivotPanel() {
+    const pivots = (this.wb.specs.pivots || []).filter((p) => p.out === this.sheet);
+    for (const p of pivots) {
+      const card = el("div", { class: "pvcard" });
+      const head = el("div", { class: "pvhead" }, el("b", {}, `PivotTable ${p.out}`), el("span", { class: "small muted" }, ` from ${p.src}`));
+      if (!this.opts.readOnly) {
+        const ed = el("button", { class: "btn small", type: "button", title: "Change the fields (PivotTable Fields pane)" }, icon("pivot"), " Fields");
+        ed.addEventListener("click", () => this.pivotDialog(p));
+        const rf = el("button", { class: "btn small", type: "button", title: "Refresh (Alt + F5): read the data again" }, icon("refresh"), " Refresh");
+        rf.addEventListener("click", () => { this.refreshPivots([p.id]); toast("Refreshed: the pivot now shows the latest data."); });
+        head.append(ed, rf);
+      }
+      card.append(head);
+      const slicers = this.wb.specs.slicers.filter((s) => s.pivots.includes(p.id));
+      let src = null;
+      if (slicers.length) { try { src = this.pivotSource(p.src); } catch (e) { /* the source range is gone */ } }
+      for (const s of slicers) {
+        const items = src ? PV.fieldItems(src, s.field, p.group) : [];
+        const box = el("div", { class: "slicer" });
+        const multi = el("button", { class: "chip" + (s.multi ? " on" : ""), type: "button", title: "Multi-Select (like Ctrl + click)" }, "☰ Multi");
+        const clr = el("button", { class: "chip", type: "button", title: "Clear Filter (Alt + C)" }, icon("slicer"), " ✕");
+        box.append(el("div", { class: "slhead" }, el("b", {}, s.field.replace(/_/g, " ")), el("span", { class: "grow" }),
+          this.opts.readOnly ? "" : multi, this.opts.readOnly ? "" : clr));
+        const btns = el("div", { class: "slbtns" });
+        for (const it of items) {
+          const on = !s.items.length || s.items.includes(it);
+          const b = el("button", { class: "slbtn" + (on ? " on" : ""), type: "button" }, String(it));
+          if (this.opts.readOnly) b.disabled = true;
+          b.addEventListener("click", () => {
+            if (s.multi) {
+              const cur = s.items.length ? [...s.items] : [];
+              s.items = cur.includes(it) ? cur.filter((x) => x !== it) : [...cur, it];
+              if (s.items.length === items.length) s.items = [];
+            } else s.items = s.items.length === 1 && s.items[0] === it ? [] : [it];
+            this.refreshPivots(s.pivots);
+            this.wb.addSpec("slicers", s);
+          });
+          btns.append(b);
+        }
+        multi.addEventListener("click", () => { s.multi = !s.multi; this.wb.addSpec("slicers", s); });
+        clr.addEventListener("click", () => { s.items = []; this.refreshPivots(s.pivots); this.wb.addSpec("slicers", s); });
+        box.append(btns);
+        // Report Connections: connect this slicer to other pivots built from the same source
+        const others = this.wb.specs.pivots.filter((o) => o.id !== p.id && o.src === p.src);
+        if (others.length && !this.opts.readOnly) {
+          const rc = el("details", { class: "small rconn" }, el("summary", {}, "Report Connections…"));
+          for (const o of others) {
+            const cb = el("input", { type: "checkbox" });
+            cb.checked = s.pivots.includes(o.id);
+            cb.addEventListener("change", () => {
+              s.pivots = cb.checked ? [...new Set([...s.pivots, o.id])] : s.pivots.filter((x) => x !== o.id);
+              this.refreshPivots([o.id]);
+              this.wb.addSpec("slicers", s);
+            });
+            rc.append(el("label", { class: "row" }, cb, ` ${o.out}`));
+          }
+          box.append(rc);
+        }
+        card.append(box);
+      }
+      this.chartArea.append(card);
+    }
   }
 
   highlightDialog() {

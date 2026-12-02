@@ -1139,3 +1139,27 @@ a.prow:hover { text-decoration: none; background: var(--panel-2); }
 .sqlup-res li { display: flex; align-items: center; gap: 6px; }
 .sqlup-res li.ok .ic { color: var(--good); width: 14px; height: 14px; }
 .sqlup-res li.miss { color: var(--muted); }
+
+/* PivotTables (v47): output sheet styles, the pivot card with slicers under the grid, and the Insert PivotTable form */
+table.grid td.s-b { font-weight: 700; font-size: 14px; color: var(--accent); }
+table.grid td.s-m { color: var(--muted); font-style: italic; }
+table.grid td.s-t { font-weight: 700; background: var(--panel-2, #f3f2f1); box-shadow: inset 0 1px 0 var(--line-strong); }
+.pvcard { background: var(--panel); border: 1px solid var(--line); padding: 8px; display: grid; gap: 8px; }
+.pvhead { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pvhead b { margin-right: 4px; }
+.pvhead .btn { display: inline-flex; align-items: center; gap: 4px; }
+.slicer { border: 1px solid var(--line-strong); padding: 6px 8px 8px; background: var(--bg); }
+.slhead { display: flex; align-items: center; gap: 6px; margin-bottom: 6px; }
+.slhead .grow { flex: 1; }
+.slbtns { display: flex; flex-wrap: wrap; gap: 6px; }
+.slbtn { min-height: 36px; padding: 0 12px; border: 1px solid var(--line-strong); background: var(--panel); color: var(--muted); font: inherit; font-size: 13px; cursor: pointer; }
+.slbtn.on { background: #DDEBF7; border-color: #5B9BD5; color: #1F4E79; font-weight: 600; }
+.slbtn:disabled { cursor: default; }
+.rconn { margin-top: 6px; }
+.pivotform .pvbox { border: 1px solid var(--line-strong); padding: 6px 8px 8px; margin: 0 0 10px; }
+.pivotform .pvbox legend { font: 700 11px var(--ui); letter-spacing: .06em; color: var(--accent); padding: 0 4px; }
+.pivotform .pvbox select, .pivotform .pvbox input { margin: 2px 0; }
+.pivotform .pvval { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 6px; margin-bottom: 6px; }
+.pivotform .pvfields { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
+.pivotform .pvfields label.chip { display: inline-flex; margin: 0; font-weight: 400; color: var(--ink); }
+.pivotform .pvcrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 4px; }

@@ -2,6 +2,19 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v47",
+      "student": [
+        "Day 8 (Aggregate Data with PivotTables) is in the lab, once your trainer opens it.",
+        "New in the Workbook: Insert › PivotTable. Choose fields for Rows, Columns and Values, group dates by month, show % of total, and add calculated fields such as Gross_Profit.",
+        "Slicers: tick a field in the PivotTable form to get filter buttons under the pivot. Tap a button to filter, ✕ to clear. Refresh reads the data again after you change it."
+      ],
+      "trainer": [
+        "Day 8 added (PivotTables). Phone students build pivots with Insert › PivotTable and type the results into the Answers sheet; the yellow cells are checked automatically.",
+        "Each student's pivots and slicers are saved with the workbook, so you see them in the submission.",
+        "Paste the new Keys.gs into Apps Script and deploy a new version (Check.gs is unchanged)."
+      ]
+    },
+    {
       "v": "dal3-lab-v46",
       "student": [
         "Day 6 (Clean Data Sets) and Day 7 (Transform and Validate Data Sets) are in the lab, once your trainer opens them.",

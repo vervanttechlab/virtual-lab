@@ -8,7 +8,9 @@ export class Workbook {
     this.day = day;
     saved = saved || {};
     this.extra = saved.extra || {};                 // {name: sheetJSON}
-    this.specs = { charts: [], analyses: [], rules: [], ...(saved.specs || {}) };
+    this.specs = { charts: [], analyses: [], rules: [], pivots: [], slicers: [], ...(saved.specs || {}) };
+    this.specs.pivots = this.specs.pivots || [];
+    this.specs.slicers = this.specs.slicers || [];
     this.fmt = saved.fmt || {};                     // {"Sheet!A1": numFmt}
     this.edits = {};
     this.meta = {};
@@ -241,6 +243,34 @@ export class Workbook {
     this._emit({ sheet: n, newSheet: true });
     return n;
   }
+  /** Write (or rewrite) a PivotTable's output sheet. grid/fmts/styles come from pivot.js computePivot(). */
+  putPivotSheet(name, res, colW, isNew) {
+    const cells = {};
+    res.grid.forEach((row, r) => row.forEach((v, c) => {
+      if (v === null || v === undefined || v === "") return;
+      cells[WB.addr(r, c)] = [typeof v === "number" && !Number.isFinite(v) ? "#DIV/0!" : v, (res.styles[r] || [])[c] || "", (res.fmts[r] || [])[c] || ""];
+    }));
+    const sh = { name, rows: Math.max(res.grid.length, 1), cols: Math.max(...res.grid.map((x) => x.length), 1), colW: colW || {}, cells };
+    if (isNew) {
+      let n = (name || "PivotTable").replace(/[!'\[\]*?:/\\]/g, "").slice(0, 28) || "PivotTable";
+      let k = 2;
+      const base = n;
+      while (this.sid(n) !== undefined) n = `${base} (${k++})`;
+      sh.name = n;
+      this.extra[n] = sh;
+      this.meta[n] = sh;
+      this.hf.addSheet(n);
+      this.hf.setSheetContent(this.sid(n), WB.sheetArray(sh, {}));
+      this._emit({ sheet: n, newSheet: true });
+      return n;
+    }
+    for (const k of Object.keys(this.edits)) if (k.startsWith(name + "!")) delete this.edits[k];
+    this.extra[name] = sh;
+    this.meta[name] = sh;
+    this.hf.setSheetContent(this.sid(name), WB.sheetArray(sh, {}));
+    this._emit({ sheet: name, range: { r1: 0, c1: 0, r2: sh.rows, c2: sh.cols }, full: true });
+    return name;
+  }
   removeExtraSheet(name) {
     if (!this.extra[name]) return;
     this.hf.removeSheet(this.sid(name));
@@ -248,6 +278,9 @@ export class Workbook {
     delete this.meta[name];
     for (const k of Object.keys(this.edits)) if (k.startsWith(name + "!")) delete this.edits[k];
     this.specs.analyses = this.specs.analyses.filter((a) => a.out !== name);
+    const gone = new Set(this.specs.pivots.filter((p) => p.out === name).map((p) => p.id));
+    this.specs.pivots = this.specs.pivots.filter((p) => !gone.has(p.id));
+    this.specs.slicers = this.specs.slicers.map((s) => ({ ...s, pivots: s.pivots.filter((id) => !gone.has(id)) })).filter((s) => s.pivots.length);
     this._emit({ removed: name });
   }
 
