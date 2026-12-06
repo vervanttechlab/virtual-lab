@@ -330,6 +330,59 @@ export const VIDEOS = {
         "clip": "video/d07_c4.mp4"
       }
     ]
+  },
+  "8": {
+    "url": "",
+    "length": "13:39",
+    "intro": {
+      "title": "Introduction",
+      "start": "0:00",
+      "end": "0:40",
+      "parts": [],
+      "clip": "video/d08_c0.mp4"
+    },
+    "chapters": [
+      {
+        "title": "Chapter 1 · Your first PivotTable",
+        "start": "0:40",
+        "end": "4:12",
+        "parts": [
+          "Part 1",
+          "Part 2",
+          "Part 3"
+        ],
+        "clip": "video/d08_c1.mp4"
+      },
+      {
+        "title": "Chapter 2 · Group by month and % of column total",
+        "start": "4:12",
+        "end": "6:39",
+        "parts": [
+          "Part 4"
+        ],
+        "clip": "video/d08_c2.mp4"
+      },
+      {
+        "title": "Chapter 3 · % of total and calculated fields",
+        "start": "6:39",
+        "end": "10:10",
+        "parts": [
+          "Part 5",
+          "Part 6"
+        ],
+        "clip": "video/d08_c3.mp4"
+      },
+      {
+        "title": "Chapter 4 · Slicers and Refresh",
+        "start": "10:10",
+        "end": "13:39",
+        "parts": [
+          "Part 7",
+          "Part 8"
+        ],
+        "clip": "video/d08_c4.mp4"
+      }
+    ]
   }
 };
 
