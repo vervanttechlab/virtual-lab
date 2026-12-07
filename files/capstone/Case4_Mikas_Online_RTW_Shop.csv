@@ -1,0 +1,1539 @@
+﻿Order_ID,Order_Date,Platform,Province,Region,Product,Size,Price,Shipping_Fee,Payment_Method,Courier,Status,Days_to_Deliver
+MK-00001,2026-01-05,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,699,0,Card,Courier 2,Delivered,2
+MK-00002,2026-01-05,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,M,399,135,COD,Courier 2,Delivered,7
+MK-00003,2026-01-05,Marketplace App B,Davao,Region XI,Maxi Dress,M,699,135,COD,Courier 2,Returned to Sender,7
+MK-00004,2026-01-05,Marketplace App B,Pampanga,Region III,Ribbed Tank Top,L,199,85,COD,Courier 2,Returned to Sender,4
+MK-00005,2026-01-05,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,3
+MK-00006,2026-01-05,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,1
+MK-00007,2026-01-05,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,4
+MK-00008,2026-01-05,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Delivered,3
+MK-00009,2026-01-05,Marketplace App B,Cebu,Region VII,Wide-leg Pants,XL,549,135,E-wallet,Courier 1,Delivered,6
+MK-00010,2026-01-05,Marketplace App A,Laguna,Region IV-A,Oversized Tee,S,299,85,COD,Courier 1,Delivered,3
+MK-00011,2026-01-05,Marketplace App A,Davao,Region XI,Wide-leg Pants,L,549,135,Card,Courier 1,Delivered,6
+MK-00012,2026-01-05,Facebook Page,Cavite,Region IV-A,Cardigan,L,459,85,COD,Courier 2,Delivered,3
+MK-00013,2026-01-05,Facebook Page,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 2,Delivered,4
+MK-00014,2026-01-05,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,M,₱199,85,COD,Courier 2,Delivered,2
+MK-00015,2026-01-05,Marketplace App A,Palawan,Region IV-B,Cardigan,XL,459,135,COD,Courier 3,Returned to Sender,10
+MK-00016,2026-01-05,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,M,399,135,COD,Courier 2,Returned to Sender,6
+MK-00017,2026-01-05,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,2
+MK-00018,2026-01-05,Marketplace App B,Palawan,Region IV-B,Oversized Tee,S,299,135,E-wallet,Courier 1,Delivered,7
+MK-00019,2026-01-06,Marketplace App A,Metro Manila,NCR,Oversized Tee,S,299,85,COD,Courier 2,Delivered,2
+MK-00020,2026-01-06,Marketplace App B,Cagayan,Region II,Denim Shorts,L,399,135,COD,Courier 3,Returned to Sender,9
+MK-00021,2026-01-06,Marketplace App B,Bulacan,Region III,Denim Shorts,M,399,85,E-wallet,Courier 2,Delivered,4
+MK-00022,2026-01-06,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 2,Delivered,2
+MK-00023,2026-01-06,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,₱399,85,COD,Courier 2,Delivered,3
+MK-00024,2026-01-06,Marketplace App A,Cebu,Region VII,Cardigan,XL,459,135,COD,Courier 2,Delivered,5
+MK-00025,2026-01-06,Marketplace App B,Metro Manila,NCR,Oversized Tee,S,299,85,E-wallet,Courier 1,Delivered,1
+MK-00026,2026-01-06,Marketplace App A,Cebu,Region VII,Denim Shorts,XL,399,135,COD,Courier 1,Returned to Sender,5
+MK-00027,2026-01-06,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 3,Returned to Sender,5
+MK-00028,2026-01-06,Marketplace App B,Cebu City,Region VII,Denim Shorts,L,399,135,COD,Courier 3,Delivered,8
+MK-00029,2026-01-06,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,2
+MK-00030,2026-01-06,Facebook Page,Cavite,Region IV-A,Cardigan,L,459,85,COD,Courier 2,Delivered,3
+MK-00031,2026-01-06,Marketplace App A,Bulacan,Region III,Denim Shorts,XL,399,85,COD,Courier 2,Delivered,5
+MK-00032,2026-01-06,Marketplace App A,Cagayan,Region II,Denim Shorts,M,399,135,E-wallet,Courier 2,Delivered,7
+MK-00033,2026-01-06,Marketplace App B,Cagayan,Region II,Oversized Tee,M,299,135,E-wallet,Courier 2,Delivered,6
+MK-00034,2026-01-06,Marketplace App B,Cebu,Region VII,Maxi Dress,L,699,135,E-wallet,Courier 2,Returned to Sender,7
+MK-00035,2026-01-06,Marketplace App B,Sulu,BARMM,Wide-leg Pants,XL,549,135,COD,Courier 2,Cancelled,
+MK-00036,2026-01-06,Facebook Page,Cavite,Region IV-A,Maxi Dress,M,699,85,COD,Courier 2,Returned to Sender,3
+MK-00037,2026-01-06,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,1
+MK-00038,2026-01-06,Marketplace App A,Palawan,Region IV-B,Cardigan,L,459,135,COD,Courier 3,Returned to Sender,11
+MK-00039,2026-01-06,Marketplace App B,Palawan,Region IV-B,Oversized Tee,XL,299,135,Card,Courier 2,Delivered,9
+MK-00040,2026-01-07,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,3
+MK-00041,2026-01-07,Facebook Page,Bulacan,Region III,Wide-leg Pants,M,549,85,COD,Courier 1,Returned to Sender,4
+MK-00042,2026-01-07,Marketplace App A,Laguna,Region IV-A,Denim Shorts,L,399,85,COD,Courier 2,Cancelled,
+MK-00043,2026-01-07,Marketplace App B,Cebu,Region VII,Ribbed Tank Top,S,199,135,E-wallet,Courier 1,Delivered,6
+MK-00044,2026-01-07,Facebook Page,Palawan,Region IV-B,Oversized Tee,M,299,135,E-wallet,Courier 3,Delivered,11
+MK-00045,2026-01-07,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,E-wallet,Courier 1,Delivered,4
+MK-00046,2026-01-07,Marketplace App B,Pampanga,Region III,Oversized Tee,M,299,85,COD,Courier 2,Delivered,2
+MK-00047,2026-01-07,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,2
+MK-00048,2026-01-07,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 3,Returned to Sender,5
+MK-00049,2026-01-07,Marketplace App B,Palawan,Region IV-B,Wide-leg Pants,S,₱549,135,Card,Courier 1,Delivered,8
+MK-00050,2026-01-07,Marketplace App A,Cebu,Region VII,Oversized Tee,L,299,135,COD,Courier 2,,7
+MK-00051,2026-01-07,Marketplace App B,Cavite,Region IV-A,Wide-leg Pants,L,549,85,COD,Courier 1,Delivered,4
+MK-00052,2026-01-07,Marketplace App B,Cebu,Region VII,Cardigan,S,459,135,E-wallet,Courier 2,Delivered,7
+MK-00053,2026-01-07,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,E-wallet,Courier 2,Delivered,5
+MK-00054,07-Jan-2026,Marketplace App A,Pampanga,Region III,Maxi Dress,M,699,85,E-wallet,Courier 2,Delivered,5
+MK-00055,2026-01-07,Marketplace App A,Cebu City,Region VII,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,7
+MK-00056,2026-01-07,Marketplace App A,Samar,Region VIII,Maxi Dress,M,699,135,E-wallet,Courier 3,Delivered,12
+MK-00057,2026-01-07,Facebook Page,Bulacan,Region III,Denim Shorts,M,399,85,COD,Courier 1,Delivered,3
+MK-00058,2026-01-07,Facebook Page,Davao del Sur,Region XI,Oversized Tee,M,299,135,E-wallet,Courier 2,Delivered,9
+MK-00059,2026-01-07,Marketplace App B,Bulacan,Region III,Cardigan,XL,459,85,E-wallet,Courier 1,Delivered,3
+MK-00060,2026-01-07,Marketplace App A,Laguna,Region IV-A,Cardigan,L,459,85,COD,Courier 2,Delivered,5
+MK-00061,2026-01-08,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,E-wallet,Courier 1,Delivered,2
+MK-00062,2026-01-08,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 1,Delivered,3
+MK-00063,2026-01-08,Marketplace App A,metro manila,NCR,Wide-leg Pants,M,549,0,Card,Courier 1,Cancelled,
+MK-00064,2026-01-08,Facebook Page,Metro Manila,NCR,Wide-leg Pants,L,549,0,E-wallet,Courier 1,Delivered,3
+MK-00065,2026-01-08,Marketplace App B,NCR,NCR,Maxi Dress,M,699,0,COD,Courier 1,Delivered,1
+MK-00066,2026-01-08,Marketplace App A,Samar,Region VIII,Maxi Dress,L,699,135,COD,Courier 2,Returned to Sender,10
+MK-00067,2026-01-08,Marketplace App A,Cebu,Region VII,Cardigan,M,459,135,COD,Courier 2,Delivered,7
+MK-00068,2026-01-08,Facebook Page,Laguna,Region IV-A,Cardigan,M,459,85,COD,Courier 1,Cancelled,
+MK-00069,2026-01-08,Facebook Page,Iloilo,Region VI,Cardigan,M,459,135,COD,Courier 1,Delivered,5
+MK-00070,2026-01-08,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,E-wallet,Courier 1,Delivered,6
+MK-00071,2026-01-08,Marketplace App A,Bulacan,Region III,Wide-leg Pants,L,549,85,COD,Courier 1,Returned to Sender,2
+MK-00072,2026-01-08,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,2
+MK-00073,2026-01-08,Marketplace App A,Palawan,Region IV-B,Ribbed Tank Top,L,199,135,COD,Courier 1,Returned to Sender,7
+MK-00074,2026-01-08,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,L,549,85,E-wallet,Courier 1,Delivered,5
+MK-00075,2026-01-09,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,2
+MK-00076,2026-01-09,Marketplace App A,NCR,NCR,Ribbed Tank Top,XL,199,85,COD,Courier 2,Delivered,2
+MK-00077,01/09/2026,Marketplace App B,Cebu,Region VII,Cardigan,M,459,135,COD,Courier 3,Delivered,7
+MK-00078,2026-01-09,Marketplace App A,Pampanga,Region III,Oversized Tee,S,299,85,E-wallet,Courier 3,Delivered,8
+MK-00079,2026-01-09,Marketplace App B,Davao del Sur,Region XI,Ribbed Tank Top,S,₱199,135,COD,Courier 1,Returned to Sender,8
+MK-00080,2026-01-09,Marketplace App B,Cavite,Region IV-A,Cardigan,XL,459,85,COD,Courier 3,Returned to Sender,7
+MK-00081,2026-01-09,Marketplace App B,metro manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,4
+MK-00082,2026-01-09,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Delivered,4
+MK-00083,2026-01-09,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 3,Delivered,7
+MK-00084,2026-01-09,Marketplace App B,Bulacan,Region III,Denim Shorts,M,399,85,COD,Courier 1,Returned to Sender,5
+MK-00085,2026-01-09,Facebook Page,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 1,Delivered,2
+MK-00086,2026-01-09,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 3,Delivered,6
+MK-00087,2026-01-09,Marketplace App A,Palawan,Region IV-B,Cardigan,S,459,135,COD,Courier 1,Returned to Sender,10
+MK-00088,2026-01-09,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 2,Cancelled,
+MK-00089,2026-01-09,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,L,199,135,COD,Courier 2,Delivered,6
+MK-00090,2026-01-09,Marketplace App B,Cebu,Region VII,Maxi Dress,M,699,135,COD,Courier 1,Delivered,5
+MK-00091,2026-01-09,Marketplace App A,Bulacan,Region III,Denim Shorts,M,399,85,E-wallet,Courier 3,Delivered,6
+MK-00092,2026-01-09,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,L,549,85,COD,Courier 2,Delivered,3
+MK-00093,2026-01-09,Marketplace App A,Bulacan,Region III,Maxi Dress,L,699,85,COD,Courier 1,Delivered,5
+MK-00094,2026-01-09,Marketplace App B,Cavite,Region IV-A,Oversized Tee,XL,299,85,COD,Courier 2,Delivered,5
+MK-00095,2026-01-10,Facebook Page,Bulacan,Region III,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,5
+MK-00096,2026-01-10,Facebook Page,Bulacan,Region III,Wide-leg Pants,M,549,85,Card,Courier 1,Delivered,4
+MK-00097,2026-01-10,Marketplace App B,Bulacan,Region III,Wide-leg Pants,S,549,85,COD,Courier 1,Returned to Sender,5
+MK-00098,2026-01-10,Marketplace App A,Cagayan,Region II,Wide-leg Pants,L,549,135,COD,Courier 1,Returned to Sender,8
+MK-00099,2026-01-10,Facebook Page,Sulu,BARMM,Ribbed Tank Top,L,199,135,COD,Courier 1,Returned to Sender,12
+MK-00100,2026-01-10,Facebook Page,Laguna,Region IV-A,Maxi Dress,M,699,85,COD,Courier 2,Delivered,3
+MK-00101,01/10/2026,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,L,199,135,COD,Courier 1,Delivered,5
+MK-00102,2026-01-10,Marketplace App A,Cagayan,Region II,Wide-leg Pants,L,549,135,E-wallet,Courier 3,Delivered,8
+MK-00103,2026-01-10,Marketplace App A,Cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 3,Delivered,7
+MK-00104,2026-01-10,Facebook Page,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 2,Delivered,4
+MK-00105,2026-01-10,Marketplace App A,Manila,NCR,Oversized Tee,XL,299,85,E-wallet,Courier 1,Delivered,3
+MK-00106,2026-01-10,Marketplace App B,Cebu,Region VII,Oversized Tee,L,299,135,E-wallet,Courier 1,Delivered,4
+MK-00107,2026-01-10,Marketplace App A,Zamboanga del Sur,Region IX,Maxi Dress,L,699,135,COD,Courier 2,Delivered,8
+MK-00108,2026-01-10,Marketplace App A,Cavite,Region IV-A,Oversized Tee,S,299,85,E-wallet,Courier 1,Delivered,4
+MK-00109,2026-01-10,Facebook Page,Davao del Sur,Region XI,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,6
+MK-00110,2026-01-10,Marketplace App B,Metro Manila,NCR,Oversized Tee,XL,299,85,COD,Courier 2,Delivered,4
+MK-00111,2026-01-10,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,3
+MK-00112,2026-01-10,Marketplace App B,Zamboanga del Sur,Region IX,Wide-leg Pants,M,549,135,COD,Courier 2,Delivered,9
+MK-00113,2026-01-10,Marketplace App B,Cebu,Region VII,Maxi Dress,M,699,135,E-wallet,Courier 2,Returned to Sender,5
+MK-00114,01/11/2026,Marketplace App A,Cebu,Region VII,Denim Shorts,XL,₱399,135,E-wallet,Courier 3,Delivered,7
+MK-00115,2026-01-11,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,₱699,0,COD,Courier 2,Delivered,4
+MK-00116,2026-01-11,Facebook Page,Bulacan,Region III,Maxi Dress,M,699,85,COD,Courier 1,Delivered,4
+MK-00117,2026-01-11,Marketplace App A,Laguna,Region IV-A,Oversized Tee,S,299,85,COD,Courier 3,Delivered,8
+MK-00118,2026-01-11,Facebook Page,Davao del Sur,Region XI,Wide-leg Pants,XL,549,135,COD,Courier 2,Cancelled,
+MK-00119,2026-01-11,Facebook Page,metro manila,NCR,Maxi Dress,L,699,0,COD,Courier 1,Delivered,2
+MK-00120,2026-01-11,Marketplace App B,metro manila,NCR,Maxi Dress,M,699,0,Card,Courier 2,Delivered,3
+MK-00121,01/11/2026,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,,
+MK-00122,2026-01-11,Marketplace App B,Laguna,Region IV-A,Cardigan,S,459,85,Card,Courier 2,Delivered,4
+MK-00123,2026-01-11,Marketplace App A,Iloilo,Region VI,Maxi Dress,L,699,135,COD,Courier 2,Delivered,8
+MK-00124,2026-01-11,Facebook Page,Metro Manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 2,Delivered,1
+MK-00125,2026-01-11,Marketplace App A,Iloilo,Region VI,Oversized Tee,L,299,135,E-wallet,Courier 2,Delivered,5
+MK-00126,2026-01-12,Marketplace App A,Davao,Region XI,Maxi Dress,M,699,135,COD,Courier 3,Returned to Sender,9
+MK-00127,2026-01-12,Marketplace App A,Zamboanga del Sur,Region IX,Oversized Tee,S,₱299,135,COD,Courier 1,Returned to Sender,9
+MK-00128,2026-01-12,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 1,Delivered,4
+MK-00129,2026-01-12,Marketplace App B,Pampanga,Region III,Cardigan,XL,459,85,Card,Courier 1,Delivered,3
+MK-00130,2026-01-12,Facebook Page,Bulacan,Region III,Maxi Dress,L,699,85,COD,Courier 1,Delivered,4
+MK-00131,2026-01-12,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 2,Delivered,4
+MK-00132,2026-01-12,Facebook Page,Cavite,Region IV-A,Oversized Tee,M,299,85,E-wallet,Courier 2,Delivered,2
+MK-00133,2026-01-12,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,4
+MK-00134,2026-01-12,Marketplace App A,Bulacan,Region III,Denim Shorts,L,399,85,COD,Courier 2,Delivered,3
+MK-00135,2026-01-12,Marketplace App B,Cavite,Region IV-A,Wide-leg Pants,L,549,85,Card,Courier 2,Delivered,3
+MK-00136,2026-01-12,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 3,Delivered,8
+MK-00137,2026-01-12,Marketplace App B,Cavite,Region IV-A,Oversized Tee,XL,299,85,COD,Courier 1,Delivered,3
+MK-00138,2026-01-12,Facebook Page,Manila,NCR,Maxi Dress,M,699,0,E-wallet,Courier 1,Delivered,2
+MK-00139,2026-01-12,Marketplace App B,Palawan,Region IV-B,Denim Shorts,S,399,135,COD,Courier 2,,10
+MK-00140,2026-01-12,Facebook Page,Davao del Sur,Region XI,Ribbed Tank Top,L,199,135,E-wallet,Courier 2,Delivered,8
+MK-00141,2026-01-12,Facebook Page,Cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 2,Returned to Sender,5
+MK-00142,2026-01-12,Marketplace App A,Cavite,Region IV-A,Denim Shorts,M,399,85,Card,Courier 2,Delivered,2
+MK-00143,01/12/2026,Marketplace App B,Palawan,Region IV-B,Cardigan,S,459,135,COD,Courier 1,Returned to Sender,10
+MK-00144,2026-01-12,Marketplace App B,Iloilo,Region VI,Wide-leg Pants,XL,549,135,COD,Courier 2,Returned to Sender,7
+MK-00145,2026-01-12,Marketplace App B,Iloilo,Region VI,Wide-leg Pants,L,549,135,COD,Courier 2,Delivered,7
+MK-00146,2026-01-13,Marketplace App B,Zamboanga del Sur,Region IX,Denim Shorts,M,399,135,COD,Courier 1,Delivered,7
+MK-00147,2026-01-13,Marketplace App B,Metro Manila,NCR,Denim Shorts,S,399,85,E-wallet,Courier 3,Delivered,7
+MK-00148,13-Jan-2026,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,4
+MK-00149,2026-01-13,Marketplace App A,Davao del Sur,Region XI,Cardigan,XL,459,135,Card,Courier 1,Delivered,9
+MK-00150,2026-01-13,Facebook Page,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 2,Returned to Sender,3
+MK-00151,2026-01-13,Marketplace App B,Iloilo,Region VI,Denim Shorts,M,399,135,COD,Courier 2,Delivered,5
+MK-00152,2026-01-13,Facebook Page,Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Delivered,4
+MK-00153,13-Jan-2026,Marketplace App B,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 3,Delivered,5
+MK-00154,2026-01-13,Facebook Page,Palawan,Region IV-B,Ribbed Tank Top,M,199,135,COD,Courier 2,Returned to Sender,7
+MK-00155,2026-01-13,Marketplace App A,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 1,Delivered,3
+MK-00156,2026-01-13,Marketplace App B,Zamboanga del Sur,Region IX,Denim Shorts,M,399,135,COD,Courier 3,Returned to Sender,11
+MK-00157,2026-01-13,Marketplace App B,Sulu,BARMM,Wide-leg Pants,L,549,135,E-wallet,Courier 3,Delivered,14
+MK-00158,2026-01-13,Marketplace App B,Bulacan,Region III,Maxi Dress,M,699,85,COD,Courier 2,Delivered,2
+MK-00159,2026-01-14,Marketplace App A,Cavite,Region IV-A,Cardigan,S,459,85,COD,Courier 1,Delivered,4
+MK-00160,2026-01-14,Marketplace App B,Zamboanga del Sur,Region IX,Denim Shorts,M,399,135,COD,Courier 1,Delivered,8
+MK-00161,2026-01-14,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 1,Delivered,2
+MK-00162,2026-01-14,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 1,Delivered,4
+MK-00163,01/14/2026,Facebook Page,Cavite,Region IV-A,Denim Shorts,L,399,85,E-wallet,Courier 3,Delivered,7
+MK-00164,2026-01-14,Marketplace App B,Cavite,Region IV-A,Cardigan,M,459,85,E-wallet,Courier 1,Delivered,2
+MK-00165,2026-01-14,Marketplace App A,Sulu,BARMM,Ribbed Tank Top,XL,199,135,E-wallet,Courier 2,Delivered,12
+MK-00166,2026-01-14,Marketplace App B,Laguna,Region IV-A,Denim Shorts,M,399,85,COD,Courier 1,Delivered,5
+MK-00167,2026-01-14,Marketplace App B,Laguna,Region IV-A,Oversized Tee,M,299,85,E-wallet,Courier 1,Delivered,5
+MK-00168,2026-01-14,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,4
+MK-00169,2026-01-14,Marketplace App B,Cavite,Region IV-A,Oversized Tee,L,₱299,85,E-wallet,Courier 2,Delivered,2
+MK-00170,2026-01-14,Facebook Page,Cavite,Region IV-A,Maxi Dress,L,₱699,85,COD,Courier 1,Delivered,5
+MK-00171,01/14/2026,Marketplace App A,Metro Manila,NCR,Maxi Dress,XL,699,0,COD,Courier 3,Delivered,4
+MK-00172,2026-01-14,Marketplace App A,Manila,NCR,Denim Shorts,M,399,85,COD,Courier 1,Delivered,2
+MK-00628,2026-02-06,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,M,299,135,COD,Courier 1,Delivered,6
+MK-00173,2026-01-14,Facebook Page,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Returned to Sender,4
+MK-00174,2026-01-14,Facebook Page,Davao del Sur,Region XI,Ribbed Tank Top,M,199,135,COD,Courier 2,,7
+MK-00175,2026-01-14,Marketplace App A,Zamboanga del Sur,Region IX,Wide-leg Pants,L,549,135,E-wallet,Courier 1,Returned to Sender,7
+MK-00176,2026-01-15,Facebook Page,Pampanga,Region III,Ribbed Tank Top,XL,199,85,COD,Courier 1,Returned to Sender,5
+MK-00177,2026-01-15,Marketplace App B,NCR,NCR,Oversized Tee,M,299,85,Card,Courier 3,Delivered,7
+MK-00178,2026-01-15,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 3,Delivered,6
+MK-00179,2026-01-15,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 1,Delivered,1
+MK-00180,2026-01-15,Marketplace App A,Cebu,Region VII,Denim Shorts,M,399,135,E-wallet,Courier 2,Delivered,5
+MK-00181,2026-01-15,Marketplace App A,Samar,Region VIII,Denim Shorts,M,399,135,COD,Courier 2,Returned to Sender,8
+MK-00182,2026-01-15,Marketplace App B,Zamboanga del Sur,Region IX,Denim Shorts,L,399,135,COD,Courier 1,Returned to Sender,7
+MK-00183,2026-01-15,Marketplace App A,Cebu,Region VII,Wide-leg Pants,S,549,135,COD,Courier 1,Returned to Sender,5
+MK-00184,2026-01-15,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,Card,Courier 1,Cancelled,
+MK-00185,2026-01-15,Marketplace App A,Bulacan,Region III,Maxi Dress,L,699,85,E-wallet,Courier 3,Delivered,8
+MK-00186,2026-01-15,Marketplace App B,Cagayan,Region II,Maxi Dress,XL,699,135,E-wallet,Courier 1,Delivered,7
+MK-00187,2026-01-15,Facebook Page,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,3
+MK-00188,2026-01-15,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,L,549,0,Card,Courier 2,Cancelled,
+MK-00189,2026-01-15,Marketplace App A,Laguna,Region IV-A,Denim Shorts,M,399,85,COD,Courier 3,Delivered,6
+MK-00190,2026-01-15,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,1
+MK-00191,2026-01-15,Marketplace App B,Iloilo,Region VI,Maxi Dress,M,699,135,COD,Courier 1,Delivered,6
+MK-00192,2026-01-15,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Delivered,4
+MK-00193,2026-01-15,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,E-wallet,Courier 2,Delivered,1
+MK-00194,2026-01-15,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,1
+MK-00434,01/28/2026,Marketplace App B,Cagayan,Region II,Denim Shorts,S,399,135,COD,Courier 3,Returned to Sender,10
+MK-00195,2026-01-15,Facebook Page,Pampanga,Region III,Maxi Dress,L,699,85,COD,Courier 1,Delivered,2
+MK-00196,2026-01-15,Marketplace App A,Laguna,Region IV-A,Oversized Tee,M,₱299,85,Card,Courier 2,Delivered,3
+MK-00197,2026-01-15,Marketplace App B,Metro Manila,NCR,Oversized Tee,M,₱299,85,E-wallet,Courier 1,Delivered,3
+MK-00198,2026-01-15,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,S,299,135,COD,Courier 3,Returned to Sender,11
+MK-00199,2026-01-15,Marketplace App B,Bulacan,Region III,Cardigan,M,459,85,COD,Courier 1,Returned to Sender,4
+MK-00200,01/15/2026,Marketplace App A,Davao del Sur,Region XI,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,9
+MK-00201,2026-01-15,Marketplace App B,Pampanga,Region III,Cardigan,M,459,85,COD,Courier 1,Delivered,2
+MK-00202,2026-01-15,Facebook Page,Cagayan,Region II,Oversized Tee,L,299,135,E-wallet,Courier 2,Delivered,7
+MK-00203,2026-01-15,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,E-wallet,Courier 2,Delivered,3
+MK-00204,2026-01-15,Marketplace App B,Cebu,Region VII,Cardigan,M,459,135,COD,Courier 1,Delivered,6
+MK-00205,2026-01-15,Marketplace App A,Cavite,Region IV-A,Maxi Dress,M,699,85,E-wallet,Courier 2,Delivered,2
+MK-00206,2026-01-15,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,699,0,E-wallet,Courier 1,Delivered,4
+MK-00207,2026-01-15,Marketplace App B,Bulacan,Region III,Denim Shorts,M,399,85,E-wallet,Courier 1,Cancelled,
+MK-00208,2026-01-16,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,Card,Courier 1,Delivered,2
+MK-00209,16-Jan-2026,Marketplace App A,Pampanga,Region III,Oversized Tee,L,299,85,E-wallet,Courier 1,Delivered,2
+MK-00210,2026-01-16,Facebook Page,Cavite,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 2,Delivered,4
+MK-00211,2026-01-16,Marketplace App A,Davao del Sur,Region XI,Maxi Dress,M,699,135,COD,Courier 2,Returned to Sender,9
+MK-00212,2026-01-16,Marketplace App B,Laguna,Region IV-A,Cardigan,L,459,85,E-wallet,Courier 1,Delivered,2
+MK-00213,2026-01-16,Marketplace App A,Cavite,Region IV-A,Cardigan,S,459,85,E-wallet,Courier 2,Delivered,2
+MK-00214,2026-01-16,Facebook Page,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Cancelled,
+MK-00215,2026-01-16,Marketplace App B,Zamboanga del Sur,Region IX,Oversized Tee,L,299,135,E-wallet,Courier 2,Delivered,7
+MK-00216,2026-01-16,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 1,Delivered,2
+MK-00217,2026-01-16,Facebook Page,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,5
+MK-00218,2026-01-16,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,L,549,135,COD,Courier 2,Delivered,8
+MK-00219,2026-01-16,Marketplace App B,Laguna,Region IV-A,Maxi Dress,M,699,85,COD,Courier 1,Delivered,2
+MK-00220,2026-01-16,Marketplace App A,Cagayan,Region II,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,7
+MK-00221,2026-01-16,Marketplace App B,Cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 1,Delivered,5
+MK-00222,2026-01-16,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,E-wallet,Courier 2,Delivered,2
+MK-00223,2026-01-16,Marketplace App B,Davao del Sur,Region XI,Oversized Tee,M,299,135,E-wallet,Courier 1,Delivered,6
+MK-00224,2026-01-16,Marketplace App A,Laguna,Region IV-A,Cardigan,S,459,85,COD,Courier 3,Returned to Sender,5
+MK-00225,2026-01-17,Marketplace App A,Iloilo,Region VI,Maxi Dress,L,699,135,COD,Courier 1,Returned to Sender,5
+MK-00226,2026-01-17,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,2
+MK-00227,2026-01-17,Marketplace App A,Bulacan,Region III,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,5
+MK-00228,2026-01-17,Facebook Page,Cagayan,Region II,Maxi Dress,XL,699,135,COD,Courier 1,Returned to Sender,5
+MK-00229,01/17/2026,Marketplace App A,Bulacan,Region III,Wide-leg Pants,S,549,85,COD,Courier 3,Returned to Sender,6
+MK-00230,2026-01-17,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,2
+MK-00231,2026-01-17,Facebook Page,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 2,Cancelled,
+MK-00232,2026-01-17,Facebook Page,Metro Manila,NCR,Wide-leg Pants,XL,549,0,COD,Courier 3,Delivered,7
+MK-00233,2026-01-17,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,3
+MK-00234,2026-01-17,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,2
+MK-00235,2026-01-17,Facebook Page,Davao del Sur,Region XI,Maxi Dress,M,699,135,COD,Courier 1,Returned to Sender,9
+MK-00236,2026-01-17,Marketplace App B,Palawan,Region IV-B,Cardigan,XL,459,135,COD,Courier 1,Returned to Sender,10
+MK-00237,2026-01-17,Marketplace App B,Cavite,Region IV-A,Cardigan,L,459,85,E-wallet,Courier 1,Delivered,2
+MK-00238,2026-01-17,Marketplace App B,Metro Manila,NCR,Maxi Dress,L,699,0,E-wallet,Courier 1,Delivered,1
+MK-00239,2026-01-17,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,4
+MK-00240,2026-01-17,Facebook Page,Zamboanga del Sur,Region IX,Denim Shorts,L,399,135,COD,Courier 1,Cancelled,
+MK-00241,2026-01-17,Facebook Page,Laguna,Region IV-A,Maxi Dress,M,699,85,COD,Courier 2,Delivered,4
+MK-00242,2026-01-17,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,1
+MK-00243,2026-01-17,Marketplace App A,Iloilo,Region VI,Cardigan,M,459,135,COD,Courier 1,Delivered,8
+MK-00244,2026-01-17,Marketplace App A,Bulacan,Region III,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,3
+MK-00245,2026-01-18,Marketplace App A,Samar,Region VIII,Oversized Tee,M,299,135,Card,Courier 3,Returned to Sender,12
+MK-00246,2026-01-18,Marketplace App B,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 1,Delivered,2
+MK-00247,2026-01-18,Marketplace App B,Pampanga,Region III,Cardigan,S,459,85,E-wallet,Courier 1,Delivered,3
+MK-00248,2026-01-18,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 1,Delivered,2
+MK-00249,2026-01-18,Marketplace App A,Palawan,Region IV-B,Wide-leg Pants,L,549,135,COD,Courier 2,Returned to Sender,8
+MK-00250,2026-01-18,Marketplace App B,Metro Manila,NCR,Denim Shorts,S,399,85,E-wallet,Courier 1,Delivered,2
+MK-00251,2026-01-18,Marketplace App A,Iloilo,Region VI,Maxi Dress,L,699,135,E-wallet,Courier 1,Delivered,8
+MK-00252,2026-01-18,Marketplace App A,Cagayan,Region II,Ribbed Tank Top,L,199,135,E-wallet,Courier 3,Delivered,11
+MK-00253,2026-01-18,Marketplace App A,Iloilo,Region VI,Oversized Tee,M,299,135,COD,Courier 1,Delivered,5
+MK-00254,2026-01-18,Marketplace App A,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 3,Delivered,4
+MK-00255,2026-01-18,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,2
+MK-00256,2026-01-18,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 1,Delivered,3
+MK-00257,2026-01-18,Marketplace App B,Bulacan,Region III,Denim Shorts,L,399,85,COD,Courier 1,Delivered,3
+MK-00258,01/18/2026,Marketplace App A,Bulacan,Region III,Oversized Tee,M,299,85,COD,Courier 2,Delivered,4
+MK-00259,2026-01-19,Facebook Page,Bulacan,Region III,Ribbed Tank Top,M,199,85,COD,Courier 3,Delivered,8
+MK-00260,2026-01-19,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,₱299,85,Card,Courier 1,Delivered,1
+MK-00261,2026-01-19,Marketplace App B,Zamboanga del Sur,Region IX,Oversized Tee,M,299,135,E-wallet,Courier 1,Returned to Sender,7
+MK-00262,2026-01-19,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,3
+MK-00263,2026-01-19,Facebook Page,Bulacan,Region III,Oversized Tee,L,299,85,COD,Courier 3,Cancelled,
+MK-00264,2026-01-19,Marketplace App B,Cebu,Region VII,Maxi Dress,M,699,135,E-wallet,Courier 1,Delivered,5
+MK-00265,2026-01-19,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,E-wallet,Courier 3,Delivered,5
+MK-00266,2026-01-19,Facebook Page,Samar,Region VIII,Oversized Tee,L,299,135,COD,Courier 2,Delivered,7
+MK-00267,2026-01-19,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,3
+MK-00268,2026-01-19,Marketplace App B,Cavite,Region IV-A,Oversized Tee,M,299,85,COD,Courier 2,Delivered,2
+MK-00269,2026-01-19,Marketplace App B,Davao,Region XI,Maxi Dress,L,699,135,Card,Courier 2,Delivered,6
+MK-00270,2026-01-19,Marketplace App B,metro manila,NCR,Denim Shorts,S,399,85,Card,Courier 1,Delivered,3
+MK-00271,2026-01-19,Marketplace App A,cebu,Region VII,Maxi Dress,L,₱699,135,COD,Courier 2,Delivered,7
+MK-00272,2026-01-19,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,E-wallet,Courier 1,Delivered,4
+MK-00273,2026-01-19,Marketplace App A,Metro Manila,NCR,Oversized Tee,L,₱299,85,COD,Courier 3,Delivered,6
+MK-00274,2026-01-19,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 3,Cancelled,
+MK-00275,2026-01-19,Facebook Page,Laguna,Region IV-A,Cardigan,M,459,85,COD,Courier 1,Delivered,5
+MK-00276,2026-01-20,Facebook Page,Metro Manila,NCR,Oversized Tee,XL,299,85,COD,Courier 2,Returned to Sender,2
+MK-00277,01/20/2026,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,Card,Courier 3,Delivered,7
+MK-00278,2026-01-20,Marketplace App A,Bulacan,Region III,Denim Shorts,L,399,85,COD,Courier 3,Delivered,5
+MK-00279,2026-01-20,Marketplace App B,Cebu,Region VII,Cardigan,XL,459,135,COD,Courier 1,Returned to Sender,6
+MK-00280,2026-01-20,Marketplace App B,Cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 3,Delivered,7
+MK-00281,2026-01-20,Marketplace App B,Samar,Region VIII,Wide-leg Pants,M,549,135,COD,Courier 2,Delivered,10
+MK-00282,2026-01-20,Marketplace App A,Pampanga,Region III,Oversized Tee,XL,299,85,COD,Courier 2,Returned to Sender,5
+MK-00283,2026-01-20,Facebook Page,Bulacan,Region III,Oversized Tee,S,299,85,COD,Courier 2,Returned to Sender,4
+MK-01045,2026-03-01,Marketplace App B,Cavite,Region IV-A,Oversized Tee,S,299,85,Card,Courier 1,Delivered,5
+MK-00284,2026-01-20,Facebook Page,Metro Manila,NCR,Cardigan,XL,459,85,COD,Courier 1,,3
+MK-00285,2026-01-20,Marketplace App A,Cavite,Region IV-A,Denim Shorts,L,399,85,COD,Courier 2,Delivered,4
+MK-00286,2026-01-20,Marketplace App A,Davao del Sur,Region XI,Ribbed Tank Top,XL,199,135,COD,Courier 1,Delivered,9
+MK-00287,2026-01-20,Facebook Page,Palawan,Region IV-B,Cardigan,L,459,135,COD,Courier 2,Cancelled,
+MK-00288,2026-01-20,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 2,Delivered,3
+MK-00289,2026-01-20,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,M,199,135,Card,Courier 3,Cancelled,
+MK-00290,2026-01-20,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,4
+MK-00291,01/20/2026,Marketplace App B,Bulacan,Region III,Maxi Dress,S,699,85,COD,Courier 1,Returned to Sender,2
+MK-00292,2026-01-21,Facebook Page,Metro Manila,NCR,Maxi Dress,XL,699,0,COD,Courier 1,Delivered,2
+MK-00293,2026-01-21,Facebook Page,Zamboanga del Sur,Region IX,Denim Shorts,L,399,135,COD,Courier 1,Returned to Sender,9
+MK-00294,2026-01-21,Marketplace App B,Palawan,Region IV-B,Oversized Tee,M,299,135,COD,Courier 2,Returned to Sender,10
+MK-00295,2026-01-21,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 1,Returned to Sender,2
+MK-00296,2026-01-21,Facebook Page,Metro Manila,NCR,Oversized Tee,XL,299,85,E-wallet,Courier 2,Delivered,3
+MK-00297,2026-01-21,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,4
+MK-00298,2026-01-21,Marketplace App A,Pampanga,Region III,Wide-leg Pants,M,549,85,E-wallet,Courier 1,Delivered,5
+MK-00299,2026-01-21,Facebook Page,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 2,Delivered,4
+MK-00300,2026-01-21,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,L,199,85,Card,Courier 2,Delivered,2
+MK-00301,2026-01-21,Marketplace App A,Laguna,Region IV-A,Maxi Dress,L,699,85,E-wallet,Courier 2,Cancelled,
+MK-00302,2026-01-21,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 2,Delivered,5
+MK-00303,2026-01-21,Marketplace App A,Bulacan,Region III,Cardigan,M,459,85,E-wallet,Courier 2,Delivered,5
+MK-00304,01/21/2026,Marketplace App A,Laguna,Region IV-A,Denim Shorts,M,399,85,E-wallet,Courier 2,Delivered,5
+MK-00305,2026-01-21,Facebook Page,Bulacan,Region III,Ribbed Tank Top,S,199,85,COD,Courier 1,Returned to Sender,5
+MK-00306,2026-01-21,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 2,Delivered,4
+MK-00307,2026-01-21,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Cancelled,
+MK-00308,2026-01-21,Marketplace App A,Bulacan,Region III,Denim Shorts,S,399,85,Card,Courier 1,Delivered,4
+MK-00309,01/21/2026,Facebook Page,metro manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,2
+MK-00310,2026-01-22,Facebook Page,Iloilo,Region VI,Maxi Dress,L,699,135,COD,Courier 2,Returned to Sender,6
+MK-00311,2026-01-22,Facebook Page,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,1
+MK-00312,2026-01-22,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 3,Delivered,5
+MK-00313,2026-01-22,Marketplace App A,Zamboanga del Sur,Region IX,Cardigan,XL,459,135,COD,Courier 3,Returned to Sender,10
+MK-00314,2026-01-22,Marketplace App A,NCR,NCR,Cardigan,S,459,85,COD,Courier 2,Delivered,1
+MK-00315,2026-01-22,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 3,Delivered,4
+MK-00316,2026-01-22,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 3,Delivered,4
+MK-00317,2026-01-22,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 3,Returned to Sender,8
+MK-00318,2026-01-22,Marketplace App A,Cagayan,Region II,Maxi Dress,M,699,135,E-wallet,Courier 1,Delivered,5
+MK-00319,2026-01-22,Facebook Page,Cebu,Region VII,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,6
+MK-00320,2026-01-22,Marketplace App A,Zamboanga del Sur,Region IX,Cardigan,L,459,135,COD,Courier 1,Returned to Sender,7
+MK-00321,2026-01-22,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Delivered,4
+MK-00322,2026-01-22,Marketplace App A,Cavite,Region IV-A,Maxi Dress,M,699,85,COD,Courier 1,Delivered,5
+MK-00323,2026-01-22,Marketplace App A,Laguna,Region IV-A,Oversized Tee,L,299,85,COD,Courier 2,Delivered,3
+MK-00324,01/22/2026,Facebook Page,metro manila,NCR,Oversized Tee,M,299,85,COD,Courier 3,Delivered,4
+MK-00325,2026-01-23,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,4
+MK-00326,2026-01-23,Marketplace App B,Metro Manila,NCR,Maxi Dress,XL,699,0,Card,Courier 2,Delivered,3
+MK-00327,2026-01-23,Marketplace App A,Cebu,Region VII,Cardigan,L,459,135,E-wallet,Courier 1,Delivered,7
+MK-00328,2026-01-23,Facebook Page,Laguna,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,2
+MK-00329,2026-01-23,Marketplace App B,Metro Manila,NCR,Cardigan,M,₱459,85,Card,Courier 1,Cancelled,
+MK-00330,2026-01-23,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 3,Delivered,4
+MK-00331,2026-01-23,Marketplace App B,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,4
+MK-00332,2026-01-23,Facebook Page,Cebu,Region VII,Ribbed Tank Top,XL,199,135,COD,Courier 3,Delivered,9
+MK-00333,2026-01-23,Marketplace App B,Metro Manila,NCR,Oversized Tee,S,299,85,Card,Courier 2,,1
+MK-00334,2026-01-23,Marketplace App A,Cebu,Region VII,Wide-leg Pants,M,549,135,Card,Courier 1,Delivered,6
+MK-00335,2026-01-23,Facebook Page,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,2
+MK-00336,2026-01-23,Facebook Page,Bulacan,Region III,Cardigan,M,459,85,COD,Courier 2,Delivered,3
+MK-00337,2026-01-23,Marketplace App A,Bulacan,Region III,Denim Shorts,XL,399,85,COD,Courier 2,Returned to Sender,3
+MK-00338,2026-01-23,Marketplace App B,Pampanga,Region III,Oversized Tee,S,299,85,COD,Courier 2,Delivered,2
+MK-00339,2026-01-23,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,S,199,85,E-wallet,Courier 2,Delivered,2
+MK-00340,2026-01-23,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,L,549,135,E-wallet,Courier 2,,8
+MK-00341,2026-01-23,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 3,Delivered,5
+MK-00342,23-Jan-2026,Facebook Page,Davao del Sur,Region XI,Cardigan,M,459,135,COD,Courier 1,Delivered,9
+MK-00343,2026-01-23,Facebook Page,Manila,NCR,Denim Shorts,M,399,85,COD,Courier 3,Delivered,4
+MK-00344,2026-01-23,Marketplace App A,Cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 3,Delivered,8
+MK-00345,2026-01-23,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 1,Delivered,4
+MK-00346,2026-01-24,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,S,199,85,E-wallet,Courier 1,Delivered,3
+MK-00347,2026-01-24,Facebook Page,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 3,Delivered,6
+MK-00348,2026-01-24,Marketplace App A,Samar,Region VIII,Denim Shorts,L,399,135,E-wallet,Courier 2,Delivered,9
+MK-00349,2026-01-24,Marketplace App A,Cebu,Region VII,Denim Shorts,L,399,135,Card,Courier 1,Delivered,6
+MK-00350,2026-01-24,Marketplace App A,Zamboanga,Region IX,Cardigan,L,459,135,COD,Courier 2,Delivered,8
+MK-00351,2026-01-24,Marketplace App A,Pampanga,Region III,Oversized Tee,M,299,85,COD,Courier 3,Delivered,6
+MK-00352,2026-01-24,Marketplace App B,Bulacan,Region III,Cardigan,S,459,85,COD,Courier 2,Delivered,5
+MK-00353,2026-01-24,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 2,Delivered,2
+MK-00354,2026-01-24,Marketplace App A,Laguna,Region IV-A,Cardigan,S,459,85,COD,Courier 1,Delivered,4
+MK-00355,2026-01-24,Marketplace App A,Cagayan,Region II,Oversized Tee,M,299,135,COD,Courier 2,Returned to Sender,6
+MK-00356,2026-01-24,Marketplace App A,Cebu,Region VII,Maxi Dress,XL,₱699,135,COD,Courier 2,Delivered,7
+MK-00357,2026-01-24,Marketplace App A,Pampanga,Region III,Denim Shorts,L,399,85,Card,Courier 3,Delivered,5
+MK-00358,2026-01-24,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,COD,Courier 3,Returned to Sender,12
+MK-00359,2026-01-24,Facebook Page,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 2,Returned to Sender,5
+MK-00360,2026-01-24,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,COD,Courier 2,Delivered,5
+MK-00361,2026-01-24,Marketplace App A,Sulu,BARMM,Maxi Dress,L,699,135,COD,Courier 1,Returned to Sender,12
+MK-00362,2026-01-24,Marketplace App B,Laguna,Region IV-A,Oversized Tee,M,299,85,E-wallet,Courier 1,Delivered,4
+MK-00363,2026-01-24,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,E-wallet,Courier 1,Delivered,1
+MK-00364,2026-01-24,Facebook Page,Bulacan,Region III,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,2
+MK-00365,2026-01-24,Facebook Page,Pampanga,Region III,Maxi Dress,L,699,85,COD,Courier 2,Returned to Sender,4
+MK-00366,2026-01-24,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,L,₱549,135,E-wallet,Courier 1,Delivered,9
+MK-00367,2026-01-24,Marketplace App A,Cavite,Region IV-A,Denim Shorts,M,399,85,COD,Courier 2,Delivered,3
+MK-00368,2026-01-25,Marketplace App A,Metro Manila,NCR,Oversized Tee,S,299,85,E-wallet,Courier 1,Cancelled,
+MK-00369,2026-01-25,Marketplace App A,Bulacan,Region III,Wide-leg Pants,L,549,85,COD,Courier 1,Delivered,2
+MK-00370,25-Jan-2026,Facebook Page,Metro Manila,NCR,Maxi Dress,M,699,0,E-wallet,Courier 2,Delivered,4
+MK-00371,2026-01-25,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,S,199,135,COD,Courier 2,Delivered,5
+MK-00372,2026-01-25,Facebook Page,Laguna,Region IV-A,Wide-leg Pants,L,549,85,COD,Courier 2,Delivered,2
+MK-00373,2026-01-25,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,E-wallet,Courier 1,Delivered,2
+MK-00374,2026-01-25,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,Card,Courier 1,Delivered,1
+MK-00375,2026-01-25,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,L,199,135,E-wallet,Courier 3,Returned to Sender,10
+MK-00376,2026-01-25,Facebook Page,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,COD,Courier 2,Delivered,7
+MK-00377,2026-01-25,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,4
+MK-00378,2026-01-25,Facebook Page,Samar,Region VIII,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,9
+MK-00379,2026-01-25,Marketplace App A,NCR,NCR,Oversized Tee,L,299,85,Card,Courier 1,Delivered,1
+MK-00380,2026-01-25,Marketplace App B,NCR,NCR,Wide-leg Pants,S,549,0,Card,Courier 2,Cancelled,
+MK-00381,2026-01-25,Facebook Page,metro manila,NCR,Maxi Dress,L,699,0,E-wallet,Courier 3,Delivered,5
+MK-00382,2026-01-25,Marketplace App B,Cavite,Region IV-A,Oversized Tee,M,299,85,COD,Courier 2,Delivered,4
+MK-00383,2026-01-25,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,4
+MK-00384,01/25/2026,Facebook Page,Metro Manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 2,Delivered,2
+MK-00385,2026-01-25,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,L,199,135,E-wallet,Courier 2,Delivered,6
+MK-00386,25-Jan-2026,Facebook Page,Samar,Region VIII,Denim Shorts,L,399,135,COD,Courier 2,Returned to Sender,7
+MK-00387,2026-01-25,Marketplace App A,Cebu,Region VII,Oversized Tee,XL,299,135,E-wallet,Courier 1,Delivered,4
+MK-00388,2026-01-26,Marketplace App A,Pampanga,Region III,Denim Shorts,L,399,85,COD,Courier 2,Delivered,3
+MK-00389,2026-01-26,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,L,299,135,E-wallet,Courier 2,Delivered,9
+MK-00390,2026-01-26,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,₱399,85,E-wallet,Courier 1,Cancelled,
+MK-00391,2026-01-26,Marketplace App A,Iloilo,Region VI,Cardigan,L,459,135,COD,Courier 2,Delivered,7
+MK-00392,2026-01-26,Facebook Page,Metro Manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 1,Delivered,4
+MK-00393,2026-01-26,Marketplace App B,Pampanga,Region III,Maxi Dress,M,699,85,COD,Courier 1,Delivered,5
+MK-00394,2026-01-26,Marketplace App A,Laguna,Region IV-A,Maxi Dress,XL,699,85,E-wallet,Courier 2,Delivered,5
+MK-00395,2026-01-26,Marketplace App B,Metro Manila,NCR,Maxi Dress,M,699,0,E-wallet,Courier 2,Delivered,4
+MK-00396,2026-01-26,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,M,₱549,0,Card,Courier 1,Delivered,2
+MK-00397,2026-01-26,Marketplace App A,Bulacan,Region III,Wide-leg Pants,L,549,85,COD,Courier 1,Delivered,2
+MK-00398,2026-01-26,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 3,Delivered,7
+MK-00399,2026-01-26,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,699,0,E-wallet,Courier 2,Cancelled,
+MK-00400,2026-01-26,Marketplace App B,Bulacan,Region III,Oversized Tee,L,299,85,COD,Courier 1,Delivered,3
+MK-00401,2026-01-26,Marketplace App B,Cavite,Region IV-A,Denim Shorts,M,399,85,COD,Courier 2,Returned to Sender,3
+MK-00402,2026-01-26,Marketplace App A,Laguna,Region IV-A,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,4
+MK-00403,2026-01-26,Marketplace App B,Bulacan,Region III,Cardigan,XL,459,85,E-wallet,Courier 1,Delivered,3
+MK-00404,2026-01-26,Marketplace App B,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 2,Delivered,1
+MK-00405,2026-01-27,Marketplace App B,Cebu,Region VII,Wide-leg Pants,XL,549,135,E-wallet,Courier 2,Delivered,6
+MK-00406,2026-01-27,Marketplace App B,Bulacan,Region III,Wide-leg Pants,S,549,85,Card,Courier 1,Delivered,2
+MK-00407,2026-01-27,Marketplace App B,NCR,NCR,Cardigan,M,459,85,COD,Courier 3,Delivered,6
+MK-00408,2026-01-27,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,S,₱199,85,COD,Courier 2,Delivered,5
+MK-00409,2026-01-27,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,S,399,135,E-wallet,Courier 3,Returned to Sender,12
+MK-00410,2026-01-27,Marketplace App A,Laguna,Region IV-A,Cardigan,M,459,85,COD,Courier 3,Delivered,8
+MK-00411,2026-01-27,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 3,Delivered,4
+MK-00412,2026-01-27,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,Card,Courier 2,Delivered,4
+MK-00413,2026-01-27,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,3
+MK-00414,2026-01-27,Facebook Page,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 1,Delivered,4
+MK-00415,2026-01-27,Marketplace App B,Laguna,Region IV-A,Maxi Dress,M,699,85,Card,Courier 3,Delivered,8
+MK-00416,2026-01-27,Marketplace App B,Metro Manila,NCR,Cardigan,XL,459,85,COD,Courier 3,Delivered,7
+MK-00417,2026-01-27,Marketplace App A,Samar,Region VIII,Ribbed Tank Top,S,199,135,E-wallet,Courier 2,Cancelled,
+MK-00418,2026-01-27,Marketplace App A,Bulacan,Region III,Denim Shorts,M,399,85,COD,Courier 2,Delivered,2
+MK-00419,2026-01-27,Facebook Page,Samar,Region VIII,Oversized Tee,L,299,135,COD,Courier 2,Returned to Sender,9
+MK-00420,2026-01-27,Marketplace App B,Pampanga,Region III,Ribbed Tank Top,S,199,85,E-wallet,Courier 3,Delivered,8
+MK-00421,2026-01-27,Marketplace App A,metro manila,NCR,Cardigan,XL,459,85,COD,Courier 1,Delivered,2
+MK-00422,2026-01-27,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 1,Returned to Sender,5
+MK-01125,2026-03-06,Marketplace App A,Samar,Region VIII,Wide-leg Pants,L,549,135,COD,Courier 3,Returned to Sender,12
+MK-00423,2026-01-27,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 3,Delivered,7
+MK-00424,2026-01-27,Marketplace App B,Palawan,Region IV-B,Wide-leg Pants,L,549,135,COD,Courier 2,Delivered,10
+MK-00425,2026-01-27,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,4
+MK-00426,27-Jan-2026,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,XL,199,85,COD,Courier 2,Delivered,3
+MK-00427,2026-01-28,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,Card,Courier 1,Delivered,1
+MK-00428,2026-01-28,Marketplace App A,Zamboanga del Sur,Region IX,Cardigan,L,459,135,E-wallet,Courier 2,Delivered,7
+MK-00429,2026-01-28,Marketplace App A,Bulacan,Region III,Cardigan,L,459,85,COD,Courier 2,,4
+MK-00430,2026-01-28,Marketplace App B,Davao del Sur,Region XI,Ribbed Tank Top,L,199,135,Card,Courier 1,Delivered,9
+MK-00431,2026-01-28,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,L,199,85,E-wallet,Courier 2,Delivered,5
+MK-00432,2026-01-28,Facebook Page,Bulacan,Region III,Cardigan,M,459,85,COD,Courier 1,Delivered,3
+MK-00433,2026-01-28,Marketplace App A,Zamboanga del Sur,Region IX,Wide-leg Pants,M,549,135,E-wallet,Courier 3,Delivered,10
+MK-00434,01/28/2026,Marketplace App B,Cagayan,Region II,Denim Shorts,S,399,135,COD,Courier 3,Returned to Sender,10
+MK-00435,2026-01-28,Marketplace App A,Samar,Region VIII,Wide-leg Pants,M,549,135,E-wallet,Courier 3,Delivered,11
+MK-00436,2026-01-28,Marketplace App A,Cagayan,Region II,Maxi Dress,M,699,135,COD,Courier 3,Delivered,8
+MK-00437,2026-01-28,Marketplace App B,Laguna,Region IV-A,Wide-leg Pants,M,549,85,E-wallet,Courier 2,Delivered,4
+MK-00438,2026-01-28,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,L,299,135,Card,Courier 2,Delivered,7
+MK-00439,2026-01-28,Facebook Page,Cebu,Region VII,Ribbed Tank Top,L,199,135,COD,Courier 1,Delivered,7
+MK-00440,2026-01-28,Marketplace App A,Cebu,Region VII,Cardigan,M,459,135,COD,Courier 2,Returned to Sender,4
+MK-00441,01/28/2026,Facebook Page,Bulacan,Region III,Maxi Dress,M,699,85,COD,Courier 3,Delivered,7
+MK-00442,2026-01-28,Marketplace App A,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 3,Delivered,5
+MK-00443,2026-01-28,Marketplace App B,Cagayan,Region II,Maxi Dress,S,699,135,COD,Courier 2,Delivered,6
+MK-00444,2026-01-28,Marketplace App A,Zamboanga del Sur,Region IX,Oversized Tee,M,₱299,135,Card,Courier 1,Delivered,7
+MK-00445,2026-01-28,Marketplace App A,Cagayan,Region II,Maxi Dress,M,699,135,COD,Courier 2,Returned to Sender,6
+MK-00446,2026-01-29,Marketplace App B,Laguna,Region IV-A,Maxi Dress,M,699,85,COD,Courier 2,Delivered,3
+MK-00447,2026-01-29,Marketplace App A,Zamboanga,Region IX,Oversized Tee,S,299,135,E-wallet,Courier 3,Delivered,13
+MK-00448,2026-01-29,Marketplace App A,Metro Manila,NCR,Oversized Tee,XL,299,85,COD,Courier 1,Delivered,3
+MK-00449,2026-01-29,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 2,Delivered,3
+MK-00450,2026-01-29,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,4
+MK-00451,2026-01-29,Marketplace App A,Zamboanga del Sur,Region IX,Ribbed Tank Top,L,199,135,Card,Courier 1,Delivered,7
+MK-00452,2026-01-29,Marketplace App B,Cebu,Region VII,Denim Shorts,L,399,135,E-wallet,Courier 2,Delivered,7
+MK-00453,2026-01-29,Facebook Page,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Cancelled,
+MK-00454,2026-01-29,Marketplace App A,Cavite,Region IV-A,Denim Shorts,M,399,85,COD,Courier 1,Delivered,5
+MK-00455,2026-01-29,Marketplace App A,Sulu,BARMM,Wide-leg Pants,XL,549,135,COD,Courier 2,Delivered,10
+MK-00456,2026-01-29,Marketplace App B,Laguna,Region IV-A,Wide-leg Pants,L,549,85,E-wallet,Courier 2,Delivered,2
+MK-00457,2026-01-29,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,4
+MK-00458,2026-01-29,Marketplace App B,Cavite,Region IV-A,Denim Shorts,L,399,85,Card,Courier 1,Delivered,4
+MK-00459,2026-01-29,Marketplace App B,Manila,NCR,Ribbed Tank Top,M,199,85,Card,Courier 3,Delivered,7
+MK-00460,2026-01-29,Marketplace App A,Bulacan,Region III,Denim Shorts,S,399,85,COD,Courier 2,Delivered,5
+MK-00461,2026-01-29,Marketplace App A,Palawan,Region IV-B,Ribbed Tank Top,M,199,135,E-wallet,Courier 2,Delivered,8
+MK-00462,2026-01-29,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,S,199,135,COD,Courier 3,Returned to Sender,10
+MK-00463,2026-01-29,Marketplace App A,Davao,Region XI,Cardigan,XL,459,135,E-wallet,Courier 3,Delivered,10
+MK-00464,2026-01-29,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 1,Delivered,2
+MK-00465,2026-01-29,Marketplace App A,Iloilo,Region VI,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,7
+MK-00466,2026-01-29,Marketplace App A,Cavite,Region IV-A,Denim Shorts,S,399,85,COD,Courier 1,Delivered,3
+MK-00467,2026-01-29,Facebook Page,Bulacan,Region III,Cardigan,S,459,85,COD,Courier 2,Delivered,2
+MK-00468,2026-01-30,Marketplace App B,Cebu,Region VII,Denim Shorts,L,399,135,COD,Courier 1,Cancelled,
+MK-00469,2026-01-30,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,2
+MK-00470,2026-01-30,Marketplace App A,Laguna,Region IV-A,Oversized Tee,L,299,85,E-wallet,Courier 1,Delivered,2
+MK-00471,2026-01-30,Marketplace App B,Cavite,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 2,Delivered,2
+MK-00472,2026-01-30,Facebook Page,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,1
+MK-00473,2026-01-30,Facebook Page,Metro Manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 1,Delivered,3
+MK-00474,2026-01-30,Marketplace App A,Cagayan,Region II,Ribbed Tank Top,M,199,135,COD,Courier 1,Delivered,6
+MK-00475,30-Jan-2026,Marketplace App B,Cagayan,Region II,Wide-leg Pants,L,₱549,135,COD,Courier 1,Returned to Sender,6
+MK-00476,2026-01-30,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Cancelled,
+MK-00477,01/30/2026,Marketplace App B,Palawan,Region IV-B,Oversized Tee,M,299,135,COD,Courier 3,Returned to Sender,13
+MK-00478,2026-01-30,Facebook Page,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 3,Cancelled,
+MK-00479,2026-01-30,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,E-wallet,Courier 2,Delivered,3
+MK-00480,2026-01-30,Marketplace App A,Palawan,Region IV-B,Oversized Tee,M,299,135,E-wallet,Courier 2,Delivered,8
+MK-00481,2026-01-30,Facebook Page,Samar,Region VIII,Maxi Dress,L,699,135,COD,Courier 1,Returned to Sender,10
+MK-00482,2026-01-30,Facebook Page,Metro Manila,NCR,Maxi Dress,M,699,0,Card,Courier 2,Delivered,2
+MK-00483,2026-01-30,Facebook Page,Cavite,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 1,Cancelled,
+MK-00484,2026-01-30,Marketplace App B,Laguna,Region IV-A,Maxi Dress,S,699,85,E-wallet,Courier 1,Delivered,4
+MK-00485,2026-01-30,Marketplace App A,Samar,Region VIII,Denim Shorts,S,399,135,E-wallet,Courier 2,Delivered,10
+MK-00486,2026-01-30,Marketplace App B,Cebu,Region VII,Oversized Tee,L,299,135,Card,Courier 2,Delivered,6
+MK-00487,2026-01-30,Facebook Page,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Returned to Sender,2
+MK-00488,30-Jan-2026,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 1,Returned to Sender,3
+MK-00489,2026-01-30,Marketplace App B,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,2
+MK-00490,2026-01-30,Facebook Page,Cagayan,Region II,Wide-leg Pants,L,549,135,COD,Courier 2,Delivered,5
+MK-00491,2026-01-30,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 1,Cancelled,
+MK-00492,2026-01-30,Facebook Page,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Cancelled,
+MK-00493,2026-01-30,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,M,549,85,E-wallet,Courier 2,Delivered,5
+MK-00494,2026-01-30,Marketplace App A,metro manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,3
+MK-00495,2026-01-30,Marketplace App A,Cebu City,Region VII,Cardigan,S,459,135,COD,Courier 1,Delivered,4
+MK-00496,2026-01-30,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 1,Delivered,4
+MK-00497,2026-01-30,Marketplace App A,Pampanga,Region III,Cardigan,M,₱459,85,E-wallet,Courier 2,Delivered,4
+MK-00498,2026-01-30,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 2,Delivered,2
+MK-00499,2026-01-30,Marketplace App B,Cagayan,Region II,Ribbed Tank Top,S,199,135,COD,Courier 2,Returned to Sender,6
+MK-00500,2026-01-30,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,5
+MK-00501,2026-01-30,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,E-wallet,Courier 1,Delivered,3
+MK-00502,2026-01-30,Facebook Page,Davao del Sur,Region XI,Cardigan,M,459,135,COD,Courier 2,Returned to Sender,7
+MK-00503,2026-01-30,Facebook Page,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 1,Delivered,3
+MK-00504,2026-01-30,Marketplace App A,Pampanga,Region III,Cardigan,L,459,85,COD,Courier 2,Cancelled,
+MK-00505,2026-01-30,Facebook Page,Cavite,Region IV-A,Maxi Dress,M,699,85,COD,Courier 1,Returned to Sender,3
+MK-00506,2026-01-31,Marketplace App A,Zamboanga del Sur,Region IX,Cardigan,L,459,135,E-wallet,Courier 2,Cancelled,
+MK-00507,2026-01-31,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,L,399,135,COD,Courier 3,Delivered,12
+MK-00508,2026-01-31,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,M,199,85,COD,Courier 1,Returned to Sender,5
+MK-00509,2026-01-31,Marketplace App A,Zamboanga del Sur,Region IX,Wide-leg Pants,M,549,135,COD,Courier 1,Returned to Sender,9
+MK-00510,2026-01-31,Marketplace App B,Cebu,Region VII,Maxi Dress,S,699,135,COD,Courier 1,Returned to Sender,6
+MK-00511,2026-01-31,Facebook Page,Metro Manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 3,Delivered,5
+MK-00512,2026-01-31,Facebook Page,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 2,Delivered,2
+MK-00513,2026-01-31,Marketplace App A,Samar,Region VIII,Maxi Dress,L,699,135,E-wallet,Courier 3,Delivered,12
+MK-00514,2026-01-31,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,COD,Courier 2,Delivered,6
+MK-00515,2026-01-31,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,Card,Courier 1,Delivered,4
+MK-00516,2026-01-31,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,M,199,85,COD,Courier 3,Delivered,6
+MK-00517,2026-01-31,Marketplace App B,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 3,Delivered,6
+MK-00518,2026-01-31,Marketplace App A,Bulacan,Region III,Cardigan,M,459,85,Card,Courier 1,Cancelled,
+MK-00519,2026-01-31,Marketplace App B,Cebu,Region VII,Oversized Tee,S,299,135,COD,Courier 1,Returned to Sender,6
+MK-00520,2026-01-31,Marketplace App B,Iloilo,Region VI,Ribbed Tank Top,L,199,135,COD,Courier 1,Cancelled,
+MK-00521,2026-01-31,Marketplace App B,Palawan,Region IV-B,Denim Shorts,L,399,135,E-wallet,Courier 1,Delivered,8
+MK-00522,2026-01-31,Marketplace App A,Laguna,Region IV-A,Denim Shorts,S,399,85,COD,Courier 1,Returned to Sender,5
+MK-00523,2026-01-31,Facebook Page,Pampanga,Region III,Wide-leg Pants,L,549,85,E-wallet,Courier 1,Delivered,5
+MK-00524,2026-01-31,Marketplace App B,Bulacan,Region III,Maxi Dress,M,699,85,E-wallet,Courier 3,Cancelled,
+MK-00525,2026-01-31,Facebook Page,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,4
+MK-00526,2026-01-31,Marketplace App B,Davao del Sur,Region XI,Cardigan,M,459,135,COD,Courier 3,Delivered,10
+MK-00527,2026-01-31,Marketplace App A,Metro Manila,NCR,Denim Shorts,S,399,85,COD,Courier 3,Delivered,6
+MK-00528,02/01/2026,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 1,Delivered,4
+MK-00529,2026-02-01,Marketplace App B,Manila,NCR,Oversized Tee,XL,299,85,Card,Courier 1,Delivered,3
+MK-00530,2026-02-01,Marketplace App A,Cebu,Region VII,Maxi Dress,S,699,135,COD,Courier 3,Delivered,10
+MK-00531,2026-02-01,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,3
+MK-00532,2026-02-01,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,E-wallet,Courier 2,Delivered,4
+MK-00533,02/01/2026,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,4
+MK-00534,2026-02-01,Marketplace App A,Sulu,BARMM,Denim Shorts,M,399,135,E-wallet,Courier 2,Delivered,10
+MK-00535,2026-02-01,Marketplace App B,Zamboanga del Sur,Region IX,Denim Shorts,S,399,135,COD,Courier 2,Returned to Sender,9
+MK-00536,2026-02-01,Marketplace App A,Davao del Sur,Region XI,Denim Shorts,M,399,135,COD,Courier 2,Returned to Sender,6
+MK-00537,2026-02-01,Facebook Page,Cavite,Region IV-A,Cardigan,M,459,85,COD,Courier 1,Delivered,4
+MK-00538,2026-02-01,Facebook Page,Laguna,Region IV-A,Wide-leg Pants,XL,549,85,COD,Courier 2,Delivered,4
+MK-00539,2026-02-01,Marketplace App B,Bulacan,Region III,Oversized Tee,S,₱299,85,E-wallet,Courier 1,Delivered,3
+MK-00540,2026-02-01,Marketplace App B,Bulacan,Region III,Maxi Dress,S,699,85,COD,Courier 2,Returned to Sender,5
+MK-00541,2026-02-01,Marketplace App A,Bulacan,Region III,Cardigan,S,459,85,COD,Courier 1,Delivered,2
+MK-00542,2026-02-01,Marketplace App A,Cavite,Region IV-A,Cardigan,M,459,85,COD,Courier 1,Returned to Sender,5
+MK-00543,2026-02-01,Marketplace App A,Metro Manila,NCR,Oversized Tee,XL,299,85,COD,Courier 2,Returned to Sender,3
+MK-00544,2026-02-01,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,Card,Courier 1,Delivered,3
+MK-00545,2026-02-01,Marketplace App B,Laguna,Region IV-A,Oversized Tee,M,299,85,Card,Courier 2,Delivered,4
+MK-00546,2026-02-01,Facebook Page,Palawan,Region IV-B,Oversized Tee,L,299,135,E-wallet,Courier 1,Delivered,7
+MK-00547,2026-02-01,Marketplace App A,Metro Manila,NCR,Cardigan,L,₱459,85,COD,Courier 3,Delivered,5
+MK-00548,2026-02-01,Marketplace App B,Cavite,Region IV-A,Denim Shorts,L,399,85,Card,Courier 2,Delivered,4
+MK-00549,2026-02-01,Marketplace App B,Metro Manila,NCR,Maxi Dress,XL,699,0,COD,Courier 1,Delivered,2
+MK-00550,2026-02-02,Facebook Page,Iloilo,Region VI,Denim Shorts,M,399,135,COD,Courier 3,Delivered,10
+MK-00551,2026-02-02,Marketplace App B,Cebu,Region VII,Cardigan,M,459,135,E-wallet,Courier 1,Delivered,7
+MK-00552,2026-02-02,Facebook Page,Samar,Region VIII,Denim Shorts,S,399,135,E-wallet,Courier 2,Delivered,8
+MK-00553,2026-02-02,Marketplace App A,Cebu,Region VII,Cardigan,L,459,135,Card,Courier 2,Delivered,6
+MK-00554,2026-02-02,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,3
+MK-00555,2026-02-02,Facebook Page,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 1,Returned to Sender,4
+MK-00556,2026-02-02,Marketplace App B,Bulacan,Region III,Cardigan,L,459,85,E-wallet,Courier 1,Delivered,2
+MK-00557,2026-02-02,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,2
+MK-00558,2026-02-02,Marketplace App B,Laguna,Region IV-A,Maxi Dress,S,699,85,COD,Courier 2,Returned to Sender,5
+MK-00559,2026-02-02,Marketplace App A,Cebu,Region VII,Oversized Tee,L,299,135,COD,Courier 1,Delivered,6
+MK-00560,2026-02-02,Marketplace App B,Pampanga,Region III,Maxi Dress,S,699,85,COD,Courier 2,Returned to Sender,3
+MK-00561,2026-02-02,Marketplace App A,Bulacan,Region III,Oversized Tee,L,299,85,COD,Courier 2,Delivered,3
+MK-00562,2026-02-02,Marketplace App B,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 1,Delivered,1
+MK-00563,2026-02-02,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,1
+MK-00564,2026-02-02,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 3,Returned to Sender,7
+MK-00565,2026-02-02,Marketplace App A,Palawan,Region IV-B,Wide-leg Pants,L,549,135,COD,Courier 3,Delivered,13
+MK-00566,2026-02-03,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,XL,199,85,COD,Courier 3,Delivered,4
+MK-00567,2026-02-03,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 3,Delivered,5
+MK-00568,2026-02-03,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 1,Delivered,1
+MK-00569,2026-02-03,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,S,549,135,COD,Courier 2,Delivered,8
+MK-00570,2026-02-03,Facebook Page,Pampanga,Region III,Cardigan,L,459,85,COD,Courier 1,Delivered,3
+MK-00571,2026-02-03,Marketplace App A,Palawan,Region IV-B,Maxi Dress,L,699,135,E-wallet,Courier 1,Delivered,10
+MK-00572,2026-02-03,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,S,199,85,E-wallet,Courier 3,Delivered,5
+MK-00573,2026-02-03,Facebook Page,Cavite,Region IV-A,Denim Shorts,M,₱399,85,COD,Courier 2,Delivered,2
+MK-00574,02/03/2026,Marketplace App B,metro manila,NCR,Oversized Tee,M,299,85,E-wallet,Courier 3,Delivered,5
+MK-00575,2026-02-03,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,E-wallet,Courier 1,Delivered,6
+MK-00576,2026-02-03,Marketplace App A,Laguna,Region IV-A,Oversized Tee,M,299,85,COD,Courier 2,Delivered,3
+MK-00577,2026-02-03,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,Card,Courier 1,Delivered,2
+MK-00578,2026-02-03,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,4
+MK-00579,2026-02-03,Facebook Page,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 2,Delivered,2
+MK-00580,2026-02-03,Marketplace App A,Davao,Region XI,Denim Shorts,L,399,135,Card,Courier 1,Delivered,6
+MK-00581,02/03/2026,Marketplace App A,Sulu,BARMM,Maxi Dress,L,699,135,COD,Courier 2,Delivered,10
+MK-00582,2026-02-03,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 3,Delivered,4
+MK-00583,2026-02-04,Marketplace App B,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Delivered,3
+MK-00584,2026-02-04,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 2,Delivered,2
+MK-00585,2026-02-04,Marketplace App A,Zamboanga del Sur,Region IX,Wide-leg Pants,L,549,135,E-wallet,Courier 3,Delivered,11
+MK-00586,2026-02-04,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,S,199,85,E-wallet,Courier 1,Delivered,1
+MK-00587,2026-02-04,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,M,199,135,COD,Courier 2,Delivered,7
+MK-00588,2026-02-04,Facebook Page,Palawan,Region IV-B,Ribbed Tank Top,L,199,135,COD,Courier 2,Returned to Sender,8
+MK-00589,2026-02-04,Facebook Page,Davao del Sur,Region XI,Cardigan,S,459,135,COD,Courier 3,Returned to Sender,9
+MK-00590,2026-02-04,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,COD,Courier 2,Delivered,8
+MK-00591,2026-02-04,Marketplace App B,Palawan,Region IV-B,Denim Shorts,S,399,135,E-wallet,Courier 2,Delivered,9
+MK-00592,2026-02-04,Facebook Page,Cagayan,Region II,Cardigan,L,459,135,COD,Courier 2,Cancelled,
+MK-00593,2026-02-04,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,S,199,85,COD,Courier 3,Delivered,7
+MK-00594,2026-02-04,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 3,Delivered,5
+MK-00595,2026-02-04,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 2,Delivered,4
+MK-00596,2026-02-04,Marketplace App B,cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 1,Delivered,7
+MK-00597,2026-02-05,Marketplace App B,Cavite,Region IV-A,Wide-leg Pants,S,549,85,E-wallet,Courier 2,Delivered,5
+MK-00598,2026-02-05,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,E-wallet,Courier 1,Delivered,1
+MK-00599,2026-02-05,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,3
+MK-00600,2026-02-05,Marketplace App A,Samar,Region VIII,Cardigan,M,459,135,COD,Courier 2,Returned to Sender,8
+MK-00601,2026-02-05,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,XL,549,0,E-wallet,Courier 1,Delivered,3
+MK-00602,2026-02-05,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,L,399,135,COD,Courier 2,Returned to Sender,7
+MK-00603,2026-02-05,Marketplace App B,Cavite,Region IV-A,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,5
+MK-00604,2026-02-05,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 3,Delivered,6
+MK-00605,2026-02-05,Marketplace App B,Laguna,Region IV-A,Wide-leg Pants,L,549,85,COD,Courier 3,Delivered,5
+MK-00606,2026-02-05,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,L,199,135,Card,Courier 3,Delivered,10
+MK-00607,2026-02-05,Marketplace App A,Palawan,Region IV-B,Cardigan,XL,459,135,Card,Courier 1,Delivered,8
+MK-00608,2026-02-05,Facebook Page,Pampanga,Region III,Oversized Tee,M,₱299,85,COD,Courier 2,Delivered,3
+MK-00609,2026-02-05,Marketplace App A,Sulu,BARMM,Oversized Tee,S,299,135,COD,Courier 1,Returned to Sender,9
+MK-00610,2026-02-06,Marketplace App A,Davao del Sur,Region XI,Ribbed Tank Top,S,199,135,Card,Courier 1,Delivered,8
+MK-00611,2026-02-06,Marketplace App B,Bulacan,Region III,Wide-leg Pants,L,549,85,E-wallet,Courier 1,Delivered,3
+MK-00612,2026-02-06,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,3
+MK-00613,2026-02-06,Marketplace App B,Samar,Region VIII,Maxi Dress,S,699,135,COD,Courier 2,Delivered,7
+MK-00614,2026-02-06,Marketplace App B,Zamboanga del Sur,Region IX,Maxi Dress,M,699,135,COD,Courier 2,Delivered,10
+MK-00615,2026-02-06,Marketplace App B,Metro Manila,NCR,Oversized Tee,S,299,85,E-wallet,Courier 3,Delivered,6
+MK-00616,2026-02-06,Facebook Page,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 2,Delivered,4
+MK-00617,2026-02-06,Marketplace App B,Iloilo,Region VI,Cardigan,S,459,135,COD,Courier 2,Returned to Sender,8
+MK-00618,2026-02-06,Marketplace App A,Metro Manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 3,Delivered,5
+MK-00619,2026-02-06,Marketplace App B,Bulacan,Region III,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,3
+MK-00620,2026-02-06,Marketplace App B,Laguna,Region IV-A,Cardigan,S,459,85,COD,Courier 3,Delivered,5
+MK-00621,2026-02-06,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,Card,Courier 3,Delivered,7
+MK-00622,2026-02-06,Marketplace App A,Laguna,Region IV-A,Oversized Tee,L,299,85,E-wallet,Courier 1,Delivered,2
+MK-00623,2026-02-06,Facebook Page,Metro Manila,NCR,Maxi Dress,L,₱699,0,COD,Courier 2,Delivered,2
+MK-00624,2026-02-06,Marketplace App A,Palawan,Region IV-B,Wide-leg Pants,XL,549,135,COD,Courier 2,Returned to Sender,10
+MK-00625,2026-02-06,Marketplace App A,Bulacan,Region III,Cardigan,M,459,85,COD,Courier 3,Delivered,6
+MK-00626,2026-02-06,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,₱549,0,COD,Courier 1,Delivered,2
+MK-00627,2026-02-06,Facebook Page,Metro Manila,NCR,Maxi Dress,XL,699,0,COD,Courier 3,Delivered,4
+MK-00628,2026-02-06,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,M,299,135,COD,Courier 1,Delivered,6
+MK-00629,2026-02-06,Marketplace App A,Bulacan,Region III,Oversized Tee,L,299,85,Card,Courier 1,Delivered,3
+MK-00630,2026-02-06,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,S,199,85,COD,Courier 1,Delivered,1
+MK-00631,2026-02-07,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 1,Delivered,4
+MK-00632,2026-02-07,Marketplace App B,NCR,NCR,Wide-leg Pants,L,549,0,COD,Courier 1,Delivered,2
+MK-00633,2026-02-07,Marketplace App A,Cavite,Region IV-A,Cardigan,M,459,85,Card,Courier 2,Delivered,5
+MK-00634,2026-02-07,Facebook Page,Zamboanga,Region IX,Denim Shorts,L,399,135,COD,Courier 2,Returned to Sender,9
+MK-00635,2026-02-07,Marketplace App B,Palawan,Region IV-B,Wide-leg Pants,M,549,135,COD,Courier 2,Returned to Sender,8
+MK-00636,2026-02-07,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,M,199,135,COD,Courier 3,Delivered,9
+MK-00637,2026-02-07,Marketplace App A,Bulacan,Region III,Maxi Dress,M,699,85,COD,Courier 1,Delivered,4
+MK-00638,2026-02-07,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Delivered,4
+MK-00639,2026-02-07,Marketplace App B,Cavite,Region IV-A,Denim Shorts,M,399,85,COD,Courier 3,Delivered,5
+MK-00640,2026-02-07,Marketplace App A,Bulacan,Region III,Maxi Dress,M,699,85,COD,Courier 2,Delivered,2
+MK-00641,2026-02-07,Facebook Page,Cebu,Region VII,Ribbed Tank Top,L,199,135,COD,Courier 1,Delivered,6
+MK-00642,2026-02-07,Marketplace App A,Cagayan,Region II,Cardigan,L,459,135,Card,Courier 1,Delivered,7
+MK-00643,2026-02-07,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,E-wallet,Courier 2,Delivered,2
+MK-00644,2026-02-07,Marketplace App A,Bulacan,Region III,Oversized Tee,L,299,85,COD,Courier 3,Delivered,8
+MK-00645,07-Feb-2026,Marketplace App A,Davao del Sur,Region XI,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,6
+MK-00646,2026-02-07,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,L,549,85,E-wallet,Courier 1,Delivered,5
+MK-00647,2026-02-07,Marketplace App A,Davao del Sur,Region XI,Maxi Dress,M,699,135,E-wallet,Courier 1,Delivered,6
+MK-00648,2026-02-07,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,S,199,85,COD,Courier 2,Returned to Sender,1
+MK-00649,2026-02-07,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,2
+MK-00650,2026-02-07,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 3,Delivered,6
+MK-00651,2026-02-08,Marketplace App B,Pampanga,Region III,Ribbed Tank Top,M,199,85,COD,Courier 2,Returned to Sender,2
+MK-00652,2026-02-08,Facebook Page,Laguna,Region IV-A,Oversized Tee,L,299,85,Card,Courier 2,Delivered,4
+MK-00653,08-Feb-2026,Marketplace App A,Metro Manila,NCR,Denim Shorts,S,₱399,85,COD,Courier 1,Delivered,3
+MK-00654,2026-02-08,Marketplace App B,Bulacan,Region III,Maxi Dress,L,699,85,E-wallet,Courier 2,Delivered,3
+MK-00655,2026-02-08,Facebook Page,Laguna,Region IV-A,Denim Shorts,L,399,85,COD,Courier 2,Delivered,5
+MK-00656,2026-02-08,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 3,Delivered,7
+MK-00657,2026-02-08,Marketplace App A,Laguna,Region IV-A,Maxi Dress,S,699,85,COD,Courier 1,Delivered,4
+MK-00658,2026-02-08,Marketplace App A,Davao del Sur,Region XI,Denim Shorts,XL,399,135,E-wallet,Courier 1,Delivered,6
+MK-00659,2026-02-08,Marketplace App B,Samar,Region VIII,Ribbed Tank Top,L,199,135,COD,Courier 2,Delivered,10
+MK-00660,2026-02-08,Marketplace App B,Samar,Region VIII,Cardigan,L,459,135,COD,Courier 3,Delivered,10
+MK-00661,2026-02-08,Marketplace App B,Bulacan,Region III,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,4
+MK-00662,2026-02-08,Facebook Page,Bulacan,Region III,Maxi Dress,M,699,85,COD,Courier 1,Delivered,5
+MK-00663,2026-02-08,Marketplace App A,Zamboanga del Sur,Region IX,Oversized Tee,M,299,135,E-wallet,Courier 1,Delivered,7
+MK-00664,2026-02-08,Marketplace App B,Iloilo,Region VI,Maxi Dress,M,699,135,E-wallet,Courier 3,Delivered,8
+MK-00665,2026-02-08,Marketplace App B,Bulacan,Region III,Wide-leg Pants,M,549,85,COD,Courier 3,,8
+MK-00666,2026-02-08,Facebook Page,Cavite,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 3,Delivered,7
+MK-00667,2026-02-08,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,₱399,85,E-wallet,Courier 2,Delivered,4
+MK-00668,2026-02-09,Marketplace App A,Metro Manila,NCR,Denim Shorts,S,399,85,COD,Courier 2,Returned to Sender,2
+MK-00669,2026-02-09,Marketplace App A,Davao del Sur,Region XI,Ribbed Tank Top,XL,199,135,COD,Courier 1,Returned to Sender,9
+MK-00670,2026-02-09,Facebook Page,Sulu,BARMM,Denim Shorts,L,399,135,E-wallet,Courier 2,Delivered,10
+MK-00671,09-Feb-2026,Facebook Page,Zamboanga del Sur,Region IX,Cardigan,L,459,135,E-wallet,Courier 2,Delivered,10
+MK-00672,2026-02-09,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,2
+MK-00673,2026-02-09,Marketplace App A,Laguna,Region IV-A,Maxi Dress,S,699,85,E-wallet,Courier 3,Delivered,5
+MK-00674,2026-02-09,Marketplace App A,Laguna,Region IV-A,Denim Shorts,M,399,85,COD,Courier 2,Delivered,2
+MK-00675,02/09/2026,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 3,Delivered,7
+MK-00676,2026-02-09,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 2,Delivered,3
+MK-00677,02/09/2026,Facebook Page,Sulu,BARMM,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,12
+MK-00678,2026-02-09,Marketplace App B,Davao del Sur,Region XI,Maxi Dress,M,699,135,COD,Courier 1,Delivered,9
+MK-00679,2026-02-09,Marketplace App A,Sulu,BARMM,Maxi Dress,XL,699,135,COD,Courier 3,Returned to Sender,13
+MK-00680,2026-02-09,Marketplace App A,Cavite,Region IV-A,Denim Shorts,S,399,85,COD,Courier 1,Delivered,5
+MK-00681,02/09/2026,Marketplace App A,Cagayan,Region II,Denim Shorts,M,399,135,COD,Courier 2,Delivered,8
+MK-00682,2026-02-09,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Delivered,2
+MK-00683,2026-02-09,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,₱299,85,COD,Courier 2,Delivered,1
+MK-00684,2026-02-09,Marketplace App A,Cavite,Region IV-A,Denim Shorts,XL,399,85,COD,Courier 3,Delivered,8
+MK-00685,02/09/2026,Marketplace App A,Laguna,Region IV-A,Oversized Tee,L,299,85,Card,Courier 2,Delivered,4
+MK-00686,2026-02-10,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,E-wallet,Courier 3,Delivered,7
+MK-00687,2026-02-10,Marketplace App A,Cagayan,Region II,Wide-leg Pants,L,549,135,E-wallet,Courier 3,Delivered,10
+MK-00688,2026-02-10,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 1,Delivered,1
+MK-00689,2026-02-10,Facebook Page,Pampanga,Region III,Cardigan,L,₱459,85,E-wallet,Courier 1,Delivered,5
+MK-00690,2026-02-10,Facebook Page,Palawan,Region IV-B,Denim Shorts,L,399,135,COD,Courier 3,Returned to Sender,10
+MK-00691,02/10/2026,Facebook Page,NCR,NCR,Ribbed Tank Top,S,199,85,COD,Courier 3,Delivered,4
+MK-00692,2026-02-10,Marketplace App B,Cavite,Region IV-A,Wide-leg Pants,S,₱549,85,COD,Courier 1,Delivered,3
+MK-00693,2026-02-10,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 3,Delivered,4
+MK-00694,2026-02-10,Marketplace App B,Laguna,Region IV-A,Denim Shorts,M,399,85,COD,Courier 3,Delivered,5
+MK-00695,2026-02-10,Marketplace App A,Palawan,Region IV-B,Denim Shorts,L,399,135,COD,Courier 1,Delivered,8
+MK-00696,2026-02-10,Marketplace App A,Cebu,Region VII,Maxi Dress,M,699,135,COD,Courier 2,Delivered,5
+MK-00697,2026-02-10,Marketplace App A,Bulacan,Region III,Cardigan,M,459,85,COD,Courier 3,Returned to Sender,5
+MK-00698,2026-02-10,Facebook Page,Bulacan,Region III,Denim Shorts,XL,399,85,COD,Courier 1,Returned to Sender,4
+MK-00699,2026-02-10,Marketplace App A,Laguna,Region IV-A,Denim Shorts,XL,399,85,Card,Courier 3,Delivered,8
+MK-00700,2026-02-10,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 1,Delivered,3
+MK-00701,2026-02-11,Marketplace App A,metro manila,NCR,Cardigan,M,459,85,E-wallet,Courier 1,Delivered,4
+MK-00702,2026-02-11,Marketplace App A,Davao del Sur,Region XI,Denim Shorts,M,399,135,COD,Courier 2,Returned to Sender,6
+MK-00703,2026-02-11,Marketplace App A,Bulacan,Region III,Denim Shorts,L,399,85,COD,Courier 2,Returned to Sender,5
+MK-00704,2026-02-11,Marketplace App A,Palawan,Region IV-B,Oversized Tee,M,299,135,COD,Courier 2,Returned to Sender,9
+MK-00705,2026-02-11,Facebook Page,Bulacan,Region III,Ribbed Tank Top,XL,199,85,COD,Courier 1,Delivered,5
+MK-00706,2026-02-11,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,M,399,135,COD,Courier 1,,6
+MK-00707,2026-02-11,Marketplace App B,Cavite,Region IV-A,Maxi Dress,M,699,85,COD,Courier 2,Delivered,2
+MK-00708,2026-02-11,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,E-wallet,Courier 1,Delivered,1
+MK-00709,2026-02-11,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,699,0,Card,Courier 1,Delivered,1
+MK-00710,2026-02-11,Facebook Page,Cebu,Region VII,Ribbed Tank Top,L,199,135,COD,Courier 1,Delivered,4
+MK-00711,2026-02-11,Marketplace App B,Pampanga,Region III,Wide-leg Pants,S,549,85,COD,Courier 1,Delivered,3
+MK-00712,2026-02-11,Marketplace App A,Sulu,BARMM,Denim Shorts,L,399,135,E-wallet,Courier 1,Returned to Sender,9
+MK-00713,2026-02-11,Marketplace App A,Pampanga,Region III,Wide-leg Pants,XL,549,85,COD,Courier 1,Returned to Sender,3
+MK-00714,2026-02-11,Facebook Page,Metro Manila,NCR,Wide-leg Pants,XL,549,0,COD,Courier 1,Delivered,4
+MK-00715,2026-02-11,Marketplace App B,Laguna,Region IV-A,Oversized Tee,XL,299,85,COD,Courier 1,Delivered,2
+MK-00716,2026-02-11,Facebook Page,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 2,Delivered,2
+MK-00717,2026-02-11,Facebook Page,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,5
+MK-00718,02/12/2026,Marketplace App B,Laguna,Region IV-A,Cardigan,S,459,85,COD,Courier 3,Delivered,7
+MK-00719,2026-02-12,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,₱699,0,COD,Courier 1,Returned to Sender,2
+MK-00720,2026-02-12,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,1
+MK-00721,2026-02-12,Facebook Page,Cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 3,Delivered,10
+MK-00722,2026-02-12,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,S,199,85,COD,Courier 2,Delivered,2
+MK-00723,2026-02-12,Marketplace App A,Zamboanga del Sur,Region IX,Maxi Dress,L,699,135,COD,Courier 2,Returned to Sender,8
+MK-00724,2026-02-12,Marketplace App B,Samar,Region VIII,Ribbed Tank Top,S,199,135,COD,Courier 1,Returned to Sender,8
+MK-00725,2026-02-12,Marketplace App B,Laguna,Region IV-A,Maxi Dress,S,699,85,COD,Courier 1,Delivered,5
+MK-00726,2026-02-12,Facebook Page,Pampanga,Region III,Denim Shorts,M,399,85,COD,Courier 2,Delivered,4
+MK-00727,2026-02-12,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,E-wallet,Courier 1,Delivered,8
+MK-00728,2026-02-12,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,L,399,135,E-wallet,Courier 3,Delivered,9
+MK-00729,2026-02-12,Marketplace App A,Davao del Sur,Region XI,Maxi Dress,M,699,135,E-wallet,Courier 1,Delivered,7
+MK-00730,2026-02-12,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 3,Delivered,5
+MK-00731,2026-02-13,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,4
+MK-00732,2026-02-13,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,1
+MK-00733,2026-02-13,Marketplace App A,Samar,Region VIII,Denim Shorts,XL,399,135,COD,Courier 1,Delivered,7
+MK-00734,2026-02-13,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,3
+MK-00735,2026-02-13,Marketplace App A,Zamboanga del Sur,Region IX,Cardigan,L,459,135,COD,Courier 1,Returned to Sender,8
+MK-00736,2026-02-13,Marketplace App A,Pampanga,Region III,Oversized Tee,L,299,85,E-wallet,Courier 2,Delivered,5
+MK-00737,2026-02-13,Marketplace App B,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 2,Delivered,3
+MK-00738,2026-02-13,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,E-wallet,Courier 1,Delivered,2
+MK-00739,2026-02-13,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Returned to Sender,2
+MK-00740,2026-02-13,Marketplace App B,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 1,Delivered,3
+MK-00741,2026-02-13,Marketplace App B,Samar,Region VIII,Maxi Dress,L,699,135,E-wallet,Courier 1,Delivered,8
+MK-00742,2026-02-13,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 2,Delivered,4
+MK-00743,02/13/2026,Facebook Page,Samar,Region VIII,Denim Shorts,L,399,135,COD,Courier 2,Returned to Sender,8
+MK-00744,2026-02-13,Facebook Page,Pampanga,Region III,Oversized Tee,M,299,85,COD,Courier 1,Delivered,2
+MK-00745,2026-02-13,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 2,Delivered,4
+MK-00746,2026-02-14,Marketplace App A,Davao del Sur,Region XI,Ribbed Tank Top,S,199,135,COD,Courier 1,Returned to Sender,7
+MK-00747,2026-02-14,Marketplace App A,Bulacan,Region III,Denim Shorts,M,399,85,E-wallet,Courier 2,Delivered,5
+MK-00748,2026-02-14,Marketplace App A,Samar,Region VIII,Oversized Tee,L,299,135,E-wallet,Courier 2,Delivered,7
+MK-00749,2026-02-14,Marketplace App A,Iloilo,Region VI,Oversized Tee,S,299,135,COD,Courier 2,Delivered,6
+MK-00750,2026-02-14,Marketplace App B,Samar,Region VIII,Maxi Dress,L,699,135,E-wallet,Courier 2,Returned to Sender,9
+MK-00751,2026-02-14,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Returned to Sender,1
+MK-00752,2026-02-14,Facebook Page,Palawan,Region IV-B,Wide-leg Pants,L,549,135,COD,Courier 3,Returned to Sender,10
+MK-00753,2026-02-14,Marketplace App A,Cavite,Region IV-A,Cardigan,L,459,85,COD,Courier 2,Delivered,3
+MK-00754,2026-02-14,Marketplace App A,Cagayan,Region II,Cardigan,XL,₱459,135,E-wallet,Courier 1,Delivered,5
+MK-00755,2026-02-14,Facebook Page,Zamboanga del Sur,Region IX,Ribbed Tank Top,XL,199,135,COD,Courier 1,Returned to Sender,10
+MK-00756,2026-02-14,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,E-wallet,Courier 2,Delivered,3
+MK-00757,2026-02-14,Marketplace App A,Manila,NCR,Maxi Dress,M,699,0,E-wallet,Courier 2,Delivered,4
+MK-00758,2026-02-14,Marketplace App A,Metro Manila,NCR,Oversized Tee,S,₱299,85,COD,Courier 1,Delivered,4
+MK-00759,2026-02-14,Facebook Page,Laguna,Region IV-A,Cardigan,XL,459,85,COD,Courier 3,Delivered,6
+MK-00760,2026-02-14,Marketplace App A,Davao del Sur,Region XI,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,7
+MK-00761,2026-02-14,Marketplace App A,Samar,Region VIII,Cardigan,M,459,135,COD,Courier 2,Returned to Sender,8
+MK-00762,2026-02-14,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,3
+MK-00763,2026-02-14,Marketplace App B,Samar,Region VIII,Wide-leg Pants,L,549,135,COD,Courier 2,Returned to Sender,10
+MK-00764,2026-02-14,Facebook Page,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,COD,Courier 1,Returned to Sender,9
+MK-00765,2026-02-14,Marketplace App B,Palawan,Region IV-B,Ribbed Tank Top,L,199,135,COD,Courier 3,Delivered,12
+MK-00766,2026-02-14,Marketplace App B,Bulacan,Region III,Maxi Dress,L,699,85,E-wallet,Courier 2,Delivered,2
+MK-00767,2026-02-15,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,3
+MK-00768,2026-02-15,Facebook Page,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 3,Delivered,7
+MK-00769,2026-02-15,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,Card,Courier 1,Delivered,4
+MK-00770,2026-02-15,Marketplace App A,metro manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 2,Delivered,2
+MK-00771,2026-02-15,Facebook Page,Davao del Sur,Region XI,Ribbed Tank Top,M,199,135,E-wallet,Courier 1,Delivered,8
+MK-00772,2026-02-15,Marketplace App B,Palawan,Region IV-B,Denim Shorts,L,399,135,COD,Courier 1,Returned to Sender,10
+MK-00773,15-Feb-2026,Facebook Page,Pampanga,Region III,Maxi Dress,M,699,85,COD,Courier 1,Cancelled,
+MK-00774,02/15/2026,Marketplace App A,Palawan,Region IV-B,Wide-leg Pants,M,549,135,Card,Courier 2,Delivered,7
+MK-00775,2026-02-15,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 2,Delivered,4
+MK-00776,2026-02-15,Facebook Page,Metro Manila,NCR,Oversized Tee,XL,299,85,COD,Courier 1,Delivered,3
+MK-00777,02/15/2026,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,M,199,135,COD,Courier 2,Delivered,7
+MK-00778,2026-02-15,Marketplace App A,Samar,Region VIII,Denim Shorts,L,399,135,COD,Courier 1,Returned to Sender,7
+MK-00779,2026-02-15,Facebook Page,Cavite,Region IV-A,Oversized Tee,L,299,85,COD,Courier 2,Delivered,5
+MK-00780,2026-02-15,Marketplace App A,Cebu,Region VII,Cardigan,XL,459,135,E-wallet,Courier 1,Delivered,7
+MK-00781,2026-02-15,Marketplace App A,metro manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 2,Delivered,4
+MK-00782,2026-02-15,Marketplace App B,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 2,Returned to Sender,1
+MK-00783,2026-02-15,Marketplace App A,Laguna,Region IV-A,Maxi Dress,XL,699,85,E-wallet,Courier 2,Delivered,5
+MK-00784,2026-02-15,Marketplace App A,Bulacan,Region III,Wide-leg Pants,L,549,85,E-wallet,Courier 2,Delivered,3
+MK-00785,2026-02-15,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,M,399,135,E-wallet,Courier 1,Delivered,9
+MK-00786,2026-02-15,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,3
+MK-00787,2026-02-15,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,E-wallet,Courier 1,Delivered,3
+MK-00788,2026-02-15,Marketplace App A,Samar,Region VIII,Ribbed Tank Top,S,₱199,135,E-wallet,Courier 2,Delivered,7
+MK-00789,2026-02-15,Marketplace App B,Cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 2,Returned to Sender,4
+MK-00790,2026-02-15,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 2,Delivered,1
+MK-00791,2026-02-15,Marketplace App B,Iloilo,Region VI,Denim Shorts,M,399,135,Card,Courier 1,Delivered,6
+MK-00792,2026-02-15,Marketplace App B,Cavite,Region IV-A,Denim Shorts,S,399,85,COD,Courier 1,Delivered,4
+MK-00793,2026-02-15,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 2,Delivered,5
+MK-00794,2026-02-15,Marketplace App A,metro manila,NCR,Cardigan,M,459,85,COD,Courier 3,Delivered,5
+MK-00795,2026-02-15,Facebook Page,Laguna,Region IV-A,Maxi Dress,M,699,85,COD,Courier 1,Delivered,3
+MK-00796,2026-02-15,Marketplace App A,Metro Manila,NCR,Oversized Tee,XL,299,85,COD,Courier 2,Delivered,1
+MK-00797,2026-02-15,Marketplace App B,metro manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,2
+MK-00798,2026-02-15,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,M,₱549,85,COD,Courier 1,Cancelled,
+MK-00799,2026-02-15,Marketplace App A,Pampanga,Region III,Oversized Tee,L,299,85,COD,Courier 2,Returned to Sender,3
+MK-00800,2026-02-15,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,XL,549,0,COD,Courier 2,Delivered,2
+MK-00801,2026-02-15,Marketplace App A,Laguna,Region IV-A,Oversized Tee,L,299,85,E-wallet,Courier 2,Delivered,2
+MK-00802,2026-02-15,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 3,Delivered,4
+MK-00803,2026-02-15,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Delivered,3
+MK-00804,2026-02-15,Marketplace App A,Cavite,Region IV-A,Cardigan,M,459,85,COD,Courier 1,Delivered,3
+MK-00805,2026-02-16,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,S,199,135,COD,Courier 1,Returned to Sender,5
+MK-00806,2026-02-16,Marketplace App A,Palawan,Region IV-B,Ribbed Tank Top,M,199,135,E-wallet,Courier 2,Delivered,9
+MK-00807,2026-02-16,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,E-wallet,Courier 2,Cancelled,
+MK-00808,2026-02-16,Facebook Page,Metro Manila,NCR,Wide-leg Pants,XL,549,0,COD,Courier 1,Delivered,1
+MK-00809,2026-02-16,Marketplace App A,Cagayan,Region II,Oversized Tee,M,299,135,Card,Courier 2,,6
+MK-00810,2026-02-16,Marketplace App A,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 1,Delivered,1
+MK-00811,2026-02-16,Facebook Page,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 2,Delivered,4
+MK-00812,2026-02-16,Marketplace App B,Cavite,Region IV-A,Cardigan,L,459,85,E-wallet,Courier 1,Delivered,4
+MK-00813,2026-02-16,Marketplace App A,Pampanga,Region III,Denim Shorts,L,399,85,Card,Courier 1,Delivered,5
+MK-00814,2026-02-16,Facebook Page,Sulu,BARMM,Denim Shorts,L,399,135,COD,Courier 2,Returned to Sender,12
+MK-00815,2026-02-16,Facebook Page,Iloilo,Region VI,Cardigan,M,459,135,COD,Courier 3,Delivered,10
+MK-00816,2026-02-16,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,S,549,0,E-wallet,Courier 1,Delivered,1
+MK-00817,2026-02-16,Facebook Page,Cebu,Region VII,Maxi Dress,S,699,135,E-wallet,Courier 1,Delivered,6
+MK-00818,2026-02-16,Marketplace App B,NCR,NCR,Oversized Tee,S,299,85,COD,Courier 1,Returned to Sender,3
+MK-00819,2026-02-16,Marketplace App B,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,E-wallet,Courier 2,Delivered,7
+MK-00820,2026-02-17,Marketplace App A,Pampanga,Region III,Cardigan,L,459,85,COD,Courier 1,Delivered,5
+MK-00821,2026-02-17,Marketplace App A,Samar,Region VIII,Maxi Dress,L,699,135,E-wallet,Courier 2,Delivered,9
+MK-00822,2026-02-17,Marketplace App A,Cebu,Region VII,Maxi Dress,S,₱699,135,COD,Courier 2,Delivered,5
+MK-00823,2026-02-17,Facebook Page,Cebu,Region VII,Oversized Tee,L,299,135,COD,Courier 1,Delivered,4
+MK-00824,17-Feb-2026,Marketplace App A,Samar,Region VIII,Cardigan,XL,459,135,E-wallet,Courier 2,Delivered,10
+MK-00825,02/17/2026,Marketplace App A,Sulu,BARMM,Maxi Dress,M,699,135,COD,Courier 3,Returned to Sender,14
+MK-00826,2026-02-17,Marketplace App A,Davao del Sur,Region XI,Cardigan,L,459,135,Card,Courier 1,Delivered,7
+MK-00827,02/17/2026,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Cancelled,
+MK-00828,2026-02-17,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 2,Delivered,1
+MK-00829,02/17/2026,Marketplace App A,Cebu,Region VII,Wide-leg Pants,L,549,135,COD,Courier 3,Delivered,7
+MK-00830,17-Feb-2026,Marketplace App A,Cavite,Region IV-A,Oversized Tee,XL,299,85,COD,Courier 3,Delivered,7
+MK-00831,2026-02-17,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 2,,2
+MK-00832,17-Feb-2026,Facebook Page,Metro Manila,NCR,Oversized Tee,S,299,85,COD,Courier 1,Delivered,4
+MK-00833,2026-02-17,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 3,Delivered,5
+MK-00834,2026-02-17,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 3,Returned to Sender,5
+MK-00835,2026-02-17,Marketplace App B,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 1,Delivered,4
+MK-00836,2026-02-17,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,S,199,85,COD,Courier 1,Delivered,2
+MK-00837,2026-02-17,Marketplace App A,Sulu,BARMM,Cardigan,M,459,135,COD,Courier 1,Returned to Sender,9
+MK-00838,2026-02-17,Facebook Page,Cavite,Region IV-A,Maxi Dress,M,₱699,85,COD,Courier 1,Delivered,5
+MK-00839,2026-02-17,Marketplace App B,Samar,Region VIII,Maxi Dress,M,₱699,135,COD,Courier 2,Returned to Sender,9
+MK-00840,2026-02-18,Facebook Page,Palawan,Region IV-B,Denim Shorts,M,399,135,COD,Courier 1,Returned to Sender,10
+MK-00841,2026-02-18,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,S,199,85,Card,Courier 3,Delivered,4
+MK-00842,2026-02-18,Marketplace App A,Palawan,Region IV-B,Ribbed Tank Top,M,199,135,E-wallet,Courier 3,Delivered,10
+MK-00843,2026-02-18,Marketplace App B,Cagayan,Region II,Ribbed Tank Top,S,199,135,COD,Courier 1,Delivered,8
+MK-00844,2026-02-18,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 2,Delivered,1
+MK-00845,2026-02-18,Facebook Page,Cagayan,Region II,Ribbed Tank Top,L,199,135,COD,Courier 1,Delivered,6
+MK-00846,2026-02-18,Marketplace App B,Cebu,Region VII,Ribbed Tank Top,M,199,135,COD,Courier 1,Delivered,4
+MK-00847,2026-02-18,Marketplace App A,Iloilo,Region VI,Maxi Dress,M,699,135,COD,Courier 1,Returned to Sender,8
+MK-00848,2026-02-18,Facebook Page,Palawan,Region IV-B,Denim Shorts,M,399,135,COD,Courier 3,Returned to Sender,11
+MK-00849,2026-02-18,Marketplace App B,Laguna,Region IV-A,Maxi Dress,S,699,85,E-wallet,Courier 1,Delivered,5
+MK-00850,2026-02-18,Marketplace App B,Cagayan,Region II,Maxi Dress,S,699,135,E-wallet,Courier 2,Delivered,5
+MK-00851,2026-02-18,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,M,₱199,85,E-wallet,Courier 1,Delivered,4
+MK-00852,2026-02-18,Marketplace App A,Cebu,Region VII,Maxi Dress,XL,699,135,COD,Courier 1,Delivered,7
+MK-00853,2026-02-18,Marketplace App B,Samar,Region VIII,Maxi Dress,XL,699,135,COD,Courier 2,Delivered,8
+MK-00854,2026-02-18,Marketplace App B,Samar,Region VIII,Oversized Tee,XL,299,135,E-wallet,Courier 1,Delivered,10
+MK-00855,2026-02-18,Marketplace App B,Samar,Region VIII,Ribbed Tank Top,S,199,135,E-wallet,Courier 3,Delivered,10
+MK-00856,2026-02-18,Marketplace App A,Bulacan,Region III,Cardigan,L,459,85,COD,Courier 1,Delivered,3
+MK-00857,2026-02-18,Marketplace App A,Iloilo,Region VI,Cardigan,M,459,135,COD,Courier 3,Delivered,9
+MK-00858,2026-02-18,Facebook Page,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 3,Returned to Sender,6
+MK-00859,02/18/2026,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,1
+MK-00860,2026-02-18,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,699,0,E-wallet,Courier 1,Delivered,4
+MK-00861,2026-02-19,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,M,299,135,COD,Courier 1,Returned to Sender,6
+MK-00862,2026-02-19,Marketplace App B,Cebu,Region VII,Cardigan,S,459,135,E-wallet,Courier 1,Delivered,4
+MK-00863,2026-02-19,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,S,549,135,COD,Courier 1,Delivered,6
+MK-00864,2026-02-19,Marketplace App A,NCR,NCR,Oversized Tee,M,299,85,Card,Courier 1,Delivered,3
+MK-00865,2026-02-19,Facebook Page,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 2,Delivered,3
+MK-00866,2026-02-19,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,M,199,85,Card,Courier 1,Delivered,2
+MK-00867,2026-02-19,Marketplace App B,Bulacan,Region III,Cardigan,M,459,85,COD,Courier 2,Delivered,3
+MK-00868,2026-02-19,Marketplace App A,Pampanga,Region III,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,5
+MK-00869,2026-02-19,Marketplace App B,Cebu,Region VII,Ribbed Tank Top,L,199,135,COD,Courier 1,Delivered,6
+MK-00870,2026-02-19,Marketplace App A,Metro Manila,NCR,Maxi Dress,XL,699,0,COD,Courier 1,Delivered,2
+MK-00871,2026-02-19,Marketplace App A,Davao del Sur,Region XI,Ribbed Tank Top,M,199,135,COD,Courier 2,Delivered,8
+MK-00872,2026-02-19,Marketplace App A,Pampanga,Region III,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,4
+MK-00873,2026-02-19,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,L,299,135,COD,Courier 3,Returned to Sender,11
+MK-00874,2026-02-19,Facebook Page,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,1
+MK-00875,2026-02-19,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,E-wallet,Courier 2,Delivered,1
+MK-00876,2026-02-19,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Delivered,2
+MK-00877,2026-02-19,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,3
+MK-00878,2026-02-19,Marketplace App B,Samar,Region VIII,Maxi Dress,XL,699,135,COD,Courier 3,Cancelled,
+MK-00879,2026-02-19,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,1
+MK-00880,2026-02-20,Marketplace App A,Samar,Region VIII,Wide-leg Pants,M,549,135,Card,Courier 2,Cancelled,
+MK-00881,2026-02-20,Marketplace App B,Cavite,Region IV-A,Cardigan,S,459,85,COD,Courier 2,Delivered,2
+MK-00882,2026-02-20,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,Card,Courier 2,Delivered,2
+MK-00883,2026-02-20,Marketplace App A,Iloilo,Region VI,Maxi Dress,M,699,135,COD,Courier 3,Delivered,8
+MK-00884,2026-02-20,Marketplace App B,Cebu,Region VII,Oversized Tee,S,299,135,COD,Courier 1,Returned to Sender,5
+MK-00885,2026-02-20,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 3,Delivered,4
+MK-00886,2026-02-20,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 2,Delivered,4
+MK-00887,2026-02-20,Marketplace App B,Palawan,Region IV-B,Oversized Tee,M,299,135,E-wallet,Courier 1,Delivered,9
+MK-00888,2026-02-20,Facebook Page,Davao del Sur,Region XI,Wide-leg Pants,S,549,135,COD,Courier 2,Returned to Sender,6
+MK-00889,2026-02-20,Marketplace App A,Cavite,Region IV-A,Maxi Dress,M,699,85,COD,Courier 3,Delivered,8
+MK-00890,2026-02-20,Marketplace App A,Laguna,Region IV-A,Maxi Dress,L,699,85,COD,Courier 2,,5
+MK-00891,2026-02-20,Marketplace App A,Pampanga,Region III,Maxi Dress,M,699,85,E-wallet,Courier 3,Delivered,7
+MK-00892,2026-02-20,Marketplace App A,Zamboanga del Sur,Region IX,Denim Shorts,M,399,135,COD,Courier 1,Delivered,10
+MK-00893,2026-02-20,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,E-wallet,Courier 1,Delivered,4
+MK-00894,2026-02-20,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,4
+MK-00895,2026-02-20,Marketplace App A,Zamboanga del Sur,Region IX,Denim Shorts,M,399,135,COD,Courier 1,Delivered,9
+MK-00896,2026-02-20,Marketplace App B,Palawan,Region IV-B,Cardigan,L,459,135,COD,Courier 2,Delivered,7
+MK-00897,2026-02-21,Marketplace App A,Laguna,Region IV-A,Maxi Dress,L,699,85,COD,Courier 2,Delivered,5
+MK-00898,2026-02-21,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,XL,199,85,Card,Courier 1,Delivered,4
+MK-00899,2026-02-21,Facebook Page,Laguna,Region IV-A,Maxi Dress,M,699,85,COD,Courier 1,Returned to Sender,5
+MK-00900,2026-02-21,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,XL,199,85,COD,Courier 2,Delivered,4
+MK-00901,2026-02-21,Facebook Page,Laguna,Region IV-A,Oversized Tee,M,299,85,COD,Courier 1,Delivered,4
+MK-00902,2026-02-21,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,Card,Courier 2,Delivered,7
+MK-00903,2026-02-21,Marketplace App A,Laguna,Region IV-A,Denim Shorts,XL,399,85,COD,Courier 2,Delivered,2
+MK-00904,2026-02-21,Facebook Page,Bulacan,Region III,Maxi Dress,S,699,85,E-wallet,Courier 3,Delivered,7
+MK-00905,2026-02-21,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,E-wallet,Courier 3,Delivered,7
+MK-00906,2026-02-21,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,2
+MK-00907,2026-02-21,Marketplace App B,Cagayan,Region II,Maxi Dress,L,699,135,E-wallet,Courier 1,Delivered,8
+MK-00908,2026-02-21,Marketplace App A,Samar,Region VIII,Wide-leg Pants,L,549,135,COD,Courier 1,Returned to Sender,8
+MK-00909,2026-02-21,Facebook Page,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 3,Returned to Sender,7
+MK-00910,2026-02-21,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 3,Returned to Sender,5
+MK-00911,2026-02-21,Marketplace App B,cebu,Region VII,Wide-leg Pants,L,549,135,Card,Courier 2,Delivered,5
+MK-00912,2026-02-22,Marketplace App B,Palawan,Region IV-B,Denim Shorts,L,399,135,COD,Courier 2,Delivered,7
+MK-00913,2026-02-22,Marketplace App A,Iloilo,Region VI,Oversized Tee,M,299,135,E-wallet,Courier 2,Delivered,7
+MK-00914,2026-02-22,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,L,199,85,E-wallet,Courier 2,Delivered,4
+MK-00915,2026-02-22,Marketplace App A,Samar,Region VIII,Oversized Tee,M,299,135,COD,Courier 3,Delivered,10
+MK-00916,2026-02-22,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 2,Delivered,4
+MK-00917,02/22/2026,Marketplace App B,Laguna,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,2
+MK-00918,2026-02-22,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,4
+MK-00919,2026-02-22,Marketplace App B,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 1,Cancelled,
+MK-00920,2026-02-22,Marketplace App B,metro manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,2
+MK-00921,2026-02-22,Marketplace App A,Laguna,Region IV-A,Denim Shorts,XL,399,85,E-wallet,Courier 1,Returned to Sender,2
+MK-00922,2026-02-22,Marketplace App B,Manila,NCR,Maxi Dress,XL,699,0,COD,Courier 2,Delivered,3
+MK-00923,2026-02-22,Marketplace App A,Manila,NCR,Oversized Tee,M,299,85,COD,Courier 1,Delivered,1
+MK-00924,2026-02-22,Marketplace App B,Cagayan,Region II,Maxi Dress,M,699,135,COD,Courier 2,Delivered,7
+MK-00925,2026-02-22,Facebook Page,Davao del Sur,Region XI,Oversized Tee,XL,299,135,E-wallet,Courier 1,Delivered,8
+MK-00926,2026-02-22,Marketplace App A,Cebu,Region VII,Wide-leg Pants,M,549,135,E-wallet,Courier 3,Delivered,7
+MK-00927,2026-02-22,Facebook Page,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 1,Returned to Sender,3
+MK-00928,2026-02-22,Facebook Page,Metro Manila,NCR,Denim Shorts,S,399,85,COD,Courier 3,Returned to Sender,6
+MK-00929,2026-02-22,Marketplace App B,Samar,Region VIII,Wide-leg Pants,L,549,135,COD,Courier 2,Returned to Sender,9
+MK-00930,2026-02-22,Marketplace App A,Cagayan,Region II,Maxi Dress,M,699,135,COD,Courier 2,Cancelled,
+MK-00931,2026-02-22,Marketplace App A,Bulacan,Region III,Maxi Dress,L,699,85,Card,Courier 1,Delivered,3
+MK-00932,2026-02-23,Marketplace App A,Laguna,Region IV-A,Denim Shorts,XL,399,85,E-wallet,Courier 1,Delivered,4
+MK-00933,2026-02-23,Marketplace App B,Laguna,Region IV-A,Wide-leg Pants,L,549,85,COD,Courier 3,Delivered,6
+MK-00934,2026-02-23,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,L,199,85,E-wallet,Courier 2,Delivered,2
+MK-00935,2026-02-23,Marketplace App A,Zamboanga del Sur,Region IX,Oversized Tee,S,299,135,E-wallet,Courier 2,Delivered,9
+MK-00936,2026-02-23,Facebook Page,Pampanga,Region III,Oversized Tee,L,299,85,COD,Courier 2,Delivered,3
+MK-00937,2026-02-23,Marketplace App A,Metro Manila,NCR,Maxi Dress,XL,699,0,COD,Courier 3,Delivered,5
+MK-00938,2026-02-23,Marketplace App A,Metro Manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 2,Delivered,4
+MK-00939,2026-02-23,Marketplace App B,Bulacan,Region III,Wide-leg Pants,M,549,85,E-wallet,Courier 1,Delivered,4
+MK-00940,2026-02-23,Marketplace App A,Bulacan,Region III,Cardigan,M,459,85,Card,Courier 1,Delivered,4
+MK-00941,2026-02-23,Marketplace App A,Cebu,Region VII,Maxi Dress,M,699,135,COD,Courier 1,Delivered,7
+MK-00942,2026-02-23,Marketplace App B,Laguna,Region IV-A,Denim Shorts,S,399,85,COD,Courier 3,Delivered,6
+MK-00943,2026-02-23,Facebook Page,Iloilo,Region VI,Cardigan,L,459,135,COD,Courier 2,Cancelled,
+MK-00944,2026-02-23,Marketplace App A,Laguna,Region IV-A,Denim Shorts,M,399,85,Card,Courier 1,Delivered,3
+MK-00945,2026-02-23,Marketplace App A,Bulacan,Region III,Cardigan,M,459,85,COD,Courier 3,Returned to Sender,8
+MK-00946,2026-02-23,Marketplace App B,Metro Manila,NCR,Oversized Tee,S,299,85,E-wallet,Courier 2,Delivered,1
+MK-00947,2026-02-23,Marketplace App A,Samar,Region VIII,Denim Shorts,M,399,135,COD,Courier 1,Cancelled,
+MK-00948,2026-02-23,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 2,Delivered,3
+MK-00949,02/23/2026,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,2
+MK-00950,2026-02-23,Facebook Page,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 1,Delivered,3
+MK-00951,2026-02-24,Marketplace App A,Bulacan,Region III,Maxi Dress,M,699,85,COD,Courier 1,Delivered,2
+MK-00952,2026-02-24,Facebook Page,Bulacan,Region III,Maxi Dress,L,699,85,COD,Courier 1,Cancelled,
+MK-00953,2026-02-24,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 2,Returned to Sender,3
+MK-00954,2026-02-24,Marketplace App A,Iloilo,Region VI,Oversized Tee,S,299,135,Card,Courier 3,Returned to Sender,8
+MK-00955,2026-02-24,Marketplace App A,Laguna,Region IV-A,Maxi Dress,L,699,85,COD,Courier 1,,4
+MK-00956,2026-02-24,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,L,199,85,COD,Courier 3,Delivered,7
+MK-00957,2026-02-24,Marketplace App B,Cebu,Region VII,Cardigan,M,459,135,Card,Courier 1,Delivered,5
+MK-00958,2026-02-24,Marketplace App A,Cavite,Region IV-A,Maxi Dress,L,699,85,E-wallet,Courier 2,Delivered,5
+MK-00959,2026-02-24,Marketplace App A,metro manila,NCR,Oversized Tee,S,299,85,COD,Courier 1,Delivered,4
+MK-00960,02/24/2026,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,3
+MK-00961,2026-02-24,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Delivered,2
+MK-00962,2026-02-24,Marketplace App A,Metro Manila,NCR,Oversized Tee,S,299,85,COD,Courier 1,Delivered,2
+MK-00963,2026-02-24,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,3
+MK-00964,2026-02-24,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 2,Delivered,2
+MK-00965,2026-02-24,Facebook Page,Samar,Region VIII,Maxi Dress,S,699,135,COD,Courier 1,Returned to Sender,9
+MK-00966,2026-02-24,Marketplace App B,Cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 1,Delivered,5
+MK-00967,2026-02-25,Marketplace App A,Palawan,Region IV-B,Ribbed Tank Top,S,199,135,E-wallet,Courier 1,Delivered,9
+MK-00968,2026-02-25,Marketplace App A,Metro Manila,NCR,Maxi Dress,XL,699,0,E-wallet,Courier 3,Delivered,4
+MK-00969,2026-02-25,Marketplace App B,Cavite,Region IV-A,Wide-leg Pants,M,549,85,E-wallet,Courier 1,Delivered,2
+MK-00970,2026-02-25,Marketplace App B,Cagayan,Region II,Oversized Tee,M,299,135,E-wallet,Courier 2,Cancelled,
+MK-00971,2026-02-25,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 3,Delivered,5
+MK-00972,2026-02-25,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,Card,Courier 1,Delivered,3
+MK-00973,2026-02-25,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,S,549,0,E-wallet,Courier 2,Delivered,3
+MK-00974,2026-02-25,Marketplace App A,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 1,Returned to Sender,2
+MK-00975,2026-02-25,Marketplace App A,Davao,Region XI,Denim Shorts,M,399,135,COD,Courier 2,Returned to Sender,6
+MK-00976,2026-02-25,Marketplace App A,Davao del Sur,Region XI,Cardigan,S,459,135,COD,Courier 2,Cancelled,
+MK-00977,2026-02-25,Facebook Page,Zamboanga del Sur,Region IX,Maxi Dress,XL,699,135,COD,Courier 1,Returned to Sender,9
+MK-00978,2026-02-25,Marketplace App B,Bulacan,Region III,Denim Shorts,M,399,85,COD,Courier 1,Delivered,5
+MK-00979,2026-02-26,Facebook Page,Cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 2,Delivered,7
+MK-00980,2026-02-26,Marketplace App B,Metro Manila,NCR,Maxi Dress,L,699,0,E-wallet,Courier 1,Delivered,3
+MK-00981,2026-02-26,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 2,Delivered,1
+MK-00982,2026-02-26,Marketplace App A,Zamboanga del Sur,Region IX,Cardigan,M,459,135,E-wallet,Courier 1,Delivered,7
+MK-00983,2026-02-26,Marketplace App B,Laguna,Region IV-A,Oversized Tee,M,299,85,COD,Courier 2,Delivered,3
+MK-00984,2026-02-26,Marketplace App A,Cebu,Region VII,Wide-leg Pants,S,549,135,E-wallet,Courier 1,Delivered,5
+MK-00985,2026-02-26,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,S,299,135,COD,Courier 1,Delivered,9
+MK-00986,2026-02-26,Marketplace App A,Zamboanga del Sur,Region IX,Denim Shorts,L,399,135,COD,Courier 3,Returned to Sender,11
+MK-00987,2026-02-26,Marketplace App B,Manila,NCR,Ribbed Tank Top,L,199,85,E-wallet,Courier 2,Delivered,1
+MK-00988,2026-02-26,Marketplace App A,Cebu,Region VII,Maxi Dress,M,699,135,COD,Courier 3,Delivered,10
+MK-00989,2026-02-26,Facebook Page,Pampanga,Region III,Wide-leg Pants,S,549,85,COD,Courier 2,Delivered,3
+MK-00990,2026-02-26,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,4
+MK-00991,26-Feb-2026,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,4
+MK-00992,2026-02-26,Marketplace App A,Laguna,Region IV-A,Cardigan,L,459,85,COD,Courier 1,Delivered,5
+MK-00993,2026-02-26,Marketplace App B,Cagayan,Region II,Wide-leg Pants,M,549,135,COD,Courier 1,Returned to Sender,6
+MK-00994,2026-02-26,Marketplace App B,Zamboanga del Sur,Region IX,Oversized Tee,M,299,135,E-wallet,Courier 1,Delivered,8
+MK-00995,2026-02-26,Marketplace App B,Pampanga,Region III,Denim Shorts,M,399,85,COD,Courier 1,Returned to Sender,2
+MK-00996,2026-02-26,Marketplace App A,Cebu,Region VII,Cardigan,M,459,135,COD,Courier 1,Delivered,4
+MK-00997,2026-02-26,Marketplace App B,Cavite,Region IV-A,Cardigan,M,459,85,COD,Courier 1,Returned to Sender,5
+MK-00998,2026-02-26,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,M,549,85,E-wallet,Courier 1,Delivered,2
+MK-00999,2026-02-26,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,E-wallet,Courier 2,Delivered,2
+MK-01000,27-Feb-2026,Marketplace App B,Bulacan,Region III,Cardigan,S,459,85,E-wallet,Courier 1,Delivered,5
+MK-01001,2026-02-27,Marketplace App A,Palawan,Region IV-B,Wide-leg Pants,L,549,135,COD,Courier 1,Returned to Sender,8
+MK-01002,2026-02-27,Marketplace App B,Davao del Sur,Region XI,Oversized Tee,XL,299,135,COD,Courier 1,Returned to Sender,9
+MK-01003,2026-02-27,Marketplace App A,Pampanga,Region III,Denim Shorts,S,399,85,COD,Courier 1,Delivered,5
+MK-01004,2026-02-27,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,S,₱199,135,COD,Courier 1,Returned to Sender,7
+MK-01005,2026-02-27,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,XL,199,85,COD,Courier 1,Delivered,2
+MK-01006,2026-02-27,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 3,Delivered,4
+MK-01007,2026-02-27,Facebook Page,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,2
+MK-01008,2026-02-27,Marketplace App A,Cebu,Region VII,Maxi Dress,L,699,135,COD,Courier 2,Delivered,4
+MK-01009,2026-02-27,Facebook Page,Pampanga,Region III,Ribbed Tank Top,M,199,85,COD,Courier 3,Delivered,6
+MK-01010,2026-02-27,Facebook Page,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 1,Delivered,2
+MK-01011,2026-02-27,Marketplace App A,Cagayan,Region II,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,8
+MK-01012,2026-02-27,Facebook Page,Metro Manila,NCR,Oversized Tee,M,₱299,85,COD,Courier 2,Delivered,4
+MK-01013,2026-02-27,Marketplace App A,Cebu,Region VII,Maxi Dress,M,699,135,Card,Courier 2,Delivered,6
+MK-01014,2026-02-27,Marketplace App A,Cagayan,Region II,Maxi Dress,L,699,135,E-wallet,Courier 3,Delivered,9
+MK-01015,2026-02-27,Facebook Page,Iloilo,Region VI,Wide-leg Pants,S,₱549,135,COD,Courier 3,Returned to Sender,8
+MK-01016,2026-02-28,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 2,Delivered,3
+MK-01017,2026-02-28,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 2,Delivered,2
+MK-01018,2026-02-28,Marketplace App A,Iloilo,Region VI,Oversized Tee,M,299,135,Card,Courier 1,Delivered,5
+MK-01019,2026-02-28,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,₱549,135,COD,Courier 2,Returned to Sender,6
+MK-01020,2026-02-28,Marketplace App B,Davao del Sur,Region XI,Cardigan,XL,459,135,E-wallet,Courier 1,Delivered,8
+MK-01021,2026-02-28,Marketplace App A,Cebu,Region VII,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,4
+MK-01022,2026-02-28,Facebook Page,Iloilo,Region VI,Cardigan,L,459,135,COD,Courier 1,Returned to Sender,5
+MK-01023,2026-02-28,Marketplace App A,Cagayan,Region II,Oversized Tee,S,299,135,COD,Courier 2,Returned to Sender,6
+MK-01024,2026-02-28,Marketplace App A,Palawan,Region IV-B,Wide-leg Pants,XL,549,135,COD,Courier 3,Delivered,12
+MK-01025,2026-02-28,Facebook Page,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Delivered,2
+MK-01026,2026-02-28,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,XL,549,0,COD,Courier 3,Delivered,4
+MK-01027,2026-02-28,Facebook Page,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 2,Delivered,2
+MK-01028,2026-02-28,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Returned to Sender,3
+MK-01029,2026-02-28,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 2,Delivered,3
+MK-01030,2026-02-28,Marketplace App A,metro manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,4
+MK-01031,2026-02-28,Marketplace App B,Palawan,Region IV-B,Ribbed Tank Top,M,199,135,COD,Courier 1,Returned to Sender,7
+MK-01032,2026-03-01,Facebook Page,Pampanga,Region III,Wide-leg Pants,L,549,85,COD,Courier 2,Delivered,5
+MK-01033,2026-03-01,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,2
+MK-01034,2026-03-01,Marketplace App A,Laguna,Region IV-A,Maxi Dress,M,699,85,E-wallet,Courier 2,Delivered,3
+MK-01035,2026-03-01,Marketplace App A,Cagayan,Region II,Cardigan,M,459,135,E-wallet,Courier 1,Delivered,6
+MK-01036,2026-03-01,Marketplace App A,Palawan,Region IV-B,Cardigan,S,459,135,COD,Courier 2,Returned to Sender,10
+MK-01037,2026-03-01,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,XL,199,85,E-wallet,Courier 1,Delivered,2
+MK-01038,2026-03-01,Marketplace App A,Cagayan,Region II,Wide-leg Pants,L,549,135,COD,Courier 3,Delivered,8
+MK-01039,2026-03-01,Facebook Page,Pampanga,Region III,Cardigan,M,459,85,Card,Courier 1,Delivered,2
+MK-01040,2026-03-01,Marketplace App B,Davao del Sur,Region XI,Maxi Dress,M,699,135,E-wallet,Courier 3,Delivered,9
+MK-01041,2026-03-01,Marketplace App A,Cavite,Region IV-A,Denim Shorts,S,399,85,Card,Courier 1,Delivered,3
+MK-01042,2026-03-01,Facebook Page,Samar,Region VIII,Denim Shorts,M,399,135,COD,Courier 2,Returned to Sender,9
+MK-01043,2026-03-01,Marketplace App A,Cebu,Region VII,Maxi Dress,S,699,135,COD,Courier 2,Returned to Sender,7
+MK-01044,2026-03-01,Marketplace App B,Pampanga,Region III,Maxi Dress,XL,699,85,E-wallet,Courier 3,Delivered,5
+MK-01045,2026-03-01,Marketplace App B,Cavite,Region IV-A,Oversized Tee,S,299,85,Card,Courier 1,Delivered,5
+MK-01046,2026-03-01,Facebook Page,Laguna,Region IV-A,Maxi Dress,L,699,85,COD,Courier 3,Delivered,7
+MK-01047,01-Mar-2026,Marketplace App B,Laguna,Region IV-A,Denim Shorts,L,₱399,85,COD,Courier 2,Delivered,3
+MK-01048,2026-03-01,Marketplace App B,Sulu,BARMM,Maxi Dress,L,₱699,135,E-wallet,Courier 2,Delivered,9
+MK-01049,2026-03-02,Marketplace App B,Palawan,Region IV-B,Maxi Dress,L,699,135,COD,Courier 2,Returned to Sender,10
+MK-01050,2026-03-02,Marketplace App B,Laguna,Region IV-A,Maxi Dress,M,699,85,COD,Courier 2,Delivered,3
+MK-01051,2026-03-02,Marketplace App B,Cebu,Region VII,Cardigan,M,459,135,E-wallet,Courier 2,Delivered,7
+MK-01052,2026-03-02,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,S,199,135,E-wallet,Courier 2,Delivered,8
+MK-01053,02-Mar-2026,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,4
+MK-01054,2026-03-02,Facebook Page,Samar,Region VIII,Cardigan,M,459,135,COD,Courier 3,Returned to Sender,12
+MK-01055,2026-03-02,Marketplace App B,Pampanga,Region III,Wide-leg Pants,S,549,85,COD,Courier 1,Returned to Sender,4
+MK-01056,2026-03-02,Facebook Page,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 2,Delivered,1
+MK-01057,2026-03-02,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 2,Delivered,2
+MK-01058,2026-03-02,Marketplace App A,Samar,Region VIII,Wide-leg Pants,M,549,135,COD,Courier 3,Returned to Sender,11
+MK-01059,2026-03-02,Marketplace App B,Palawan,Region IV-B,Cardigan,S,459,135,COD,Courier 2,Delivered,7
+MK-01060,2026-03-02,Facebook Page,Cebu,Region VII,Wide-leg Pants,M,549,135,COD,Courier 2,Returned to Sender,4
+MK-01061,2026-03-02,Marketplace App A,Cebu,Region VII,Cardigan,L,459,135,E-wallet,Courier 2,Delivered,6
+MK-01062,02-Mar-2026,Marketplace App B,Laguna,Region IV-A,Cardigan,M,459,85,E-wallet,Courier 3,Delivered,8
+MK-01063,2026-03-02,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,Card,Courier 1,Delivered,4
+MK-01064,2026-03-02,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 1,Cancelled,
+MK-01065,2026-03-03,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,XL,199,85,E-wallet,Courier 1,Delivered,3
+MK-01066,2026-03-03,Marketplace App A,Palawan,Region IV-B,Maxi Dress,M,699,135,COD,Courier 2,Delivered,8
+MK-01067,2026-03-03,Marketplace App A,Sulu,BARMM,Cardigan,S,459,135,E-wallet,Courier 1,Delivered,11
+MK-01068,2026-03-03,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,E-wallet,Courier 2,Delivered,4
+MK-01069,2026-03-03,Marketplace App A,Cagayan,Region II,Denim Shorts,M,399,135,E-wallet,Courier 3,Delivered,11
+MK-01070,2026-03-03,Marketplace App A,Metro Manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 2,Delivered,2
+MK-01071,03/03/2026,Marketplace App A,Cavite,Region IV-A,Cardigan,M,459,85,E-wallet,Courier 2,Delivered,2
+MK-01072,2026-03-03,Marketplace App A,Laguna,Region IV-A,Oversized Tee,M,299,85,Card,Courier 2,Delivered,4
+MK-01073,2026-03-03,Marketplace App A,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 1,Delivered,3
+MK-01074,2026-03-03,Marketplace App A,Sulu,BARMM,Denim Shorts,L,399,135,COD,Courier 1,Returned to Sender,10
+MK-01075,2026-03-03,Marketplace App A,Pampanga,Region III,Wide-leg Pants,M,549,85,COD,Courier 2,Delivered,5
+MK-01076,2026-03-03,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,XL,549,0,E-wallet,Courier 2,Delivered,3
+MK-01077,03-Mar-2026,Marketplace App A,Cebu,Region VII,Oversized Tee,L,299,135,E-wallet,Courier 2,Delivered,5
+MK-01078,2026-03-03,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,4
+MK-01079,2026-03-03,Marketplace App B,Cavite,Region IV-A,Oversized Tee,S,299,85,COD,Courier 3,Delivered,7
+MK-01080,2026-03-03,Marketplace App A,Pampanga,Region III,Denim Shorts,L,399,85,E-wallet,Courier 2,Delivered,4
+MK-01081,2026-03-03,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,Card,Courier 2,Delivered,2
+MK-01082,2026-03-03,Marketplace App A,Bulacan,Region III,Cardigan,S,459,85,Card,Courier 1,Delivered,2
+MK-01083,2026-03-03,Marketplace App B,Iloilo,Region VI,Denim Shorts,XL,₱399,135,COD,Courier 3,Returned to Sender,11
+MK-01084,2026-03-03,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 3,Delivered,5
+MK-01085,03/03/2026,Marketplace App A,Sulu,BARMM,Oversized Tee,XL,299,135,COD,Courier 2,Cancelled,
+MK-01086,2026-03-03,Marketplace App B,Cebu,Region VII,Denim Shorts,L,399,135,E-wallet,Courier 1,Delivered,7
+MK-01087,2026-03-03,Marketplace App B,Davao del Sur,Region XI,Ribbed Tank Top,L,199,135,COD,Courier 3,Delivered,11
+MK-01088,2026-03-03,Marketplace App B,Cebu,Region VII,Wide-leg Pants,S,549,135,COD,Courier 2,Delivered,5
+MK-00070,2026-01-08,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,E-wallet,Courier 1,Delivered,6
+MK-01089,2026-03-03,Facebook Page,Palawan,Region IV-B,Maxi Dress,M,699,135,COD,Courier 1,Delivered,8
+MK-01090,2026-03-03,Marketplace App B,Metro Manila,NCR,Denim Shorts,S,399,85,E-wallet,Courier 1,Returned to Sender,2
+MK-01091,2026-03-04,Marketplace App A,Davao del Sur,Region XI,Cardigan,L,459,135,E-wallet,Courier 1,Delivered,7
+MK-01092,03/04/2026,Marketplace App B,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 3,Delivered,5
+MK-01093,2026-03-04,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,3
+MK-01094,2026-03-04,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,1
+MK-01095,2026-03-04,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 3,Delivered,6
+MK-01096,2026-03-04,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,L,199,135,COD,Courier 3,Delivered,10
+MK-01097,2026-03-04,Facebook Page,Cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 1,Delivered,5
+MK-01098,2026-03-04,Marketplace App B,Cavite,Region IV-A,Ribbed Tank Top,S,199,85,E-wallet,Courier 1,Delivered,2
+MK-01099,2026-03-04,Marketplace App A,Cagayan,Region II,Wide-leg Pants,M,549,135,E-wallet,Courier 2,Delivered,5
+MK-01100,2026-03-04,Marketplace App A,Samar,Region VIII,Denim Shorts,M,399,135,COD,Courier 1,Returned to Sender,7
+MK-01101,2026-03-04,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 2,Delivered,1
+MK-01102,2026-03-04,Facebook Page,Davao del Sur,Region XI,Denim Shorts,L,399,135,COD,Courier 3,Returned to Sender,11
+MK-01103,2026-03-04,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 2,Returned to Sender,5
+MK-01104,2026-03-04,Marketplace App B,Cavite,Region IV-A,Denim Shorts,S,399,85,COD,Courier 1,Delivered,4
+MK-01105,2026-03-04,Facebook Page,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,5
+MK-01106,2026-03-04,Marketplace App B,Metro Manila,NCR,Denim Shorts,S,399,85,COD,Courier 1,Delivered,1
+MK-01107,2026-03-04,Marketplace App A,Iloilo,Region VI,Denim Shorts,M,399,135,Card,Courier 1,Delivered,8
+MK-01108,2026-03-05,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 2,Delivered,3
+MK-01109,2026-03-05,Facebook Page,Laguna,Region IV-A,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,2
+MK-01110,2026-03-05,Marketplace App A,Pampanga,Region III,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,3
+MK-01111,2026-03-05,Facebook Page,Pampanga,Region III,Oversized Tee,L,299,85,COD,Courier 1,Delivered,4
+MK-01112,2026-03-05,Marketplace App A,Cagayan,Region II,Wide-leg Pants,L,549,135,E-wallet,Courier 2,Delivered,5
+MK-01113,2026-03-05,Marketplace App A,Laguna,Region IV-A,Cardigan,M,459,85,E-wallet,Courier 2,Delivered,4
+MK-00164,2026-01-14,Marketplace App B,Cavite,Region IV-A,Cardigan,M,459,85,E-wallet,Courier 1,Delivered,2
+MK-01114,2026-03-05,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,2
+MK-01115,2026-03-05,Facebook Page,Zamboanga del Sur,Region IX,Ribbed Tank Top,S,199,135,COD,Courier 1,Returned to Sender,7
+MK-01116,2026-03-05,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,2
+MK-01117,2026-03-05,Marketplace App A,Cebu,Region VII,Cardigan,M,459,135,E-wallet,Courier 1,Delivered,5
+MK-01118,2026-03-05,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,3
+MK-01119,2026-03-05,Marketplace App A,Cagayan,Region II,Ribbed Tank Top,L,199,135,COD,Courier 3,Returned to Sender,8
+MK-01120,2026-03-05,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,Card,Courier 3,Delivered,11
+MK-01121,2026-03-05,Marketplace App B,Pampanga,Region III,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,3
+MK-01122,2026-03-05,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,S,199,85,COD,Courier 3,Delivered,4
+MK-01123,2026-03-06,Facebook Page,Cavite,Region IV-A,Maxi Dress,L,699,85,COD,Courier 2,Delivered,4
+MK-01124,2026-03-06,Facebook Page,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 3,Delivered,5
+MK-01125,2026-03-06,Marketplace App A,Samar,Region VIII,Wide-leg Pants,L,549,135,COD,Courier 3,Returned to Sender,12
+MK-01126,2026-03-06,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 1,Delivered,3
+MK-01127,2026-03-06,Marketplace App B,Laguna,Region IV-A,Maxi Dress,L,699,85,COD,Courier 3,Returned to Sender,7
+MK-01128,2026-03-06,Facebook Page,Cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 3,Delivered,9
+MK-01129,2026-03-06,Marketplace App A,Metro Manila,NCR,Maxi Dress,XL,699,0,E-wallet,Courier 3,,5
+MK-01130,2026-03-06,Marketplace App B,Zamboanga del Sur,Region IX,Cardigan,XL,459,135,COD,Courier 2,Returned to Sender,8
+MK-01131,2026-03-06,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,S,199,85,COD,Courier 1,Delivered,4
+MK-01132,2026-03-06,Marketplace App B,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 2,Delivered,4
+MK-01133,2026-03-06,Marketplace App A,Laguna,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,5
+MK-01134,2026-03-06,Facebook Page,Cavite,Region IV-A,Maxi Dress,L,699,85,COD,Courier 2,Delivered,2
+MK-01135,2026-03-06,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,E-wallet,Courier 2,Delivered,3
+MK-01136,2026-03-06,Marketplace App A,Metro Manila,NCR,Maxi Dress,XL,699,0,COD,Courier 1,Delivered,3
+MK-01137,2026-03-07,Facebook Page,Sulu,BARMM,Oversized Tee,M,299,135,E-wallet,Courier 3,Delivered,14
+MK-01138,2026-03-07,Marketplace App B,Cavite,Region IV-A,Denim Shorts,L,₱399,85,COD,Courier 1,Delivered,3
+MK-01139,2026-03-07,Marketplace App A,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 2,Cancelled,
+MK-01140,2026-03-07,Marketplace App A,Metro Manila,NCR,Denim Shorts,S,399,85,COD,Courier 2,Returned to Sender,3
+MK-01141,2026-03-07,Marketplace App B,Davao del Sur,Region XI,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,9
+MK-01142,2026-03-07,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,E-wallet,Courier 3,Delivered,7
+MK-01143,2026-03-07,Marketplace App A,Palawan,Region IV-B,Wide-leg Pants,L,549,135,Card,Courier 2,Delivered,8
+MK-01144,2026-03-07,Marketplace App B,Bulacan,Region III,Oversized Tee,L,299,85,COD,Courier 2,Delivered,5
+MK-01145,2026-03-07,Marketplace App A,Bulacan,Region III,Cardigan,S,459,85,E-wallet,Courier 3,Delivered,6
+MK-01146,2026-03-07,Marketplace App A,Laguna,Region IV-A,Maxi Dress,L,699,85,COD,Courier 3,Delivered,7
+MK-01147,2026-03-07,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,4
+MK-01148,2026-03-07,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 3,Delivered,4
+MK-01149,03/07/2026,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,E-wallet,Courier 2,Delivered,1
+MK-01150,2026-03-07,Marketplace App A,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,4
+MK-01151,2026-03-07,Marketplace App A,Palawan,Region IV-B,Wide-leg Pants,M,549,135,E-wallet,Courier 3,Delivered,13
+MK-01152,2026-03-07,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,XL,₱549,0,COD,Courier 3,Delivered,7
+MK-01153,2026-03-07,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 2,Delivered,1
+MK-01154,2026-03-07,Facebook Page,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Delivered,2
+MK-01155,2026-03-07,Marketplace App B,Iloilo,Region VI,Maxi Dress,M,699,135,COD,Courier 2,Delivered,8
+MK-01156,2026-03-07,Marketplace App B,Cebu,Region VII,Maxi Dress,M,699,135,COD,Courier 2,Delivered,6
+MK-01157,2026-03-08,Marketplace App A,Palawan,Region IV-B,Ribbed Tank Top,L,199,135,COD,Courier 2,Delivered,9
+MK-01158,03/08/2026,Marketplace App A,Metro Manila,NCR,Denim Shorts,XL,399,85,COD,Courier 1,Delivered,3
+MK-01159,2026-03-08,Facebook Page,Laguna,Region IV-A,Oversized Tee,L,299,85,COD,Courier 1,Delivered,4
+MK-01160,2026-03-08,Facebook Page,Iloilo,Region VI,Maxi Dress,L,699,135,COD,Courier 2,Returned to Sender,6
+MK-01161,2026-03-08,Facebook Page,Cavite,Region IV-A,Wide-leg Pants,XL,549,85,COD,Courier 1,Returned to Sender,5
+MK-01162,2026-03-08,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 2,Delivered,1
+MK-01163,2026-03-08,Marketplace App A,Laguna,Region IV-A,Oversized Tee,M,299,85,E-wallet,Courier 2,Delivered,5
+MK-01164,2026-03-08,Facebook Page,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 1,Delivered,4
+MK-01165,2026-03-08,Facebook Page,Davao del Sur,Region XI,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,8
+MK-01166,2026-03-08,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,S,199,85,COD,Courier 2,Delivered,1
+MK-01167,08-Mar-2026,Marketplace App A,Cagayan,Region II,Oversized Tee,M,₱299,135,E-wallet,Courier 3,Delivered,8
+MK-01168,2026-03-08,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 2,Delivered,4
+MK-01169,2026-03-08,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,₱399,85,COD,Courier 2,Delivered,2
+MK-01170,2026-03-08,Marketplace App B,Sulu,BARMM,Maxi Dress,L,699,135,COD,Courier 2,Returned to Sender,11
+MK-01171,2026-03-08,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,M,399,135,COD,Courier 1,Returned to Sender,9
+MK-01172,2026-03-08,Marketplace App A,Davao del Sur,Region XI,Denim Shorts,S,399,135,COD,Courier 3,Delivered,11
+MK-01173,2026-03-09,Marketplace App B,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Delivered,2
+MK-01174,2026-03-09,Marketplace App A,Pampanga,Region III,Oversized Tee,M,299,85,E-wallet,Courier 1,Delivered,3
+MK-01175,2026-03-09,Facebook Page,Zamboanga del Sur,Region IX,Oversized Tee,M,299,135,COD,Courier 3,Returned to Sender,10
+MK-01176,2026-03-09,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,XL,549,0,E-wallet,Courier 2,Delivered,2
+MK-01177,2026-03-09,Marketplace App B,Bulacan,Region III,Oversized Tee,L,299,85,E-wallet,Courier 1,Delivered,3
+MK-01178,2026-03-09,Marketplace App A,Zamboanga del Sur,Region IX,Ribbed Tank Top,S,199,135,COD,Courier 2,Returned to Sender,10
+MK-01179,2026-03-09,Marketplace App A,Bulacan,Region III,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,2
+MK-01180,2026-03-09,Marketplace App B,Davao del Sur,Region XI,Denim Shorts,L,399,135,E-wallet,Courier 2,Delivered,9
+MK-01181,2026-03-09,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,4
+MK-01182,2026-03-09,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,4
+MK-01183,2026-03-09,Marketplace App B,Iloilo,Region VI,Ribbed Tank Top,L,199,135,E-wallet,Courier 2,Delivered,7
+MK-01184,2026-03-09,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,M,549,85,E-wallet,Courier 1,Delivered,4
+MK-01185,2026-03-09,Facebook Page,Cavite,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,3
+MK-01186,2026-03-09,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,₱549,0,E-wallet,Courier 2,Delivered,4
+MK-01187,09-Mar-2026,Facebook Page,Sulu,BARMM,Oversized Tee,M,299,135,COD,Courier 1,,12
+MK-01188,2026-03-09,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,4
+MK-01189,2026-03-09,Facebook Page,Cavite,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 2,Delivered,5
+MK-01190,2026-03-09,Marketplace App B,Cagayan,Region II,Denim Shorts,XL,399,135,COD,Courier 1,Delivered,8
+MK-01191,2026-03-10,Marketplace App B,Cebu,Region VII,Cardigan,M,459,135,E-wallet,Courier 2,Delivered,7
+MK-01192,2026-03-10,Marketplace App B,Laguna,Region IV-A,Denim Shorts,M,399,85,Card,Courier 2,Delivered,3
+MK-01193,2026-03-10,Marketplace App A,Zamboanga,Region IX,Ribbed Tank Top,M,199,135,COD,Courier 1,Delivered,7
+MK-01194,2026-03-10,Marketplace App A,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,3
+MK-01195,2026-03-10,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,XL,199,85,COD,Courier 2,Returned to Sender,3
+MK-01196,2026-03-10,Marketplace App A,Cebu,Region VII,Maxi Dress,M,699,135,E-wallet,Courier 1,Delivered,7
+MK-01197,2026-03-10,Marketplace App B,Bulacan,Region III,Oversized Tee,M,299,85,COD,Courier 3,Delivered,5
+MK-01198,2026-03-10,Facebook Page,Cagayan,Region II,Wide-leg Pants,L,549,135,COD,Courier 1,Returned to Sender,8
+MK-01199,2026-03-10,Marketplace App B,Bulacan,Region III,Cardigan,L,459,85,COD,Courier 3,Delivered,5
+MK-01200,2026-03-10,Marketplace App B,Pampanga,Region III,Maxi Dress,M,699,85,COD,Courier 1,Cancelled,
+MK-01201,2026-03-10,Marketplace App A,Cavite,Region IV-A,Maxi Dress,S,699,85,E-wallet,Courier 2,Delivered,3
+MK-01202,2026-03-10,Facebook Page,Cavite,Region IV-A,Maxi Dress,M,699,85,COD,Courier 1,Delivered,3
+MK-01203,2026-03-10,Facebook Page,Bulacan,Region III,Maxi Dress,S,699,85,COD,Courier 1,Returned to Sender,2
+MK-00544,2026-02-01,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,Card,Courier 1,Delivered,3
+MK-01204,2026-03-10,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 1,Delivered,2
+MK-01205,2026-03-10,Marketplace App A,Davao del Sur,Region XI,Maxi Dress,M,699,135,COD,Courier 2,Delivered,6
+MK-01206,2026-03-10,Marketplace App A,Cagayan,Region II,Denim Shorts,XL,399,135,COD,Courier 3,Delivered,8
+MK-01207,2026-03-10,Facebook Page,Pampanga,Region III,Maxi Dress,M,699,85,COD,Courier 2,Delivered,4
+MK-01208,2026-03-10,Marketplace App B,Cavite,Region IV-A,Cardigan,XL,459,85,COD,Courier 1,Delivered,4
+MK-01209,10-Mar-2026,Marketplace App B,Bulacan,Region III,Denim Shorts,L,399,85,COD,Courier 2,Delivered,3
+MK-01210,2026-03-10,Marketplace App A,Samar,Region VIII,Oversized Tee,L,299,135,E-wallet,Courier 2,Delivered,7
+MK-01211,03/10/2026,Facebook Page,Laguna,Region IV-A,Denim Shorts,L,399,85,COD,Courier 1,Delivered,4
+MK-01212,2026-03-11,Marketplace App A,Cavite,Region IV-A,Maxi Dress,XL,699,85,COD,Courier 1,Delivered,2
+MK-01213,2026-03-11,Marketplace App B,Iloilo,Region VI,Oversized Tee,L,299,135,Card,Courier 2,Delivered,5
+MK-01214,2026-03-11,Facebook Page,Laguna,Region IV-A,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,5
+MK-01215,2026-03-11,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,2
+MK-01216,2026-03-11,Facebook Page,Cebu,Region VII,Maxi Dress,M,699,135,COD,Courier 1,Delivered,6
+MK-01217,2026-03-11,Marketplace App B,metro manila,NCR,Oversized Tee,M,299,85,COD,Courier 3,Returned to Sender,6
+MK-01218,2026-03-11,Marketplace App B,Palawan,Region IV-B,Wide-leg Pants,M,549,135,COD,Courier 3,Delivered,12
+MK-01219,2026-03-11,Marketplace App A,Davao del Sur,Region XI,Ribbed Tank Top,S,199,135,COD,Courier 2,Delivered,7
+MK-01220,2026-03-11,Facebook Page,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 1,Delivered,1
+MK-01221,2026-03-11,Marketplace App B,Metro Manila,NCR,Maxi Dress,L,699,0,E-wallet,Courier 2,Delivered,1
+MK-01222,2026-03-11,Marketplace App A,NCR,NCR,Ribbed Tank Top,S,199,85,COD,Courier 1,Delivered,2
+MK-01223,03/11/2026,Marketplace App B,Metro Manila,NCR,Denim Shorts,L,399,85,COD,Courier 3,Delivered,4
+MK-01224,2026-03-11,Marketplace App A,Laguna,Region IV-A,Cardigan,M,459,85,E-wallet,Courier 2,Cancelled,
+MK-01225,2026-03-11,Facebook Page,Cagayan,Region II,Maxi Dress,L,699,135,COD,Courier 3,Delivered,11
+MK-01226,2026-03-11,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,L,199,85,Card,Courier 1,Delivered,5
+MK-01227,2026-03-11,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 1,Delivered,1
+MK-01228,2026-03-12,Facebook Page,Metro Manila,NCR,Denim Shorts,M,₱399,85,COD,Courier 2,Delivered,4
+MK-01229,2026-03-12,Marketplace App B,Samar,Region VIII,Wide-leg Pants,S,549,135,E-wallet,Courier 1,Returned to Sender,9
+MK-01230,2026-03-12,Marketplace App B,Bulacan,Region III,Oversized Tee,M,299,85,E-wallet,Courier 1,Delivered,2
+MK-01231,2026-03-12,Facebook Page,Samar,Region VIII,Ribbed Tank Top,L,199,135,COD,Courier 3,Delivered,13
+MK-01232,2026-03-12,Marketplace App A,Pampanga,Region III,Denim Shorts,L,399,85,Card,Courier 1,Delivered,5
+MK-01233,2026-03-12,Marketplace App A,Pampanga,Region III,Wide-leg Pants,M,549,85,E-wallet,Courier 1,Returned to Sender,4
+MK-01234,2026-03-12,Marketplace App A,Metro Manila,NCR,Oversized Tee,S,299,85,E-wallet,Courier 1,Delivered,4
+MK-01235,2026-03-12,Marketplace App A,Bulacan,Region III,Maxi Dress,S,₱699,85,COD,Courier 1,Cancelled,
+MK-01236,2026-03-12,Marketplace App A,Samar,Region VIII,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,10
+MK-01237,12-Mar-2026,Marketplace App A,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Delivered,1
+MK-01238,2026-03-12,Facebook Page,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Delivered,4
+MK-01239,2026-03-12,Marketplace App B,Cavite,Region IV-A,Oversized Tee,M,299,85,COD,Courier 2,Delivered,2
+MK-01240,2026-03-12,Facebook Page,Bulacan,Region III,Oversized Tee,S,299,85,E-wallet,Courier 1,Delivered,3
+MK-01241,2026-03-12,Marketplace App A,Metro Manila,NCR,Maxi Dress,XL,699,0,E-wallet,Courier 1,Delivered,2
+MK-01242,2026-03-12,Marketplace App B,Samar,Region VIII,Denim Shorts,L,399,135,COD,Courier 2,Returned to Sender,9
+MK-01243,2026-03-12,Marketplace App B,Samar,Region VIII,Cardigan,S,459,135,COD,Courier 3,Delivered,10
+MK-01244,2026-03-13,Marketplace App A,Palawan,Region IV-B,Denim Shorts,S,399,135,Card,Courier 1,Delivered,10
+MK-01245,2026-03-13,Facebook Page,Cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 3,Delivered,7
+MK-01246,2026-03-13,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,E-wallet,Courier 2,Delivered,3
+MK-01247,2026-03-13,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,Card,Courier 1,Delivered,3
+MK-01248,2026-03-13,Marketplace App A,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 3,Delivered,5
+MK-01249,2026-03-13,Facebook Page,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 1,Delivered,2
+MK-01250,2026-03-13,Marketplace App A,Laguna,Region IV-A,Cardigan,M,459,85,E-wallet,Courier 3,Delivered,5
+MK-01251,2026-03-13,Facebook Page,Laguna,Region IV-A,Cardigan,M,459,85,COD,Courier 2,Returned to Sender,3
+MK-01252,2026-03-13,Marketplace App A,metro manila,NCR,Denim Shorts,S,399,85,COD,Courier 2,Delivered,1
+MK-01253,2026-03-13,Facebook Page,Laguna,Region IV-A,Maxi Dress,L,699,85,COD,Courier 1,Delivered,4
+MK-01254,2026-03-13,Marketplace App B,Palawan,Region IV-B,Maxi Dress,S,699,135,Card,Courier 1,Delivered,8
+MK-01255,2026-03-13,Marketplace App B,Pampanga,Region III,Cardigan,L,459,85,COD,Courier 1,Delivered,5
+MK-01256,2026-03-13,Marketplace App A,Laguna,Region IV-A,Maxi Dress,M,699,85,COD,Courier 2,Delivered,2
+MK-01257,2026-03-13,Facebook Page,Laguna,Region IV-A,Ribbed Tank Top,S,199,85,COD,Courier 1,Delivered,2
+MK-01258,13-Mar-2026,Marketplace App B,Cebu,Region VII,Cardigan,L,459,135,COD,Courier 2,Delivered,4
+MK-01259,2026-03-13,Marketplace App A,Cebu,Region VII,Denim Shorts,M,₱399,135,COD,Courier 1,Returned to Sender,4
+MK-01260,2026-03-13,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,4
+MK-01261,2026-03-14,Marketplace App B,Iloilo,Region VI,Cardigan,M,459,135,COD,Courier 1,Delivered,6
+MK-01262,2026-03-14,Facebook Page,Cebu,Region VII,Wide-leg Pants,L,549,135,COD,Courier 1,Delivered,6
+MK-01263,2026-03-14,Marketplace App A,Laguna,Region IV-A,Oversized Tee,M,299,85,COD,Courier 2,Delivered,5
+MK-01264,2026-03-14,Marketplace App A,Zamboanga del Sur,Region IX,Maxi Dress,L,699,135,COD,Courier 3,Delivered,12
+MK-01265,2026-03-14,Marketplace App A,Iloilo,Region VI,Denim Shorts,L,399,135,E-wallet,Courier 1,Delivered,8
+MK-01266,2026-03-14,Facebook Page,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 2,Delivered,2
+MK-01267,2026-03-14,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,Card,Courier 2,Delivered,4
+MK-01268,2026-03-14,Facebook Page,Cagayan,Region II,Oversized Tee,L,299,135,COD,Courier 2,Returned to Sender,6
+MK-01269,2026-03-14,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,2
+MK-01270,2026-03-14,Marketplace App A,Metro Manila,NCR,Oversized Tee,S,299,85,COD,Courier 2,Delivered,3
+MK-01271,2026-03-14,Marketplace App A,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 1,Delivered,4
+MK-01272,2026-03-14,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,L,199,85,Card,Courier 1,Delivered,4
+MK-01273,2026-03-14,Marketplace App B,Iloilo,Region VI,Cardigan,M,459,135,COD,Courier 1,Returned to Sender,8
+MK-01274,2026-03-14,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 2,Delivered,2
+MK-01275,2026-03-14,Marketplace App A,Cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 1,Delivered,7
+MK-01276,2026-03-14,Marketplace App A,Manila,NCR,Ribbed Tank Top,S,199,85,COD,Courier 2,Returned to Sender,3
+MK-01277,2026-03-15,Marketplace App A,Palawan,Region IV-B,Ribbed Tank Top,S,199,135,E-wallet,Courier 1,Delivered,9
+MK-01278,2026-03-15,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,3
+MK-01279,2026-03-15,Marketplace App A,Palawan,Region IV-B,Denim Shorts,XL,399,135,Card,Courier 2,Delivered,10
+MK-01280,2026-03-15,Marketplace App A,Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,4
+MK-01281,2026-03-15,Marketplace App A,Cagayan,Region II,Cardigan,M,459,135,COD,Courier 2,Returned to Sender,7
+MK-01282,2026-03-15,Marketplace App B,Palawan,Region IV-B,Oversized Tee,M,299,135,E-wallet,Courier 2,Delivered,7
+MK-01283,2026-03-15,Marketplace App A,Samar,Region VIII,Cardigan,L,459,135,E-wallet,Courier 1,Delivered,8
+MK-01284,2026-03-15,Marketplace App A,Cagayan,Region II,Maxi Dress,L,699,135,COD,Courier 2,Delivered,5
+MK-01285,2026-03-15,Marketplace App B,Bulacan,Region III,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,3
+MK-01286,2026-03-15,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,M,199,135,E-wallet,Courier 2,Delivered,5
+MK-01287,2026-03-15,Marketplace App B,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Returned to Sender,2
+MK-01288,2026-03-15,Marketplace App A,Bulacan,Region III,Denim Shorts,S,399,85,E-wallet,Courier 1,Delivered,2
+MK-01289,2026-03-15,Facebook Page,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Delivered,3
+MK-01290,2026-03-15,Marketplace App A,Bulacan,Region III,Oversized Tee,XL,299,85,E-wallet,Courier 1,Delivered,2
+MK-01291,2026-03-15,Marketplace App A,Bulacan,Region III,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,2
+MK-01292,2026-03-15,Marketplace App B,Bulacan,Region III,Wide-leg Pants,L,549,85,COD,Courier 3,Delivered,6
+MK-01293,2026-03-15,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,S,199,85,Card,Courier 1,Delivered,2
+MK-01294,15-Mar-2026,Marketplace App A,Samar,Region VIII,Ribbed Tank Top,S,199,135,E-wallet,Courier 1,Delivered,7
+MK-01295,2026-03-15,Marketplace App B,Metro Manila,NCR,Denim Shorts,S,399,85,COD,Courier 2,Returned to Sender,2
+MK-01296,2026-03-15,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 2,Returned to Sender,1
+MK-01297,2026-03-15,Marketplace App B,Laguna,Region IV-A,Oversized Tee,S,299,85,COD,Courier 1,Delivered,5
+MK-01298,2026-03-15,Marketplace App A,Cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 1,Delivered,5
+MK-01299,2026-03-15,Marketplace App A,Laguna,Region IV-A,Maxi Dress,S,699,85,E-wallet,Courier 1,Delivered,4
+MK-01300,2026-03-15,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,S,₱199,85,COD,Courier 3,Delivered,6
+MK-01301,2026-03-15,Marketplace App A,Palawan,Region IV-B,Maxi Dress,L,699,135,COD,Courier 2,,10
+MK-01302,2026-03-15,Marketplace App A,Pampanga,Region III,Maxi Dress,XL,₱699,85,E-wallet,Courier 2,Delivered,5
+MK-01303,2026-03-15,Marketplace App B,Cavite,Region IV-A,Oversized Tee,L,299,85,E-wallet,Courier 3,Delivered,5
+MK-01304,2026-03-15,Marketplace App A,Iloilo,Region VI,Cardigan,M,459,135,Card,Courier 1,Delivered,5
+MK-01305,2026-03-15,Marketplace App B,Cagayan,Region II,Ribbed Tank Top,L,199,135,Card,Courier 2,Delivered,7
+MK-01306,2026-03-15,Marketplace App A,Zamboanga del Sur,Region IX,Ribbed Tank Top,S,199,135,E-wallet,Courier 3,Delivered,10
+MK-01307,2026-03-15,Facebook Page,Zamboanga del Sur,Region IX,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,8
+MK-01308,2026-03-15,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,COD,Courier 1,Returned to Sender,7
+MK-01309,2026-03-15,Marketplace App B,Cebu,Region VII,Denim Shorts,M,399,135,COD,Courier 3,Returned to Sender,7
+MK-01310,03/15/2026,Facebook Page,Davao del Sur,Region XI,Wide-leg Pants,S,549,135,COD,Courier 1,Returned to Sender,6
+MK-01311,2026-03-15,Marketplace App A,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 3,Delivered,4
+MK-01312,2026-03-15,Marketplace App A,Laguna,Region IV-A,Denim Shorts,L,399,85,E-wallet,Courier 1,Delivered,3
+MK-01313,2026-03-16,Marketplace App B,Metro Manila,NCR,Maxi Dress,M,699,0,COD,Courier 1,Delivered,3
+MK-01314,2026-03-16,Marketplace App A,Zamboanga del Sur,Region IX,Denim Shorts,M,399,135,COD,Courier 1,Returned to Sender,8
+MK-00898,2026-02-21,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,XL,199,85,Card,Courier 1,Delivered,4
+MK-01315,2026-03-16,Marketplace App A,Cebu,Region VII,Wide-leg Pants,M,549,135,COD,Courier 2,Returned to Sender,4
+MK-01316,2026-03-16,Marketplace App A,metro manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,1
+MK-01317,2026-03-16,Marketplace App B,Laguna,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 3,Delivered,5
+MK-01318,2026-03-16,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,COD,Courier 2,Delivered,6
+MK-01319,2026-03-16,Marketplace App B,Metro Manila,NCR,Cardigan,S,₱459,85,COD,Courier 1,Delivered,3
+MK-01320,2026-03-16,Facebook Page,Davao del Sur,Region XI,Oversized Tee,L,299,135,COD,Courier 1,Delivered,6
+MK-01321,2026-03-16,Marketplace App B,Metro Manila,NCR,Maxi Dress,S,699,0,COD,Courier 2,Delivered,2
+MK-01322,2026-03-16,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,S,549,0,COD,Courier 2,Delivered,1
+MK-01323,16-Mar-2026,Marketplace App A,Davao,Region XI,Wide-leg Pants,M,549,135,COD,Courier 3,Delivered,12
+MK-01324,2026-03-16,Marketplace App A,Davao del Sur,Region XI,Oversized Tee,S,299,135,E-wallet,Courier 1,Delivered,8
+MK-01325,03/16/2026,Marketplace App A,Iloilo,Region VI,Cardigan,M,459,135,E-wallet,Courier 2,Delivered,8
+MK-01326,2026-03-16,Marketplace App B,Cebu,Region VII,Wide-leg Pants,S,549,135,COD,Courier 1,Delivered,6
+MK-01327,2026-03-16,Facebook Page,Davao del Sur,Region XI,Maxi Dress,M,699,135,COD,Courier 2,Returned to Sender,9
+MK-01328,2026-03-16,Facebook Page,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 2,Returned to Sender,3
+MK-01329,2026-03-16,Marketplace App B,Sulu,BARMM,Oversized Tee,L,299,135,E-wallet,Courier 3,Delivered,12
+MK-01330,2026-03-17,Marketplace App A,Cagayan,Region II,Cardigan,L,459,135,E-wallet,Courier 1,Delivered,6
+MK-01331,2026-03-17,Marketplace App A,Iloilo,Region VI,Maxi Dress,M,699,135,COD,Courier 2,Delivered,7
+MK-01332,2026-03-17,Marketplace App A,Pampanga,Region III,Oversized Tee,M,299,85,E-wallet,Courier 1,Delivered,3
+MK-01333,2026-03-17,Marketplace App B,Cebu,Region VII,Ribbed Tank Top,M,199,135,Card,Courier 3,Delivered,10
+MK-01334,2026-03-17,Facebook Page,Bulacan,Region III,Wide-leg Pants,XL,549,85,COD,Courier 3,Delivered,7
+MK-01335,03/17/2026,Marketplace App B,Metro Manila,NCR,Maxi Dress,L,699,0,Card,Courier 2,Delivered,3
+MK-01336,2026-03-17,Marketplace App A,Bulacan,Region III,Denim Shorts,L,399,85,E-wallet,Courier 1,Delivered,2
+MK-01337,2026-03-17,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,S,199,135,COD,Courier 1,Returned to Sender,5
+MK-01338,2026-03-17,Facebook Page,Cagayan,Region II,Oversized Tee,L,299,135,COD,Courier 2,Returned to Sender,6
+MK-01339,2026-03-17,Facebook Page,Palawan,Region IV-B,Oversized Tee,L,299,135,COD,Courier 2,Returned to Sender,10
+MK-01340,2026-03-17,Facebook Page,Cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 1,Returned to Sender,7
+MK-01341,17-Mar-2026,Marketplace App B,Cavite,Region IV-A,Maxi Dress,S,699,85,E-wallet,Courier 2,Delivered,2
+MK-01342,2026-03-17,Facebook Page,Cavite,Region IV-A,Oversized Tee,S,299,85,COD,Courier 2,Delivered,3
+MK-01343,2026-03-18,Marketplace App A,Metro Manila,NCR,Denim Shorts,XL,399,85,E-wallet,Courier 1,Delivered,4
+MK-01344,2026-03-18,Marketplace App A,Cebu,Region VII,Denim Shorts,S,399,135,COD,Courier 1,Delivered,6
+MK-01345,2026-03-18,Marketplace App A,Metro Manila,NCR,Denim Shorts,S,399,85,E-wallet,Courier 2,Delivered,3
+MK-01346,2026-03-18,Marketplace App B,Pampanga,Region III,Oversized Tee,XL,299,85,COD,Courier 1,Delivered,3
+MK-01347,2026-03-18,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,Card,Courier 2,Delivered,3
+MK-01348,2026-03-18,Marketplace App A,Sulu,BARMM,Denim Shorts,S,399,135,Card,Courier 1,Delivered,12
+MK-01349,2026-03-18,Marketplace App A,Cebu,Region VII,Cardigan,M,459,135,E-wallet,Courier 3,Delivered,7
+MK-01350,2026-03-18,Marketplace App A,Cavite,Region IV-A,Cardigan,XL,459,85,COD,Courier 1,Delivered,5
+MK-01351,2026-03-18,Facebook Page,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 2,Returned to Sender,3
+MK-01352,2026-03-18,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,2
+MK-01353,2026-03-18,Marketplace App B,Davao del Sur,Region XI,Wide-leg Pants,S,549,135,E-wallet,Courier 3,Delivered,9
+MK-01354,2026-03-18,Marketplace App A,Cavite,Region IV-A,Cardigan,S,459,85,E-wallet,Courier 2,Delivered,3
+MK-01355,2026-03-18,Marketplace App A,Metro Manila,NCR,Oversized Tee,XL,299,85,COD,Courier 2,Cancelled,
+MK-01356,2026-03-18,Marketplace App B,Cebu,Region VII,Maxi Dress,S,699,135,COD,Courier 3,Delivered,10
+MK-01357,2026-03-19,Marketplace App A,Zamboanga del Sur,Region IX,Denim Shorts,M,399,135,COD,Courier 1,Returned to Sender,8
+MK-01358,2026-03-19,Marketplace App B,Metro Manila,NCR,Oversized Tee,S,299,85,COD,Courier 3,Delivered,5
+MK-01359,2026-03-19,Marketplace App A,Metro Manila,NCR,Oversized Tee,S,₱299,85,COD,Courier 1,Delivered,1
+MK-01360,2026-03-19,Marketplace App A,Cebu,Region VII,Wide-leg Pants,M,549,135,COD,Courier 1,Delivered,6
+MK-01361,2026-03-19,Marketplace App A,Sulu,BARMM,Oversized Tee,S,299,135,Card,Courier 2,Delivered,9
+MK-01362,2026-03-19,Facebook Page,Metro Manila,NCR,Oversized Tee,S,299,85,COD,Courier 1,Returned to Sender,1
+MK-01363,2026-03-19,Marketplace App A,Cebu,Region VII,Maxi Dress,S,699,135,Card,Courier 1,Delivered,7
+MK-01364,2026-03-19,Facebook Page,Cebu,Region VII,Ribbed Tank Top,M,199,135,COD,Courier 3,Delivered,10
+MK-01365,2026-03-19,Facebook Page,Cavite,Region IV-A,Oversized Tee,S,299,85,COD,Courier 1,Delivered,2
+MK-01366,2026-03-19,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,S,199,85,COD,Courier 1,Delivered,4
+MK-01367,2026-03-19,Facebook Page,Cebu City,Region VII,Oversized Tee,L,299,135,COD,Courier 3,Returned to Sender,7
+MK-01368,2026-03-19,Marketplace App B,Metro Manila,NCR,Denim Shorts,S,399,85,COD,Courier 1,Delivered,3
+MK-01369,2026-03-19,Marketplace App B,Metro Manila,NCR,Oversized Tee,S,299,85,COD,Courier 2,Delivered,3
+MK-01370,2026-03-19,Marketplace App A,Palawan,Region IV-B,Oversized Tee,M,299,135,COD,Courier 3,Returned to Sender,12
+MK-01371,2026-03-19,Facebook Page,Metro Manila,NCR,Oversized Tee,S,299,85,COD,Courier 2,Delivered,1
+MK-01372,2026-03-20,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,M,549,0,COD,Courier 1,Delivered,3
+MK-01373,2026-03-20,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,M,199,85,E-wallet,Courier 3,Delivered,7
+MK-01374,2026-03-20,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,4
+MK-01375,2026-03-20,Facebook Page,Iloilo,Region VI,Cardigan,L,459,135,COD,Courier 2,Returned to Sender,8
+MK-01376,2026-03-20,Marketplace App B,Davao,Region XI,Wide-leg Pants,M,549,135,COD,Courier 1,Returned to Sender,8
+MK-01377,2026-03-20,Marketplace App B,Metro Manila,NCR,Oversized Tee,M,299,85,COD,Courier 1,Delivered,3
+MK-01378,2026-03-20,Marketplace App A,Bulacan,Region III,Cardigan,M,₱459,85,E-wallet,Courier 1,Delivered,3
+MK-01379,2026-03-20,Marketplace App B,Zamboanga del Sur,Region IX,Oversized Tee,L,299,135,E-wallet,Courier 2,Delivered,10
+MK-01380,2026-03-20,Marketplace App A,Cavite,Region IV-A,Cardigan,XL,459,85,E-wallet,Courier 1,Delivered,5
+MK-01381,2026-03-20,Marketplace App A,Pampanga,Region III,Wide-leg Pants,M,549,85,Card,Courier 2,Delivered,5
+MK-01382,2026-03-20,Marketplace App A,Samar,Region VIII,Maxi Dress,L,699,135,Card,Courier 1,Delivered,10
+MK-01383,2026-03-20,Marketplace App A,Zamboanga del Sur,Region IX,Ribbed Tank Top,M,199,135,COD,Courier 2,Returned to Sender,9
+MK-01384,2026-03-20,Marketplace App A,Samar,Region VIII,Denim Shorts,S,399,135,COD,Courier 2,Returned to Sender,8
+MK-01385,2026-03-21,Marketplace App A,Iloilo,Region VI,Maxi Dress,L,699,135,COD,Courier 2,Returned to Sender,6
+MK-01386,2026-03-21,Marketplace App B,Pampanga,Region III,Maxi Dress,M,699,85,E-wallet,Courier 3,Delivered,8
+MK-01387,03/21/2026,Marketplace App A,Davao del Sur,Region XI,Denim Shorts,L,399,135,COD,Courier 1,Delivered,8
+MK-01388,2026-03-21,Marketplace App B,Metro Manila,NCR,Cardigan,M,₱459,85,COD,Courier 2,Returned to Sender,2
+MK-01389,2026-03-21,Marketplace App A,Laguna,Region IV-A,Maxi Dress,S,699,85,COD,Courier 3,Delivered,5
+MK-01390,2026-03-21,Marketplace App A,Cavite,Region IV-A,Cardigan,M,459,85,COD,Courier 2,Delivered,4
+MK-01391,2026-03-21,Marketplace App B,Iloilo,Region VI,Denim Shorts,M,399,135,COD,Courier 2,Delivered,5
+MK-01392,2026-03-21,Marketplace App A,Davao del Sur,Region XI,Denim Shorts,M,399,135,COD,Courier 1,Delivered,6
+MK-01393,2026-03-21,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,M,549,135,COD,Courier 1,Delivered,6
+MK-01394,2026-03-21,Marketplace App B,Samar,Region VIII,Ribbed Tank Top,M,199,135,E-wallet,Courier 1,Delivered,10
+MK-01395,2026-03-21,Marketplace App A,Sulu,BARMM,Wide-leg Pants,L,549,135,E-wallet,Courier 1,Delivered,12
+MK-01396,2026-03-21,Marketplace App B,Iloilo,Region VI,Oversized Tee,M,299,135,COD,Courier 2,Delivered,5
+MK-01397,2026-03-21,Marketplace App A,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 2,Delivered,2
+MK-01398,2026-03-21,Marketplace App A,Cagayan,Region II,Cardigan,L,459,135,E-wallet,Courier 3,Delivered,11
+MK-01399,2026-03-22,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,3
+MK-01400,2026-03-22,Facebook Page,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,3
+MK-01401,2026-03-22,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 3,Delivered,4
+MK-01402,2026-03-22,Facebook Page,Laguna,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 2,Cancelled,
+MK-01403,03/22/2026,Facebook Page,Samar,Region VIII,Ribbed Tank Top,M,199,135,COD,Courier 3,Cancelled,
+MK-01404,03/22/2026,Facebook Page,Laguna,Region IV-A,Cardigan,M,459,85,COD,Courier 3,Delivered,7
+MK-01405,2026-03-22,Marketplace App A,Bulacan,Region III,Ribbed Tank Top,XL,199,85,Card,Courier 1,Delivered,4
+MK-01406,2026-03-22,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,2
+MK-01407,2026-03-22,Facebook Page,Zamboanga del Sur,Region IX,Ribbed Tank Top,M,199,135,COD,Courier 1,Returned to Sender,9
+MK-01408,2026-03-22,Marketplace App A,Cagayan,Region II,Maxi Dress,S,699,135,Card,Courier 2,Delivered,8
+MK-01409,2026-03-22,Marketplace App A,Palawan,Region IV-B,Cardigan,M,459,135,Card,Courier 1,Delivered,7
+MK-01410,2026-03-22,Marketplace App B,Laguna,Region IV-A,Maxi Dress,XL,699,85,COD,Courier 1,Delivered,4
+MK-01411,2026-03-22,Marketplace App B,Laguna,Region IV-A,Oversized Tee,XL,299,85,COD,Courier 2,Delivered,5
+MK-01412,2026-03-22,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,4
+MK-01413,2026-03-22,Marketplace App B,Cagayan,Region II,Ribbed Tank Top,L,199,135,E-wallet,Courier 1,Delivered,5
+MK-01414,2026-03-22,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,S,549,0,E-wallet,Courier 1,Delivered,2
+MK-01415,2026-03-22,Marketplace App B,Davao del Sur,Region XI,Ribbed Tank Top,M,199,135,COD,Courier 3,Delivered,9
+MK-01416,2026-03-22,Marketplace App B,Metro Manila,NCR,Oversized Tee,L,299,85,E-wallet,Courier 1,Delivered,1
+MK-01417,2026-03-22,Facebook Page,Iloilo,Region VI,Ribbed Tank Top,M,199,135,COD,Courier 2,Delivered,5
+MK-01418,03/23/2026,Marketplace App B,Davao del Sur,Region XI,Cardigan,XL,459,135,COD,Courier 1,Delivered,8
+MK-01419,2026-03-23,Marketplace App B,Palawan,Region IV-B,Wide-leg Pants,S,549,135,E-wallet,Courier 1,Returned to Sender,7
+MK-01420,2026-03-23,Facebook Page,Metro Manila,NCR,Ribbed Tank Top,L,199,85,COD,Courier 1,Delivered,4
+MK-01421,2026-03-23,Facebook Page,Metro Manila,NCR,Wide-leg Pants,S,549,0,Card,Courier 2,Cancelled,
+MK-01422,2026-03-23,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,3
+MK-01423,2026-03-23,Marketplace App A,metro manila,NCR,Ribbed Tank Top,M,199,85,E-wallet,Courier 2,Delivered,2
+MK-01424,2026-03-23,Facebook Page,Bulacan,Region III,Cardigan,M,459,85,COD,Courier 2,Delivered,5
+MK-01425,2026-03-23,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 2,Delivered,2
+MK-01426,2026-03-23,Facebook Page,Pampanga,Region III,Cardigan,L,459,85,COD,Courier 1,Returned to Sender,3
+MK-01427,2026-03-23,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,L,199,85,E-wallet,Courier 1,Returned to Sender,3
+MK-01428,2026-03-23,Marketplace App A,Iloilo,Region VI,Oversized Tee,M,299,135,COD,Courier 1,Returned to Sender,5
+MK-01429,2026-03-23,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,3
+MK-01430,2026-03-23,Facebook Page,Iloilo,Region VI,Wide-leg Pants,M,549,135,E-wallet,Courier 3,Cancelled,
+MK-01431,2026-03-23,Marketplace App B,Pampanga,Region III,Denim Shorts,S,₱399,85,COD,Courier 3,Returned to Sender,5
+MK-01432,2026-03-23,Marketplace App A,cebu,Region VII,Oversized Tee,M,299,135,COD,Courier 1,Delivered,6
+MK-01433,2026-03-23,Facebook Page,Metro Manila,NCR,Oversized Tee,L,₱299,85,COD,Courier 3,Delivered,4
+MK-01434,2026-03-23,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,₱199,85,COD,Courier 2,Delivered,3
+MK-01435,2026-03-23,Marketplace App A,Bulacan,Region III,Maxi Dress,XL,699,85,COD,Courier 2,Delivered,2
+MK-01436,2026-03-24,Marketplace App A,Davao del Sur,Region XI,Ribbed Tank Top,M,199,135,E-wallet,Courier 1,Delivered,9
+MK-01437,2026-03-24,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,S,199,85,E-wallet,Courier 2,Delivered,2
+MK-01438,2026-03-24,Marketplace App B,Zamboanga del Sur,Region IX,Wide-leg Pants,S,549,135,Card,Courier 3,Delivered,10
+MK-01439,2026-03-24,Marketplace App A,Samar,Region VIII,Cardigan,L,459,135,COD,Courier 1,Delivered,10
+MK-01440,2026-03-24,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 2,Delivered,1
+MK-01441,2026-03-24,Facebook Page,Sulu,BARMM,Ribbed Tank Top,M,199,135,COD,Courier 1,Returned to Sender,11
+MK-01442,2026-03-24,Marketplace App B,Metro Manila,NCR,Wide-leg Pants,L,549,0,Card,Courier 2,Cancelled,
+MK-01443,2026-03-24,Marketplace App A,Zamboanga del Sur,Region IX,Cardigan,M,459,135,Card,Courier 1,Returned to Sender,8
+MK-01444,2026-03-24,Marketplace App A,Samar,Region VIII,Oversized Tee,L,299,135,COD,Courier 1,Returned to Sender,7
+MK-01445,2026-03-24,Marketplace App B,Pampanga,Region III,Oversized Tee,L,299,85,Card,Courier 1,Delivered,2
+MK-01446,2026-03-24,Facebook Page,Sulu,BARMM,Ribbed Tank Top,L,199,135,COD,Courier 3,Returned to Sender,13
+MK-01447,2026-03-24,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,L,549,0,COD,Courier 1,Returned to Sender,1
+MK-01448,2026-03-24,Marketplace App A,Laguna,Region IV-A,Cardigan,XL,459,85,COD,Courier 2,Delivered,3
+MK-01449,2026-03-24,Facebook Page,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 1,Delivered,3
+MK-01450,2026-03-24,Marketplace App B,Zamboanga del Sur,Region IX,Ribbed Tank Top,S,199,135,E-wallet,Courier 2,Returned to Sender,8
+MK-01451,2026-03-24,Marketplace App A,Davao del Sur,Region XI,Wide-leg Pants,L,549,135,E-wallet,Courier 1,Delivered,9
+MK-01452,2026-03-24,Marketplace App B,metro manila,NCR,Cardigan,M,459,85,COD,Courier 2,Delivered,1
+MK-01453,2026-03-24,Marketplace App B,Metro Manila,NCR,Oversized Tee,M,299,85,Card,Courier 1,Delivered,1
+MK-01454,2026-03-24,Marketplace App B,Cebu,Region VII,Oversized Tee,L,299,135,COD,Courier 3,Returned to Sender,8
+MK-01455,2026-03-24,Marketplace App A,Iloilo,Region VI,Ribbed Tank Top,S,199,135,COD,Courier 3,Returned to Sender,8
+MK-01456,2026-03-25,Marketplace App A,Bulacan,Region III,Cardigan,L,459,85,E-wallet,Courier 2,Delivered,3
+MK-01457,2026-03-25,Marketplace App A,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 1,Delivered,4
+MK-01458,2026-03-25,Facebook Page,Bulacan,Region III,Maxi Dress,L,₱699,85,COD,Courier 1,Delivered,5
+MK-01459,2026-03-25,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,S,199,135,COD,Courier 2,Delivered,5
+MK-01460,2026-03-25,Facebook Page,Sulu,BARMM,Maxi Dress,M,699,135,COD,Courier 2,Returned to Sender,9
+MK-01461,2026-03-25,Facebook Page,Zamboanga del Sur,Region IX,Wide-leg Pants,M,549,135,COD,Courier 1,Returned to Sender,9
+MK-01462,2026-03-25,Marketplace App A,Metro Manila,NCR,Wide-leg Pants,S,549,0,Card,Courier 1,Delivered,2
+MK-01463,2026-03-25,Marketplace App A,Metro Manila,NCR,Denim Shorts,S,399,85,E-wallet,Courier 1,Delivered,3
+MK-01464,03/25/2026,Facebook Page,Metro Manila,NCR,Wide-leg Pants,M,549,0,E-wallet,Courier 2,Delivered,4
+MK-01465,2026-03-25,Marketplace App A,Bulacan,Region III,Cardigan,S,459,85,E-wallet,Courier 2,Delivered,2
+MK-01466,2026-03-25,Marketplace App A,Metro Manila,NCR,Cardigan,M,₱459,85,COD,Courier 1,Delivered,1
+MK-01467,2026-03-25,Marketplace App A,Pampanga,Region III,Maxi Dress,S,₱699,85,COD,Courier 3,Delivered,6
+MK-01468,2026-03-25,Marketplace App B,Laguna,Region IV-A,Ribbed Tank Top,M,199,85,Card,Courier 2,Delivered,4
+MK-01469,2026-03-25,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,XL,199,85,COD,Courier 1,Delivered,4
+MK-01470,2026-03-25,Marketplace App A,Cebu,Region VII,Denim Shorts,M,399,135,E-wallet,Courier 1,Delivered,4
+MK-01471,2026-03-25,Marketplace App B,Cagayan,Region II,Oversized Tee,XL,299,135,COD,Courier 3,Delivered,11
+MK-01472,03/25/2026,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,E-wallet,Courier 1,Cancelled,
+MK-01473,2026-03-25,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,Card,Courier 2,Delivered,3
+MK-01474,2026-03-25,Marketplace App A,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 2,Delivered,4
+MK-01475,2026-03-26,Marketplace App B,Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,4
+MK-01476,2026-03-26,Marketplace App B,Pampanga,Region III,Maxi Dress,L,699,85,COD,Courier 2,Delivered,4
+MK-01477,2026-03-26,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,1
+MK-01478,2026-03-26,Facebook Page,Iloilo,Region VI,Oversized Tee,M,299,135,COD,Courier 2,Returned to Sender,6
+MK-01479,2026-03-26,Marketplace App A,Zamboanga del Sur,Region IX,Wide-leg Pants,M,549,135,E-wallet,Courier 1,Returned to Sender,9
+MK-01480,2026-03-26,Marketplace App B,Pampanga,Region III,Wide-leg Pants,M,549,85,E-wallet,Courier 1,Delivered,5
+MK-01481,2026-03-26,Facebook Page,Metro Manila,NCR,Cardigan,L,459,85,COD,Courier 1,Delivered,3
+MK-01482,2026-03-26,Marketplace App B,Iloilo,Region VI,Oversized Tee,M,299,135,COD,Courier 2,Returned to Sender,8
+MK-01483,03/26/2026,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 1,Delivered,4
+MK-01484,2026-03-26,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,M,199,85,COD,Courier 1,Delivered,5
+MK-01485,2026-03-26,Marketplace App A,Cavite,Region IV-A,Oversized Tee,M,299,85,COD,Courier 2,Delivered,5
+MK-01486,2026-03-26,Marketplace App B,Cavite,Region IV-A,Wide-leg Pants,L,549,85,COD,Courier 2,Delivered,2
+MK-01487,2026-03-26,Facebook Page,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 1,Delivered,2
+MK-01488,2026-03-26,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,L,549,135,COD,Courier 1,Returned to Sender,5
+MK-01489,2026-03-26,Facebook Page,Zamboanga del Sur,Region IX,Denim Shorts,L,399,135,E-wallet,Courier 2,Delivered,9
+MK-01490,2026-03-27,Marketplace App A,Iloilo,Region VI,Maxi Dress,M,699,135,COD,Courier 2,Delivered,6
+MK-01491,2026-03-27,Marketplace App B,Metro Manila,NCR,Denim Shorts,M,399,85,COD,Courier 1,Delivered,1
+MK-01492,2026-03-27,Facebook Page,Sulu,BARMM,Wide-leg Pants,XL,549,135,COD,Courier 3,Returned to Sender,15
+MK-01493,2026-03-27,Facebook Page,Iloilo,Region VI,Cardigan,S,459,135,COD,Courier 2,Returned to Sender,6
+MK-01494,2026-03-27,Marketplace App A,Davao del Sur,Region XI,Cardigan,L,459,135,COD,Courier 1,Delivered,9
+MK-01495,2026-03-27,Marketplace App A,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 2,Delivered,2
+MK-01496,2026-03-27,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,L,199,135,COD,Courier 1,Returned to Sender,7
+MK-01497,2026-03-27,Marketplace App A,Cebu,Region VII,Ribbed Tank Top,XL,199,135,E-wallet,Courier 2,Delivered,7
+MK-01498,2026-03-27,Marketplace App A,Iloilo,Region VI,Cardigan,M,459,135,E-wallet,Courier 1,Delivered,5
+MK-01499,03/27/2026,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,S,549,85,COD,Courier 1,Delivered,5
+MK-01500,2026-03-27,Marketplace App A,Cagayan,Region II,Maxi Dress,XL,699,135,COD,Courier 1,Returned to Sender,5
+MK-01501,2026-03-27,Marketplace App B,Metro Manila,NCR,Cardigan,M,459,85,COD,Courier 2,Delivered,4
+MK-01502,2026-03-27,Marketplace App A,Bulacan,Region III,Wide-leg Pants,L,549,85,COD,Courier 2,Delivered,2
+MK-01503,2026-03-27,Marketplace App B,Bulacan,Region III,Cardigan,M,459,85,E-wallet,Courier 2,Delivered,2
+MK-01504,2026-03-27,Marketplace App A,Pampanga,Region III,Ribbed Tank Top,M,₱199,85,COD,Courier 3,Returned to Sender,8
+MK-01505,2026-03-27,Marketplace App B,metro manila,NCR,Ribbed Tank Top,S,199,85,COD,Courier 1,Delivered,4
+MK-01506,2026-03-27,Marketplace App B,Metro Manila,NCR,Cardigan,L,459,85,E-wallet,Courier 1,Delivered,2
+MK-01507,2026-03-27,Marketplace App A,Cavite,Region IV-A,Ribbed Tank Top,M,199,85,E-wallet,Courier 1,Delivered,2
+MK-01508,2026-03-27,Marketplace App B,Cagayan,Region II,Denim Shorts,XL,399,135,COD,Courier 1,Delivered,6
+MK-01509,2026-03-27,Marketplace App A,Cavite,Region IV-A,Denim Shorts,M,399,85,E-wallet,Courier 1,Delivered,4
+MK-01510,2026-03-27,Marketplace App B,Davao del Sur,Region XI,Wide-leg Pants,L,549,135,COD,Courier 1,Returned to Sender,6
+MK-01511,2026-03-28,Facebook Page,Cebu,Region VII,Denim Shorts,S,399,135,COD,Courier 2,Delivered,6
+MK-01512,2026-03-28,Marketplace App B,Davao del Sur,Region XI,Maxi Dress,M,699,135,E-wallet,Courier 3,Delivered,10
+MK-01513,2026-03-28,Marketplace App A,Laguna,Region IV-A,Maxi Dress,L,699,85,E-wallet,Courier 2,Delivered,3
+MK-01514,2026-03-28,Marketplace App A,Metro Manila,NCR,Maxi Dress,L,699,0,COD,Courier 1,Delivered,1
+MK-01515,2026-03-28,Marketplace App A,Metro Manila,NCR,Ribbed Tank Top,M,199,85,COD,Courier 2,Delivered,4
+MK-01516,2026-03-28,Marketplace App A,Cavite,Region IV-A,Denim Shorts,L,399,85,COD,Courier 2,Delivered,5
+MK-01517,2026-03-28,Marketplace App A,Iloilo,Region VI,Wide-leg Pants,M,549,135,COD,Courier 3,Delivered,8
+MK-01518,2026-03-28,Marketplace App B,Metro Manila,NCR,Cardigan,S,459,85,COD,Courier 1,Cancelled,
+MK-01519,2026-03-28,Marketplace App A,Metro Manila,NCR,Cardigan,XL,459,85,E-wallet,Courier 2,Delivered,3
+MK-01520,2026-03-28,Marketplace App A,Metro Manila,NCR,Denim Shorts,M,399,85,E-wallet,Courier 2,Delivered,2
+MK-01521,2026-03-28,Marketplace App A,Metro Manila,NCR,Denim Shorts,L,399,85,E-wallet,Courier 2,Delivered,3
+MK-01522,2026-03-28,Marketplace App B,Metro Manila,NCR,Ribbed Tank Top,L,199,85,E-wallet,Courier 3,Delivered,7
+MK-01523,2026-03-28,Marketplace App A,Cavite,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 1,Delivered,3
+MK-01524,2026-03-28,Facebook Page,Laguna,Region IV-A,Wide-leg Pants,M,549,85,COD,Courier 2,Delivered,5
+MK-01525,2026-03-28,Marketplace App A,Samar,Region VIII,Ribbed Tank Top,M,199,135,E-wallet,Courier 1,Delivered,8
+MK-01526,2026-03-28,Facebook Page,Metro Manila,NCR,Oversized Tee,L,299,85,COD,Courier 3,Delivered,6
+MK-01527,2026-03-28,Marketplace App A,Cebu City,Region VII,Wide-leg Pants,XL,549,135,COD,Courier 1,Returned to Sender,6
+MK-01528,2026-03-28,Marketplace App A,Laguna,Region IV-A,Maxi Dress,XL,699,85,COD,Courier 1,Delivered,2
+MK-01529,2026-03-28,Facebook Page,Palawan,Region IV-B,Denim Shorts,M,399,135,COD,Courier 2,Returned to Sender,8
+MK-01530,2026-03-28,Marketplace App B,Laguna,Region IV-A,Maxi Dress,M,699,85,Card,Courier 3,Delivered,7

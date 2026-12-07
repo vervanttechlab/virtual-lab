@@ -1,0 +1,1449 @@
+﻿Record_ID,Date,Branch,Dish,Category,Servings_Cooked,Servings_Sold,Price_per_Serving,Cost_per_Serving,Weather
+KR-00001,2026-01-05,Bayan,adobong manok,Manok,36,30,70,38,Rainy
+KR-00002,2026-01-05,Bayan,Pinakbet,Gulay,20,17,55,26,Rainy
+KR-00003,2026-01-05,Bayan,Laing,Gulay,19,13,50,24,Rainy
+KR-00004,2026-01-05,Bayan,Pritong Galunggong,Isda,25,31,60,34,Rainy
+KR-00005,2026-01-05,Bayan Branch,Bicol Express,Baboy,23,12,80,46,Rainy
+KR-00006,2026-01-05,Bayan,Tinolang Manok,Manok,23,23,75,40,Rainy
+KR-00007,2026-01-05,Bayan,Chopsuey,Gulay,17,13,60,30,Rainy
+KR-00008,2026-01-05,Bayan,Lechon Kawali,Baboy,26,23,₱110,66,Rainy
+KR-00009,2026-01-05,Bayan,Sinigang na Baboy,Baboy,32,32,85,50,Rainy
+KR-00010,2026-01-05,Bayan,Kare-Kare,Baka,19,9,120,78,Rainy
+KR-00011,2026-01-05,Palengke,Chopsuey,Gulay,13,12,60,30,Rainy
+KR-00012,2026-01-05,Palengke,Sinigang na Baboy,Baboy,26,26,85,50,Rainy
+KR-00013,2026-01-05,Palengke,Tinolang Manok,Manok,18,18,75,40,Rainy
+KR-00014,2026-01-05,Palengke,Kare-Kare,Baka,14,8,120,78,Rainy
+KR-00015,2026-01-05,Palengke,Adobong Manok,Manok,30,26,70,38,Rainy
+KR-00016,2026-01-05,Palengke,Menudo,Baboy,21,13,75,44,Rainy
+KR-00017,2026-01-05,Palengke,Pinakbet,Gulay,16,10,55,26,Rainy
+KR-00018,2026-01-05,Palengke,Pritong Galunggong,Isda,22,18,60,34,Rainy
+KR-00019,2026-01-05,Palengke,Ginisang Monggo,Gulay,19,17,45,18,Rainy
+KR-00020,2026-01-05,Palengke,Tortang Talong,Gulay,17,11,45,20,Rainy
+KR-00021,2026-01-06,Bayan,Lechon Kawali,Baboy,25,25,110,66,Sunny
+KR-00022,2026-01-06,Bayan,Bicol Express,Baboy,24,18,80,46,Sunny
+KR-00023,2026-01-06,BAYAN,Pritong Galunggong,Isda,28,28,60,34,Sunny
+KR-00024,2026-01-06,Bayan,Laing,Gulay,18,17,₱50,24,Sunny
+KR-00025,2026-01-06,Bayan,Chopsuey,Gulay,17,15,60,30,Sunny
+KR-00026,2026-01-06,Bayan,Adobong Manok,Manok,38,26,70,38,Sunny
+KR-00027,2026-01-06,Bayan,Kare-Kare,Baka,19,12,120,78,Sunny
+KR-00028,2026-01-06,Bayan,Pinakbet,Gulay,22,21,55,26,Sunny
+KR-00029,2026-01-06,Bayan,Tortang Talong,Gulay,21,19,45,20,Sunny
+KR-00030,2026-01-06,Bayan,Sinigang na Baboy,Baboy,31,26,85,50,Sunny
+KR-00031,2026-01-06,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-00032,2026-01-06,bayan,Bicol Express,Baboy,19,15,80,46,Sunny
+KR-00033,2026-01-06,Palengke,Laing,Gulay,14,10,50,24,Sunny
+KR-00034,2026-01-06,Palengke,Pritong Galunggong,Isda,20,17,60,34,Sunny
+KR-00035,2026-01-06,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-00036,2026-01-06,Palengke,Menudo,Baboy,22,21,75,44,Sunny
+KR-00037,2026-01-06,Palengke,Pinakbet,Gulay,17,11,₱55,26,Sunny
+KR-00038,2026-01-06,Palengke,Ginisang Monggo,Gulay,18,18,45,18,Sunny
+KR-00039,2026-01-06,Palengke,Tinolang Manok,Manok,19,14,75,40,Sunny
+KR-00040,2026-01-06,Palengke,Sinigang na Baboy,Baboy,23,23,85,50,Sunny
+KR-00041,2026-01-07,Bayan,Lechon Kawali,Baboy,27,23,110,66,Sunny
+KR-00042,2026-01-07,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00043,2026-01-07,Bayan,Dinuguan,Baboy,17,12,70,40,Sunny
+KR-00044,2026-01-07,Bayan,Laing,Gulay,18,15,50,24,Sunny
+KR-00045,2026-01-07,Bayan,Menudo,Baboy,27,18,75,44,Sunny
+KR-00046,2026-01-07,Bayan,Pinakbet,Gulay,22,22,55,26,Sunny
+KR-00047,2026-01-07,Bayan,Ginisang Monggo,Gulay,25,23,45,18,Sunny
+KR-00048,2026-01-07,Bayan,Pritong Galunggong,Isda,26,26,60,34,Sunny
+KR-00049,2026-01-07,Bayan,Chopsuey,Gulay,18,14,60,30,Sunny
+KR-00050,2026-01-07,Bayan,Bicol Express,Baboy,22,16,80,46,Sunny
+KR-00051,2026-01-07,Palengke,Chopsuey,Gulay,15,10,60,30,Sunny
+KR-00052,2026-01-07,Palengke,Tinolang Manok,Manok,18,16,75,40,Sunny
+KR-00053,2026-01-07,Palengke,Laing,Gulay,16,10,50,24,Sunny
+KR-00054,2026-01-07,Palengke,Pritong Galunggong,Isda,22,22,60,34,Sunny
+KR-00055,2026-01-07,Palengke,Lechon Kawali,Baboy,22,21,110,66,Sunny
+KR-00056,2026-01-07,Palengke,Pinakbet,Gulay,18,15,55,26,Sunny
+KR-00057,2026-01-07,Palengke,Sinigang na Baboy,Baboy,26,26,85,50,Sunny
+KR-00058,2026-01-07,Palengke,Adobong Manok,Manok,30,30,70,38,Sunny
+KR-00059,2026-01-07,Palengke,Dinuguan,Baboy,15,9,70,40,Sunny
+KR-00060,2026-01-07,Palengke,Menudo,Baboy,21,21,75,44,Sunny
+KR-00061,2026-01-08,Bayan,Tinolang Manok,Manok,22,22,75,40,Sunny
+KR-00062,2026-01-08,Bayan,Chopsuey,Gulay,19,13,60,30,Sunny
+KR-00063,2026-01-08,Bayan Branch,Ginisang Monggo,Gulay,26,26,45,18,Sunny
+KR-00064,2026-01-08,Bayan,Pinakbet,Gulay,21,17,55,26,Sunny
+KR-00065,2026-01-08,Bayan,Bicol Express,Baboy,22,22,80,46,Sunny
+KR-00066,2026-01-08,Bayan,Laing,Gulay,19,17,50,24,Sunny
+KR-00067,2026-01-08,Bayan,Dinuguan,Baboy,18,9,70,40,Sunny
+KR-00068,2026-01-08,Bayan,Lechon Kawali,Baboy,25,25,110,66,Sunny
+KR-00069,2026-01-08,Bayan,Adobong Manok,Manok,34,34,70,38,Sunny
+KR-00070,2026-01-08,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Sunny
+KR-00071,2026-01-08,Palengke,Dinuguan,Baboy,14,9,70,40,Sunny
+KR-00072,2026-01-08,Palengke,Tinolang Manok,Manok,18,15,75,40,Sunny
+KR-00073,2026-01-08,Palengke,Sinigang na Baboy,Baboy,24,18,85,50,Sunny
+KR-00074,2026-01-08,Palengke,Tortang Talong,Gulay,19,16,45,20,Sunny
+KR-00075,2026-01-08,Palengke,Laing,Gulay,15,12,50,24,Sunny
+KR-00076,2026-01-08,Palengke,Adobong Manok,Manok,29,21,70,38,Sunny
+KR-00077,2026-01-08,Palengke,Chopsuey,Gulay,15,10,60,30,Sunny
+KR-00078,2026-01-08,Palengke,Fried Galunggong,Isda,21,17,60,34,Sunny
+KR-00079,2026-01-08,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00080,2026-01-08,Palengke,Ginisang Monggo,Gulay,18,18,45,18,Sunny
+KR-00081,2026-01-09,Bayan,Dinuguan,Baboy,17,8,70,40,Rainy
+KR-00082,2026-01-09,Bayan,Menudo,Baboy,26,20,75,44,Rainy
+KR-00083,2026-01-09,Bayan,Laing,Gulay,17,10,50,24,Rainy
+KR-00084,2026-01-09,Bayan,Chopsuey,Gulay,18,13,60,30,Rainy
+KR-00085,2026-01-09,Bayan,Bicol Express,Baboy,24,13,80,46,Rainy
+KR-00086,2026-01-09,Bayan,Adobong Manok,Manok,37,25,₱70,38,Rainy
+KR-00087,2026-01-09,Bayan,Tortang Talong,Gulay,23,18,45,20,Rainy
+KR-00088,2026-01-09,Bayan,Tinolang Manok,Manok,22,22,75,40,Rainy
+KR-00089,2026-01-09,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Rainy
+KR-00090,2026-01-09,Bayan,Kare-Kare,Baka,20,10,120,78,Rainy
+KR-00091,2026-01-09,Palengke,Bicol Express,Baboy,18,11,80,46,Rainy
+KR-00092,2026-01-09,Palengke,Pritong Galunggong,Isda,21,15,60,34,Rainy
+KR-00093,2026-01-09,Palengke,Tortang Talong,Gulay,19,12,45,20,Rainy
+KR-00094,2026-01-09,Palengke,Pinakbet,Gulay,16,13,55,26,Rainy
+KR-00095,2026-01-09,Palengke,Kare-Kare,Baka,15,8,120,78,Rainy
+KR-00096,2026-01-09,Palengke,Adobong Manok,Manok,28,25,70,38,Rainy
+KR-00097,2026-01-09,Palengke,Dinuguan,Baboy,15,7,70,40,Rainy
+KR-00098,2026-01-09,Palengke,Chopsuey,Gulay,15,12,60,30,Rainy
+KR-00099,2026-01-09,Palengke,Tinolang Manok,Manok,19,19,₱75,40,Rainy
+KR-00100,2026-01-09,Palengke,Ginisang Monggo,Gulay,19,19,45,18,Rainy
+KR-00101,2026-01-10,Bayan,Bicol Express,Baboy,21,18,80,46,Sunny
+KR-00102,2026-01-10,Bayan,Pritong Galunggong,Isda,26,26,60,34,Sunny
+KR-00103,2026-01-10,Bayan,Kare-Kare,Baka,18,11,120,78,Sunny
+KR-00104,2026-01-10,Bayan,Dinuguan,Baboy,17,12,70,40,Sunny
+KR-00105,2026-01-10,Bayan,Pinakbet,Gulay,20,20,55,26,Sunny
+KR-00106,2026-01-10,Bayan,Chopsuey,Gulay,17,15,60,30,Sunny
+KR-00107,2026-01-10,Bayan,Menudo,Baboy,24,24,75,44,Sunny
+KR-00108,2026-01-10,Bayan,Lechon Kawali,Baboy,27,25,110,66,Sunny
+KR-00109,2026-01-10,Bayan,Adobong Manok,Manok,37,37,70,38,Sunny
+KR-00110,2026-01-10,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00111,2026-01-10,Palengke,Pinakbet,Gulay,16,12,55,26,Sunny
+KR-00112,2026-01-10,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00113,2026-01-10,Palengke,Tinolang Manok,Manok,18,18,₱75,40,Sunny
+KR-00114,2026-01-10,Palengke,Tortang Talong,Gulay,18,15,₱45,20,Sunny
+KR-00115,2026-01-10,Palengke,Laing,Gulay,15,15,50,24,Sunny
+KR-00116,2026-01-10,Palengke,Pritong Galunggong,Isda,20,20,60,34,Sunny
+KR-00117,2026-01-10,Palengke,Sinigang na Baboy,Baboy,23,23,85,50,Sunny
+KR-00118,2026-01-10,Palengke,Kare-Kare,Baka,15,9,120,78,Sunny
+KR-00119,2026-01-10,Palengke,Chopsuey,Gulay,14,14,60,30,Sunny
+KR-00120,2026-01-10,BAYAN,Bicol Express,Baboy,18,15,80,46,Sunny
+KR-00121,2026-01-12,Bayan,Bicol Express,Baboy,22,19,80,46,Sunny
+KR-00122,2026-01-12,Bayan,Dinuguan,Baboy,17,8,70,40,Sunny
+KR-00123,2026-01-12,Bayan,Laing,Gulay,18,15,50,24,Sunny
+KR-00124,2026-01-12,Bayan,Chopsuey,Gulay,18,18,60,30,Sunny
+KR-00125,2026-01-12,Bayan,Pinakbet,Gulay,21,17,55,26,Sunny
+KR-00126,2026-01-12,Bayan,Adobong Manok,Manok,37,36,70,38,Sunny
+KR-00127,2026-01-12,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00128,2026-01-12,Bayan,Kare-Kare,Baka,18,13,120,78,Sunny
+KR-00129,2026-01-12,Bayan,Tinolang Manok,Manok,23,23,75,40,Sunny
+KR-00130,2026-01-12,Bayan,Sinigang na Baboy,Baboy,28,28,85,50,Sunny
+KR-00131,2026-01-12,Palengke,Dinuguan,Baboy,15,10,70,40,Sunny
+KR-00132,2026-01-12,Palengke,Kare-Kare,Baka,16,8,120,78,Sunny
+KR-00133,12-Jan-2026,Palengke,Laing,Gulay,15,9,50,24,Sunny
+KR-00134,2026-01-12,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00135,2026-01-12,Palengke,Tinolang Manok,Manok,19,15,₱75,40,Sunny
+KR-00136,2026-01-12,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-00137,2026-01-12,Palengke,Adobong Manok,Manok,28,28,70,38,Sunny
+KR-00138,2026-01-12,Palengke,Pinakbet,Gulay,17,16,55,26,Sunny
+KR-00139,2026-01-12,Palengke,Chopsuey,Gulay,15,13,60,30,Sunny
+KR-00140,2026-01-12,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00141,2026-01-13,bayan,Laing,Gulay,18,16,50,24,Sunny
+KR-00142,2026-01-13,Bayan,Adobong Manok,Manok,36,35,70,38,Sunny
+KR-00143,2026-01-13,Bayan,Tortang Talong,Gulay,22,20,45,20,Sunny
+KR-00144,2026-01-13,Bayan,Bicol Express,Baboy,22,,80,46,Sunny
+KR-00145,13-Jan-2026,Bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-00146,2026-01-13,Bayan,Sinigang na Baboy,Baboy,28,22,85,50,Sunny
+KR-00147,2026-01-13,Bayan,Kare-Kare,Baka,18,15,120,78,Sunny
+KR-00148,2026-01-13,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-00149,2026-01-13,BAYAN,Dinuguan,Baboy,17,,70,40,Sunny
+KR-00150,2026-01-13,Bayan,Menudo,Baboy,25,18,75,44,Sunny
+KR-00151,2026-01-13,BAYAN,Pinakbet,Gulay,18,16,55,26,Sunny
+KR-00152,2026-01-13,Palengke,Pritong Galunggong,Isda,22,17,60,34,Sunny
+KR-00153,2026-01-13,Palengke,Menudo,Baboy,20,15,75,44,Sunny
+KR-00154,2026-01-13,Palengke,adobong manok,Manok,31,31,70,38,Sunny
+KR-00155,2026-01-13,Palengke,Sinigang na Baboy,Baboy,23,21,85,50,Sunny
+KR-00156,2026-01-13,Palengke,Dinuguan,Baboy,15,9,70,40,Sunny
+KR-00157,2026-01-13,Palengke,Kare-Kare,Baka,15,8,120,78,Sunny
+KR-00158,2026-01-13,Palengke,Chopsuey,Gulay,15,15,60,30,Sunny
+KR-00159,2026-01-13,Palengke,Laing,Gulay,15,12,50,24,Sunny
+KR-00160,2026-01-13,Palengke,Tortang Talong,Gulay,17,15,45,20,Sunny
+KR-00161,2026-01-14,Bayan,Adobong Manok,Manok,36,31,70,38,Sunny
+KR-00162,2026-01-14,Bayan,Kare-Kare,Baka,19,11,120,78,Sunny
+KR-00163,2026-01-14,Bayan,Dinuguan,Baboy,18,9,70,40,Sunny
+KR-00164,2026-01-14,bayan,Laing,Gulay,18,12,50,24,Sunny
+KR-00165,2026-01-14,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Sunny
+KR-00166,2026-01-14,Bayan,Tinolang Manok,Manok,22,20,75,40,Sunny
+KR-00167,2026-01-14,Bayan,Bicol Express,Baboy,22,16,80,46,Sunny
+KR-00168,2026-01-14,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-00169,01/14/2026,Bayan,Pinakbet,Gulay,22,14,55,26,Sunny
+KR-00170,2026-01-14,bayan,Lechon Kawali,Baboy,24,20,₱110,66,Sunny
+KR-00171,2026-01-14,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00172,2026-01-14,Palengke,Chopsuey,Gulay,15,13,60,30,Sunny
+KR-00173,2026-01-14,Palengke,Sinigang na Baboy,Baboy,23,19,85,50,Sunny
+KR-00174,01/14/2026,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00175,2026-01-14,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00176,2026-01-14,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-00177,2026-01-14,Palengke,Pinakbet,Gulay,18,11,55,26,Sunny
+KR-00178,01/14/2026,Palengke,Pritong Galunggong,Isda,21,19,60,34,Sunny
+KR-00179,2026-01-14,Palengke,Dinuguan,Baboy,14,8,70,40,Sunny
+KR-00180,2026-01-14,Palengke,Bicol Express,Baboy,18,13,80,46,Sunny
+KR-00181,2026-01-15,Bayan,Adobong Manok,Manok,36,36,₱70,38,Sunny
+KR-00182,2026-01-15,Bayan,Menudo,Baboy,25,23,75,44,Sunny
+KR-00183,2026-01-15,Bayan,Bicol Express,Baboy,21,17,80,46,Sunny
+KR-00184,2026-01-15,Bayan,Pinakbet,Gulay,21,20,₱55,26,Sunny
+KR-00185,01/15/2026,Bayan,Dinuguan,Baboy,19,8,70,40,Sunny
+KR-00186,2026-01-15,Bayan,Ginisang Monggo,Gulay,26,26,45,18,Sunny
+KR-00187,2026-01-15,Bayan,Kare-Kare,Baka,20,13,120,78,Sunny
+KR-00188,2026-01-15,Bayan,Tortang Talong,Gulay,24,21,45,20,Sunny
+KR-00189,2026-01-15,Bayan,Sinigang na Baboy,Baboy,28,28,85,50,Sunny
+KR-00190,2026-01-15,Bayan,Tinolang Manok,Manok,24,21,75,40,Sunny
+KR-00191,2026-01-15,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-00192,2026-01-15,Palengke,Dinuguan,Baboy,14,11,70,40,Sunny
+KR-00193,2026-01-15,BAYAN,Adobong Manok,Manok,30,30,70,38,Sunny
+KR-00194,2026-01-15,Palengke,Menudo,Baboy,21,17,75,44,Sunny
+KR-00195,01/15/2026,Palengke,Laing,Gulay,15,13,50,24,Sunny
+KR-00196,2026-01-15,Palengke,Pinakbet,Gulay,17,16,55,26,Sunny
+KR-00197,2026-01-15,Palengke,Sinigang na Baboy,Baboy,23,23,85,50,Sunny
+KR-00198,2026-01-15,Bayan Branch,Bicol Express,Baboy,17,12,80,46,Sunny
+KR-00199,2026-01-15,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00200,2026-01-15,Palengke,Lechon Kawali,Baboy,19,15,110,66,Sunny
+KR-00201,2026-01-16,Bayan,Tortang Talong,Gulay,23,23,45,20,Sunny
+KR-00202,2026-01-16,Bayan,Kare-Kare,Baka,20,13,120,78,Sunny
+KR-00203,2026-01-16,Bayan,Sinigang na Baboy,Baboy,31,22,85,50,Sunny
+KR-00204,2026-01-16,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-00205,2026-01-16,Bayan,Chopsuey,Gulay,17,14,60,30,Sunny
+KR-00206,2026-01-16,Bayan,Laing,Gulay,18,11,50,24,Sunny
+KR-00207,2026-01-16,Bayan,Bicol Express,Baboy,22,17,80,46,Sunny
+KR-00208,2026-01-16,Bayan Branch,Pinakbet,Gulay,21,14,55,26,Sunny
+KR-00209,2026-01-16,Bayan,Tinolang Manok,Manok,23,23,75,40,Sunny
+KR-00210,2026-01-16,Bayan,Pritong Galunggong,Isda,25,22,60,34,Sunny
+KR-00211,2026-01-16,Palengke,Kare Kare,Baka,15,8,120,78,Sunny
+KR-00212,2026-01-16,Palengke,Laing,Gulay,16,10,50,24,Sunny
+KR-00213,2026-01-16,Palengke,Pritong Galunggong,Isda,23,23,60,34,Sunny
+KR-00214,2026-01-16,Palengke,Sinigang na Baboy,Baboy,23,23,85,50,Sunny
+KR-00215,2026-01-16,Palengke,Tinolang Manok,Manok,17,17,75,40,Sunny
+KR-00216,2026-01-16,Palengke,Adobong Manok,Manok,30,30,70,38,Sunny
+KR-00217,2026-01-16,Palengke,Tortang Talong,Gulay,18,17,45,20,Sunny
+KR-00218,2026-01-16,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00219,2026-01-16,Palengke,Dinuguan,Baboy,15,10,70,40,Sunny
+KR-00220,2026-01-16,Palengke,Pinakbet,Gulay,17,15,55,26,Sunny
+KR-00221,2026-01-17,Bayan,Lechon Kawali,Baboy,25,25,110,66,Sunny
+KR-00222,2026-01-17,Bayan,Tortang Talong,Gulay,23,20,₱45,20,Sunny
+KR-00223,2026-01-17,Bayan,Tinolang Manok,Manok,22,22,75,40,Sunny
+KR-00224,2026-01-17,Bayan,Bicol Express,Baboy,21,21,80,46,Sunny
+KR-00225,2026-01-17,Bayan,Sinigang na Baboy,Baboy,29,29,85,50,Sunny
+KR-00226,2026-01-17,Bayan,Laing,Gulay,19,14,50,24,Sunny
+KR-00227,2026-01-17,Bayan,Chopsuey,Gulay,19,14,60,30,Sunny
+KR-00228,2026-01-17,Bayan,Pinakbet,Gulay,22,22,55,26,Sunny
+KR-00229,2026-01-17,Bayan,Dinuguan,Baboy,17,15,₱70,40,Sunny
+KR-00230,2026-01-17,Bayan,Pritong Galunggong,Isda,28,28,60,34,Sunny
+KR-00231,2026-01-17,Palengke,Tinolang Manok,Manok,19,19,75,40,Sunny
+KR-00232,2026-01-17,Palengke,Lechon Kawali,Baboy,19,18,110,66,Sunny
+KR-00233,2026-01-17,Palengke,Menudo,Baboy,19,19,75,44,Sunny
+KR-00234,2026-01-17,BAYAN,Dinuguan,Baboy,15,13,70,40,Sunny
+KR-00235,2026-01-17,Palengke,Sinigang na Baboy,Baboy,23,23,85,50,Sunny
+KR-00236,2026-01-17,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00237,2026-01-17,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00238,2026-01-17,Palengke,Karekare,Baka,16,10,120,78,Sunny
+KR-00239,2026-01-17,Palengke,Chopsuey,Gulay,14,18,60,30,Sunny
+KR-00240,2026-01-17,Palengke,Pinakbet,Gulay,16,16,55,26,Sunny
+KR-00241,2026-01-19,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00242,2026-01-19,Bayan,Bicol Express,Baboy,23,22,80,46,Sunny
+KR-00243,2026-01-19,Bayan,Dinuguan,Baboy,19,9,70,40,Sunny
+KR-00244,2026-01-19,Bayan,Chopsuey,Gulay,19,19,60,30,Sunny
+KR-00245,2026-01-19,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-00246,2026-01-19,Bayan,Sinigang na Baboy,Baboy,29,29,85,50,Sunny
+KR-00247,2026-01-19,Bayan,Pritong Galunggong,Isda,28,25,60,34,Sunny
+KR-00248,2026-01-19,Bayan,Kare-Kare,Baka,18,10,120,78,Sunny
+KR-00249,2026-01-19,Bayan,Lechon Kawali,Baboy,27,23,110,66,Sunny
+KR-00250,2026-01-19,Bayan,Pinakbet,Gulay,21,20,55,26,Sunny
+KR-00251,2026-01-19,Palengke,Tinolang Manok,Manok,17,17,75,40,Sunny
+KR-00252,2026-01-19,Palengke,Dinuguan,Baboy,15,7,70,40,Sunny
+KR-00253,2026-01-19,Palengke,Chopsuey,Gulay,14,11,60,30,Sunny
+KR-00254,2026-01-19,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00255,2026-01-19,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00256,2026-01-19,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-00257,2026-01-19,Palengke,Pritong Galunggong,Isda,22,22,60,34,Sunny
+KR-00258,2026-01-19,Palengke,Kare-Kare,Baka,14,8,120,78,Sunny
+KR-00259,2026-01-19,Palengke,Sinigang na Baboy,Baboy,23,19,85,50,Sunny
+KR-00260,2026-01-19,Palengke,Tortang Talong,Gulay,18,14,45,20,Sunny
+KR-00261,2026-01-20,Bayan,Dinuguan,Baboy,17,9,70,40,Sunny
+KR-00262,2026-01-20,Bayan,Laing,Gulay,18,14,50,24,Sunny
+KR-00263,2026-01-20,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-00264,2026-01-20,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Sunny
+KR-00265,20-Jan-2026,Bayan,Bicol Express,Baboy,23,23,80,46,Sunny
+KR-00266,2026-01-20,Bayan,Menudo,Baboy,26,26,75,44,Sunny
+KR-00267,2026-01-20,Bayan,Kare-Kare,Baka,19,13,120,78,Sunny
+KR-00268,2026-01-20,Bayan,Pritong Galunggong,Isda,27,27,60,34,Sunny
+KR-00269,2026-01-20,bayan,Tinolang Manok,Manok,23,19,75,40,Sunny
+KR-00270,2026-01-20,Bayan,Pinakbet,Gulay,21,17,55,26,Sunny
+KR-00271,2026-01-20,Palengke,Adobong Manok,Manok,27,27,70,38,Sunny
+KR-01057,2026-03-06,Palengke,Kare-Kare,Baka,15,11,120,78,Sunny
+KR-00272,2026-01-20,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-00126,2026-01-12,Bayan,Adobong Manok,Manok,37,36,70,38,Sunny
+KR-00273,2026-01-20,Palengke,Bicol Express,Baboy,19,16,80,46,Sunny
+KR-00274,2026-01-20,Palengke,Dinuguan,Baboy,15,10,70,40,Sunny
+KR-00275,2026-01-20,Palengke,Tinolang Manok,Manok,17,13,75,40,Sunny
+KR-00276,2026-01-20,Palengke,Chopsuey,Gulay,14,11,60,30,Sunny
+KR-00277,2026-01-20,Palengke,Kare-Kare,Baka,15,11,120,78,Sunny
+KR-00278,2026-01-20,Palengke,Pritong Galunggong,Isda,20,18,60,34,Sunny
+KR-00279,2026-01-20,Palengke,Laing,Gulay,14,9,50,24,Sunny
+KR-00280,20-Jan-2026,Palengke,Sinigang na Baboy,Baboy,23,21,85,50,Sunny
+KR-00281,2026-01-21,Bayan,Menudo,Baboy,26,23,75,44,Rainy
+KR-00282,2026-01-21,Bayan,Pinakbet,Gulay,22,14,₱55,26,Rainy
+KR-00283,2026-01-21,Bayan,Adobong Manok,Manok,35,21,70,38,Rainy
+KR-00284,2026-01-21,Bayan,Pritong Galunggong,Isda,25,24,60,34,Rainy
+KR-00285,2026-01-21,Bayan,Dinuguan,Baboy,17,8,70,40,Rainy
+KR-00286,2026-01-21,Bayan,Chopsuey,Gulay,17,11,₱60,30,Rainy
+KR-00287,2026-01-21,Bayan,Kare-Kare,Baka,18,9,120,78,Rainy
+KR-00288,2026-01-21,Bayan,Lechon Kawali,Baboy,24,21,110,66,Rainy
+KR-00289,2026-01-21,Bayan,Bicol Express,Baboy,22,18,80,46,Rainy
+KR-00290,2026-01-21,Bayan,Laing,Gulay,20,13,50,24,Rainy
+KR-00291,2026-01-21,Bayan Branch,Tortang Talong,Gulay,17,11,45,20,Rainy
+KR-00292,2026-01-21,Palengke,Chopsuey,Gulay,14,11,60,30,Rainy
+KR-00293,2026-01-21,Palengke,Pritong Galunggong,Isda,21,20,60,34,Rainy
+KR-00294,2026-01-21,Palengke,Pinakbet,Gulay,16,9,55,26,Rainy
+KR-00295,2026-01-21,Palengke,Dinuguan,Baboy,14,7,70,40,Rainy
+KR-00296,2026-01-21,Palengke,Lechon Kawali,Baboy,22,13,110,66,Rainy
+KR-00297,2026-01-21,Palengke,Laing,Gulay,15,10,50,24,Rainy
+KR-00298,2026-01-21,Palengke,Adobong Manok,Manok,31,26,70,38,Rainy
+KR-00299,2026-01-21,Palengke,Bicol Express,Baboy,18,15,80,46,Rainy
+KR-00300,2026-01-21,Palengke,Sinigang na Baboy,Baboy,26,26,₱85,50,Rainy
+KR-00301,2026-01-22,Bayan,Adobong Manok,Manok,36,36,70,38,Sunny
+KR-00302,2026-01-22,Bayan,Ginisang Monggo,Gulay,26,26,45,18,Sunny
+KR-00303,2026-01-22,Bayan,Laing,Gulay,18,12,50,24,Sunny
+KR-00304,2026-01-22,Bayan,Menudo,Baboy,26,25,75,44,Sunny
+KR-00305,2026-01-22,Bayan,Lechon Kawali,Baboy,25,25,110,66,Sunny
+KR-00306,2026-01-22,Bayan,Dinuguan,Baboy,19,11,70,40,Sunny
+KR-00307,2026-01-22,Bayan,Sinigang na Baboy,Baboy,29,29,85,50,Sunny
+KR-00308,2026-01-22,Bayan Branch,Tortang Talong,Gulay,23,17,45,20,Sunny
+KR-00309,2026-01-22,Bayan,Tinolang Manok,Manok,22,20,75,40,Sunny
+KR-00310,2026-01-22,Bayan,Kare-Kare,Baka,20,13,120,78,Sunny
+KR-00311,2026-01-22,Palengke,Pritong Galunggong,Isda,20,17,60,34,Sunny
+KR-00312,2026-01-22,Palengke,Ginisang Monggo,Gulay,20,20,₱45,18,Sunny
+KR-00313,2026-01-22,Palengke,Laing,Gulay,14,10,50,24,Sunny
+KR-00314,2026-01-22,Palengke,Sinigang na Baboy,Baboy,23,23,85,50,Sunny
+KR-00315,2026-01-22,Palengke,Bicol Express,Baboy,19,14,80,46,Sunny
+KR-00272,2026-01-20,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-00316,2026-01-22,Palengke,Tortang Talong,Gulay,19,15,45,20,Sunny
+KR-00765,2026-02-18,Bayan,Kare-Kare,Baka,19,12,120,78,Rainy
+KR-00317,2026-01-22,Palengke,Kare-Kare,Baka,16,7,120,78,Sunny
+KR-00318,2026-01-22,Palengke,Pinakbet,Gulay,17,17,55,26,Sunny
+KR-00319,2026-01-22,Palengke,Chopsuey,Gulay,15,15,60,30,Sunny
+KR-00320,2026-01-22,Palengke,Lechon Kawali,Baboy,20,16,110,66,Sunny
+KR-00321,2026-01-23,Bayan,Tinolang Manok,Manok,23,23,75,40,Sunny
+KR-00322,2026-01-23,Bayan,Kare-Kare,Baka,18,14,120,78,Sunny
+KR-00323,2026-01-23,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-00324,2026-01-23,Bayan,Dinuguan,Baboy,17,12,70,40,Sunny
+KR-00325,2026-01-23,Bayan,Pinakbet,Gulay,22,17,55,26,Sunny
+KR-00326,2026-01-23,Bayan,Menudo,Baboy,25,20,75,44,Sunny
+KR-00327,2026-01-23,Bayan,Bicol Express,Baboy,21,21,80,46,Sunny
+KR-00328,2026-01-23,Bayan,Laing,Gulay,20,14,50,24,Sunny
+KR-00329,2026-01-23,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-00330,2026-01-23,Bayan,Pritong Galunggong,Isda,27,27,60,34,Sunny
+KR-00331,2026-01-23,Palengke,Pinakbet,Gulay,16,13,55,26,Sunny
+KR-00332,2026-01-23,Palengke,Adobong Manok,Manok,30,28,70,38,Sunny
+KR-00333,2026-01-23,Palengke,Ginisang Monggo,Gulay,19,19,45,18,Sunny
+KR-00334,23-Jan-2026,Palengke,Chopsuey,Gulay,15,12,60,30,Sunny
+KR-00335,2026-01-23,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00336,2026-01-23,Palengke,Tinolang Manok,Manok,17,17,75,40,Sunny
+KR-00337,01/23/2026,Palengke,Laing,Gulay,15,8,50,24,Sunny
+KR-00338,2026-01-23,Palengke,Kare-Kare,Baka,15,12,120,78,Sunny
+KR-00339,2026-01-23,Palengke,Pritong Galunggong,Isda,22,19,60,34,Sunny
+KR-00340,2026-01-23,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-00341,2026-01-24,Bayan,Menudo,Baboy,24,24,75,44,Sunny
+KR-00342,24-Jan-2026,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-00343,2026-01-24,Bayan,Lechon Kawali,Baboy,27,22,110,66,Sunny
+KR-00344,2026-01-24,BAYAN,Sinigang na Baboy,Baboy,32,32,85,50,Sunny
+KR-00345,2026-01-24,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00346,2026-01-24,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-00347,2026-01-24,Bayan,Dinuguan,Baboy,17,13,70,40,Sunny
+KR-00348,2026-01-24,Bayan,Adobong Manok,Manok,37,36,70,38,Sunny
+KR-00349,2026-01-24,Bayan,Laing,Gulay,18,13,50,24,Sunny
+KR-00350,2026-01-24,Bayan,Pinakbet,Gulay,21,18,55,26,Sunny
+KR-00351,2026-01-24,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00352,2026-01-24,Bayan Branch,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00353,2026-01-24,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-00354,2026-01-24,Palengke,Kare-Kare,Baka,16,14,120,78,Sunny
+KR-00355,2026-01-24,Palengke,Sinigang na Baboy,Baboy,24,24,85,50,Sunny
+KR-00356,01/24/2026,Palengke,Pinakbet,Gulay,18,13,55,26,Sunny
+KR-00357,2026-01-24,Palengke,Dinuguan,Baboy,14,12,70,40,Sunny
+KR-00358,2026-01-24,Palengke,Laing,Gulay,15,15,50,24,Sunny
+KR-00359,2026-01-24,Palengke,Adobong Manok,Manok,28,28,70,38,Sunny
+KR-00360,2026-01-24,Palengke,Chopsuey,Gulay,14,12,60,30,Sunny
+KR-00361,2026-01-26,Bayan,Pritong Galunggong,Isda,28,25,60,34,Sunny
+KR-00362,2026-01-26,Bayan,Pinakbet,Gulay,22,21,55,26,Sunny
+KR-00363,2026-01-26,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-00364,2026-01-26,Bayan,Tortang Talong,Gulay,24,24,45,20,Sunny
+KR-00365,2026-01-26,Bayan,Kare-Kare,Baka,20,9,120,78,Sunny
+KR-00366,2026-01-26,BAYAN,Menudo,Baboy,27,20,75,44,Sunny
+KR-00367,2026-01-26,Bayan,Sinigang na Baboy,Baboy,29,23,85,50,Sunny
+KR-00368,2026-01-26,Bayan,Bicol Express,Baboy,22,16,80,46,Sunny
+KR-00369,2026-01-26,Bayan,Adobong Manok,Manok,39,37,70,38,Sunny
+KR-00370,26-Jan-2026,Bayan,Dinuguan,Baboy,18,9,70,40,Sunny
+KR-00371,2026-01-26,bayan,Pinakbet,Gulay,18,11,55,26,Sunny
+KR-00372,2026-01-26,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-00373,2026-01-26,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00374,2026-01-26,Palengke,Pritong Galunggong,Isda,20,20,60,34,Sunny
+KR-00375,2026-01-26,Palengke,Lechon Kawali,Baboy,21,15,110,66,Sunny
+KR-00376,2026-01-26,Palengke,Adobong Manok,Manok,31,31,70,38,Sunny
+KR-00377,2026-01-26,Palengke,Bicol Express,Baboy,18,13,80,46,Sunny
+KR-00378,2026-01-26,bayan,Kare-Kare,Baka,16,8,120,78,Sunny
+KR-00379,2026-01-26,Palengke,Ginisang Monggo,Gulay,21,19,45,18,Sunny
+KR-00380,2026-01-26,Bayan Branch,Sinigang na Baboy,Baboy,24,22,85,50,Sunny
+KR-00381,2026-01-27,Bayan,Menudo,Baboy,25,19,75,44,Rainy
+KR-00382,2026-01-27,Bayan,Pinakbet,Gulay,20,16,55,26,Rainy
+KR-00383,2026-01-27,Bayan,Pritong Galunggong,Isda,25,18,60,34,Rainy
+KR-00384,2026-01-27,Bayan,Tinolang Manok,Manok,24,24,75,40,Rainy
+KR-00385,2026-01-27,BAYAN,Tortang Talong,Gulay,23,20,45,20,Rainy
+KR-00386,2026-01-27,Bayan,Chopsuey,Gulay,17,16,60,30,Rainy
+KR-00387,2026-01-27,Bayan,Laing,Gulay,18,13,50,24,Rainy
+KR-00388,2026-01-27,Bayan,Dinuguan,Baboy,19,7,70,40,Rainy
+KR-00389,2026-01-27,Bayan,Lechon Kawali,Baboy,27,19,110,66,Rainy
+KR-00390,2026-01-27,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Rainy
+KR-00391,2026-01-27,Palengke,Lechon Kawali,Baboy,22,13,110,66,Rainy
+KR-00392,2026-01-27,Palengke,Bicol Express,Baboy,19,12,80,46,Rainy
+KR-00393,2026-01-27,Palengke,Menudo,Baboy,22,14,75,44,Rainy
+KR-00394,2026-01-27,Palengke,Ginisang Monggo,Gulay,19,16,45,18,Rainy
+KR-00395,2026-01-27,Palengke,Dinuguan,Baboy,15,9,70,40,Rainy
+KR-00396,27-Jan-2026,Palengke,Pinakbet,Gulay,18,10,55,26,Rainy
+KR-00397,2026-01-27,Palengke,Adobong Manok,Manok,31,26,70,38,Rainy
+KR-00398,2026-01-27,Palengke,Chopsuey,Gulay,14,8,60,30,Rainy
+KR-00399,2026-01-27,Palengke,Pritong Galunggong,Isda,22,18,60,34,Rainy
+KR-00400,2026-01-27,Palengke,Laing,Gulay,14,9,50,24,Rainy
+KR-00401,2026-01-28,Bayan,Bicol Express,Baboy,23,,80,46,Sunny
+KR-00402,2026-01-28,Bayan,Lechon Kawali,Baboy,25,25,110,66,Sunny
+KR-00403,2026-01-28,Bayan,Kare-Kare,Baka,19,11,120,78,Sunny
+KR-00404,2026-01-28,Bayan,Laing,Gulay,18,17,50,24,Sunny
+KR-00405,2026-01-28,Bayan,Tinolang Manok,Manok,23,20,75,40,Sunny
+KR-00406,2026-01-28,Bayan,Tortang Talong,Gulay,24,19,45,20,Sunny
+KR-00407,2026-01-28,Bayan,Pinakbet,Gulay,21,16,55,26,Sunny
+KR-00408,2026-01-28,Bayan,Dinuguan,Baboy,19,13,70,40,Sunny
+KR-00409,2026-01-28,Bayan,Fried Galunggong,Isda,28,28,60,34,Sunny
+KR-00410,2026-01-28,Bayan,Adobong Manok,Manok,39,34,70,38,Sunny
+KR-00411,01/28/2026,Palengke,Dinuguan,Baboy,14,9,70,40,Sunny
+KR-00412,2026-01-28,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-00413,2026-01-28,Palengke,Menudo,Baboy,21,21,75,44,Sunny
+KR-00414,2026-01-28,Palengke,Bicol Express,Baboy,17,13,80,46,Sunny
+KR-00415,2026-01-28,Palengke,Laing,Gulay,15,10,50,24,Sunny
+KR-00416,2026-01-28,Palengke,Tinolang Manok,Manok,18,14,75,40,Sunny
+KR-00417,2026-01-28,Palengke,Ginisang Monggo,Gulay,18,18,45,18,Sunny
+KR-00418,2026-01-28,Palengke,Tortang Talong,Gulay,18,15,45,20,Sunny
+KR-00419,2026-01-28,Palengke,Chopsuey,Gulay,15,11,60,30,Sunny
+KR-00420,2026-01-28,Palengke,Sinigang na Baboy,Baboy,25,25,85,50,Sunny
+KR-00421,2026-01-29,bayan,Kare-Kare,Baka,19,11,120,78,Sunny
+KR-00422,2026-01-29,Bayan,Tinolang Manok,Manok,24,23,75,40,Sunny
+KR-00423,2026-01-29,Bayan,Pinakbet,Gulay,21,14,55,26,Sunny
+KR-00424,2026-01-29,Bayan,Bicol Express,Baboy,21,20,80,46,Sunny
+KR-00425,2026-01-29,Bayan,Lechon Kawali,Baboy,25,25,110,66,Sunny
+KR-00426,2026-01-29,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-00427,2026-01-29,Bayan,Ginisang Monggo,Gulay,24,24,45,18,Sunny
+KR-00428,2026-01-29,Bayan,Pritong Galunggong,Isda,27,27,60,34,Sunny
+KR-00429,2026-01-29,Bayan,Dinuguan,Baboy,19,13,70,40,Sunny
+KR-00430,2026-01-29,Bayan,Adobong Manok,Manok,36,36,70,38,Sunny
+KR-00431,2026-01-29,Palengke,Pinakbet,Gulay,17,15,55,26,Sunny
+KR-00432,2026-01-29,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00433,2026-01-29,Palengke,Laing,Gulay,14,10,50,24,Sunny
+KR-00434,2026-01-29,Palengke,Bicol Express,Baboy,19,19,80,46,Sunny
+KR-00435,2026-01-29,Palengke,Chopsuey,Gulay,15,12,60,30,Sunny
+KR-00436,2026-01-29,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00437,2026-01-29,Palengke,Sinigang na Baboy,Baboy,24,24,85,50,Sunny
+KR-00438,2026-01-29,Palengke,Dinuguan,Baboy,14,7,70,40,Sunny
+KR-00439,2026-01-29,Palengke,Adobong Manok,Manok,31,23,70,38,Sunny
+KR-00440,2026-01-29,Palengke,Tortang Talong,Gulay,19,19,45,20,Sunny
+KR-00441,2026-01-30,Bayan,Sinigang na Baboy,Baboy,29,29,85,50,Sunny
+KR-00442,2026-01-30,BAYAN,Chopsuey,Gulay,18,16,60,30,Sunny
+KR-00443,2026-01-30,Bayan,Lechon Kawali,Baboy,27,21,110,66,Sunny
+KR-00444,2026-01-30,Bayan,Dinuguan,Baboy,17,13,70,40,Sunny
+KR-00445,2026-01-30,Bayan,Pritong Galunggong,Isda,25,25,60,34,Sunny
+KR-00446,2026-01-30,Bayan,Laing,Gulay,18,14,50,24,Sunny
+KR-00447,2026-01-30,Bayan,Tinolang Manok,Manok,22,19,75,40,Sunny
+KR-00448,2026-01-30,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-00449,2026-01-30,Bayan,Bicol Express,Baboy,21,15,80,46,Sunny
+KR-00450,2026-01-30,Bayan,Menudo,Baboy,26,23,75,44,Sunny
+KR-00451,2026-01-30,Palengke,Bicol Express,Baboy,18,16,80,46,Sunny
+KR-00452,2026-01-30,Palengke,Pinakbet,Gulay,16,12,55,26,Sunny
+KR-00453,2026-01-30,Palengke,Sinigang na Baboy,Baboy,25,19,85,50,Sunny
+KR-00454,2026-01-30,Palengke,Karekare,Baka,16,10,120,78,Sunny
+KR-00455,2026-01-30,Palengke,Lechon Kawali,Baboy,20,19,110,66,Sunny
+KR-00456,2026-01-30,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-00457,2026-01-30,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-00458,2026-01-30,Palengke,Ginisang Monggo,Gulay,18,18,45,18,Sunny
+KR-00459,2026-01-30,Palengke,Dinuguan,Baboy,15,8,70,40,Sunny
+KR-00460,2026-01-30,Palengke,Laing,Gulay,15,12,50,24,Sunny
+KR-00461,2026-01-31,Bayan,Kare-Kare,Baka,18,15,120,78,Sunny
+KR-00462,2026-01-31,Bayan,Bicol Express,Baboy,21,18,80,46,Sunny
+KR-00463,2026-01-31,Bayan,Laing,Gulay,18,14,50,24,Sunny
+KR-00464,2026-01-31,Bayan,Ginisang Monggo,Gulay,26,26,45,18,Sunny
+KR-00465,2026-01-31,Bayan,Pinakbet,Gulay,21,17,55,26,Sunny
+KR-00466,2026-01-31,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-00467,31-Jan-2026,Bayan,Adobong Manok,Manok,38,38,₱70,38,Sunny
+KR-00468,2026-01-31,Bayan,Menudo,Baboy,25,25,75,44,Sunny
+KR-00469,2026-01-31,Bayan,Lechon Kawali,Baboy,27,27,110,66,Sunny
+KR-00470,2026-01-31,Bayan,Dinuguan,Baboy,19,13,70,40,Sunny
+KR-00471,2026-01-31,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-00472,2026-01-31,Palengke,Chopsuey,Gulay,14,14,₱60,30,Sunny
+KR-00473,2026-01-31,Palengke,Tinolang Manok,Manok,18,15,75,40,Sunny
+KR-00474,2026-01-31,Palengke,Pritong Galunggong,Isda,23,22,60,34,Sunny
+KR-00475,2026-01-31,Palengke,Laing,Gulay,14,14,50,24,Sunny
+KR-00476,2026-01-31,bayan,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00477,2026-01-31,Palengke,Bicol Express,Baboy,18,17,80,46,Sunny
+KR-00478,2026-01-31,Palengke,Kare-Kare,Baka,15,12,120,78,Sunny
+KR-00479,2026-01-31,Palengke,Dinuguan,Baboy,15,10,70,40,Sunny
+KR-00480,2026-01-31,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00481,2026-02-02,Bayan,Chopsuey,Gulay,17,16,60,30,Sunny
+KR-00482,2026-02-02,Bayan,Sinigang na Baboy,Baboy,28,28,85,50,Sunny
+KR-00483,2026-02-02,Bayan,Kare-Kare,Baka,18,,120,78,Sunny
+KR-00484,2026-02-02,Bayan,Laing,Gulay,20,13,50,24,Sunny
+KR-00485,2026-02-02,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-00486,2026-02-02,Bayan,Adobong Manok,Manok,37,32,70,38,Sunny
+KR-00487,2026-02-02,Bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-00488,2026-02-02,Bayan,Bicol Express,Baboy,21,18,80,46,Sunny
+KR-00489,2026-02-02,Bayan,Tortang Talong,Gulay,23,23,45,20,Sunny
+KR-00490,2026-02-02,bayan,Menudo,Baboy,26,21,75,44,Sunny
+KR-00491,2026-02-02,Palengke,Laing,Gulay,14,12,50,24,Sunny
+KR-00492,2026-02-02,Palengke,Dinuguan,Baboy,15,7,70,40,Sunny
+KR-00493,2026-02-02,Palengke,Adobong Manok,Manok,31,24,70,38,Sunny
+KR-00480,2026-01-31,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00494,2026-02-02,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00495,2026-02-02,Palengke,Pinakbet,Gulay,17,15,55,26,Sunny
+KR-00496,2026-02-02,Palengke,Menudo,Baboy,21,21,75,44,Sunny
+KR-00497,2026-02-02,Palengke,Kare-Kare,Baka,16,12,120,78,Sunny
+KR-00498,2026-02-02,Palengke,Chopsuey,Gulay,15,10,60,30,Sunny
+KR-00499,02-Feb-2026,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00500,2026-02-02,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-00501,2026-02-03,Bayan,Ginisang Monggo,Gulay,24,24,45,18,Rainy
+KR-00502,2026-02-03,Bayan,Kare-Kare,Baka,18,10,120,78,Rainy
+KR-00503,2026-02-03,Bayan,Dinuguan,Baboy,18,9,70,40,Rainy
+KR-00504,2026-02-03,Bayan,Tinolang Manok,Manok,24,24,75,40,Rainy
+KR-00505,2026-02-03,Bayan,Tortang Talong,Gulay,23,20,45,20,Rainy
+KR-00506,2026-02-03,Bayan,Lechon Kawali,Baboy,24,15,110,66,Rainy
+KR-00507,2026-02-03,Bayan,Fried Galunggong,Isda,28,19,60,34,Rainy
+KR-00508,2026-02-03,BAYAN,Chopsuey,Gulay,18,10,60,30,Rainy
+KR-00509,2026-02-03,Bayan,Adobong Manok,Manok,38,26,70,38,Rainy
+KR-00510,2026-02-03,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Rainy
+KR-00511,2026-02-03,Palengke,Menudo,Baboy,19,12,75,44,Rainy
+KR-00512,2026-02-03,Palengke,Pinakbet,Gulay,16,12,55,26,Rainy
+KR-00513,2026-02-03,Palengke,Ginisang Monggo,Gulay,20,19,45,18,Rainy
+KR-00514,2026-02-03,Palengke,Kare-Kare,Baka,15,7,120,78,Rainy
+KR-00515,2026-02-03,Palengke,Bicol Express,Baboy,17,14,80,46,Rainy
+KR-00516,2026-02-03,Palengke,Sinigang na Baboy,Baboy,24,24,85,50,Rainy
+KR-00517,2026-02-03,Palengke,adobong manok,Manok,28,23,70,38,Rainy
+KR-00518,2026-02-03,Palengke,Lechon Kawali,Baboy,21,20,110,66,Rainy
+KR-00519,2026-02-03,Palengke,Chopsuey,Gulay,15,8,60,30,Rainy
+KR-00520,2026-02-03,Palengke,Tinolang Manok,Manok,17,17,75,40,Rainy
+KR-00521,2026-02-04,Bayan,Pritong Galunggong,Isda,26,26,60,34,Sunny
+KR-00522,2026-02-04,Bayan,Bicol Express,Baboy,23,23,80,46,Sunny
+KR-00523,2026-02-04,Bayan,Menudo,Baboy,27,22,75,44,Sunny
+KR-00524,2026-02-04,Bayan,Pinakbet,Gulay,22,14,55,26,Sunny
+KR-00525,2026-02-04,Bayan,Sinigang na Baboy,Baboy,29,22,85,50,Sunny
+KR-00526,2026-02-04,Bayan,Chopsuey,Gulay,18,18,60,30,Sunny
+KR-00527,2026-02-04,Bayan,Tortang Talong,Gulay,21,19,45,20,Sunny
+KR-00528,2026-02-04,Bayan,Laing,Gulay,19,11,50,24,Sunny
+KR-00529,2026-02-04,BAYAN,Dinuguan,Baboy,19,13,70,40,Sunny
+KR-00530,02/04/2026,Bayan,Ginisang Monggo,Gulay,24,24,45,18,Sunny
+KR-00531,02/04/2026,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-00532,2026-02-04,Palengke,Monggo,Gulay,19,19,45,18,Sunny
+KR-00533,2026-02-04,Palengke,Pinakbet,Gulay,17,17,55,26,Sunny
+KR-00534,2026-02-04,Palengke,Laing,Gulay,15,12,50,24,Sunny
+KR-00535,2026-02-04,Palengke,Kare-Kare,Baka,15,18,120,78,Sunny
+KR-00536,2026-02-04,Palengke,Dinuguan,Baboy,15,10,70,40,Sunny
+KR-00537,2026-02-04,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-00538,2026-02-04,Palengke,Bicol Express,Baboy,18,18,80,46,Sunny
+KR-00539,2026-02-04,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-00540,2026-02-04,Palengke,Chopsuey,Gulay,13,13,60,30,Sunny
+KR-00541,05-Feb-2026,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Sunny
+KR-00542,05-Feb-2026,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-00543,2026-02-05,Bayan,Lechon Kawali,Baboy,26,26,110,66,Sunny
+KR-00544,2026-02-05,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-00545,2026-02-05,Bayan,Laing,Gulay,19,15,50,24,Sunny
+KR-00546,2026-02-05,Bayan,Tinolang Manok,Manok,22,20,75,40,Sunny
+KR-00547,2026-02-05,Bayan,Adobong Manok,Manok,35,35,70,38,Sunny
+KR-00548,2026-02-05,Bayan,Kare-Kare,Baka,19,14,120,78,Sunny
+KR-00549,2026-02-05,Bayan,Dinuguan,Baboy,18,11,₱70,40,Sunny
+KR-00550,2026-02-05,Bayan,Bicol Express,Baboy,24,18,80,46,Sunny
+KR-00551,2026-02-05,Palengke,Bicol Express,Baboy,17,15,80,46,Sunny
+KR-00552,2026-02-05,Palengke,Ginisang Monggo,Gulay,19,18,45,18,Sunny
+KR-00553,2026-02-05,Palengke,Sinigang na Baboy,Baboy,23,20,85,50,Sunny
+KR-00554,2026-02-05,Palengke,Tortang Talong,Gulay,19,16,45,20,Sunny
+KR-00555,2026-02-05,Palengke,Pritong Galunggong,Isda,20,17,60,34,Sunny
+KR-00556,02/05/2026,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-00557,2026-02-05,Palengke,Pinakbet,Gulay,17,13,55,26,Sunny
+KR-00558,2026-02-05,Palengke,Adobong Manok,Manok,27,25,70,38,Sunny
+KR-00559,2026-02-05,Palengke,Chopsuey,Gulay,15,14,60,30,Sunny
+KR-00560,2026-02-05,Palengke,Laing,Gulay,16,9,50,24,Sunny
+KR-00561,2026-02-06,Bayan,Pritong Galunggong,Isda,25,25,₱60,34,Sunny
+KR-00562,2026-02-06,Bayan,Menudo,Baboy,26,19,75,44,Sunny
+KR-00563,2026-02-06,Bayan,Chopsuey,Gulay,19,17,60,30,Sunny
+KR-00564,2026-02-06,Bayan,Tinolang Manok,Manok,22,18,75,40,Sunny
+KR-00565,2026-02-06,Bayan,Pinakbet,Gulay,23,16,55,26,Sunny
+KR-00566,2026-02-06,Bayan,Kare Kare,Baka,18,11,120,78,Sunny
+KR-00567,2026-02-06,Bayan,Sinigang na Baboy,Baboy,28,26,85,50,Sunny
+KR-00568,2026-02-06,Bayan,Adobong Manok,Manok,35,35,70,38,Sunny
+KR-00569,2026-02-06,Bayan,Bicol Express,Baboy,21,20,80,46,Sunny
+KR-00570,2026-02-06,Bayan,Dinuguan,Baboy,19,9,70,40,Sunny
+KR-00571,2026-02-06,BAYAN,Pritong Galunggong,Isda,22,22,60,34,Sunny
+KR-00572,2026-02-06,Palengke,Kare-Kare,Baka,15,8,120,78,Sunny
+KR-00573,2026-02-06,Palengke,Chopsuey,Gulay,14,11,60,30,Sunny
+KR-00574,2026-02-06,Palengke,Dinuguan,Baboy,15,9,₱70,40,Sunny
+KR-00575,2026-02-06,Palengke,Menudo,Baboy,22,21,75,44,Sunny
+KR-00576,2026-02-06,Palengke,Laing,Gulay,15,10,50,24,Sunny
+KR-00577,2026-02-06,bayan,Lechon Kawali,Baboy,22,20,110,66,Sunny
+KR-00578,2026-02-06,Palengke,Pinakbet,Gulay,17,17,55,26,Sunny
+KR-00579,2026-02-06,BAYAN,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00580,2026-02-06,Palengke,Adobong Manok,Manok,29,29,70,38,Sunny
+KR-00581,2026-02-07,Bayan,Pritong Galunggong,Isda,28,27,60,34,Sunny
+KR-00582,2026-02-07,Bayan,Adobong Manok,Manok,34,32,70,38,Sunny
+KR-00583,2026-02-07,Bayan,Menudo,Baboy,27,23,75,44,Sunny
+KR-00584,2026-02-07,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-00585,2026-02-07,Bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-00586,02/07/2026,Bayan,Pinakbet,Gulay,20,18,55,26,Sunny
+KR-00587,2026-02-07,Bayan,Dinuguan,Baboy,19,15,70,40,Sunny
+KR-00588,2026-02-07,Bayan,Tortang Talong,Gulay,21,,45,20,Sunny
+KR-00589,2026-02-07,Bayan,Laing,Gulay,20,19,50,24,Sunny
+KR-00590,2026-02-07,Bayan,Kare-Kare,Baka,18,14,120,78,Sunny
+KR-00591,2026-02-07,Palengke,Chopsuey,Gulay,14,14,60,30,Sunny
+KR-00592,2026-02-07,Palengke,Bicol Express,Baboy,17,17,80,46,Sunny
+KR-00593,2026-02-07,Palengke,Menudo,Baboy,21,20,75,44,Sunny
+KR-00594,2026-02-07,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00595,2026-02-07,bayan,Kare-Kare,Baka,15,10,120,78,Sunny
+KR-00596,2026-02-07,Palengke,Pinakbet,Gulay,16,13,55,26,Sunny
+KR-00597,2026-02-07,Palengke,Dinuguan,Baboy,15,11,70,40,Sunny
+KR-00598,2026-02-07,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-00599,2026-02-07,Palengke,Sinigang na Baboy,Baboy,24,24,85,50,Sunny
+KR-00600,2026-02-07,Palengke,Laing,Gulay,16,10,50,24,Sunny
+KR-00601,2026-02-09,Bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-00602,2026-02-09,Bayan,Sinigang na Baboy,Baboy,28,25,85,50,Sunny
+KR-00603,2026-02-09,Bayan,Adobong Manok,Manok,37,37,70,38,Sunny
+KR-00604,2026-02-09,Bayan,Bicol Express,Baboy,23,21,80,46,Sunny
+KR-00605,2026-02-09,Bayan,Tortang Talong,Gulay,24,23,45,20,Sunny
+KR-00606,2026-02-09,Bayan,Laing,Gulay,18,16,50,24,Sunny
+KR-00607,2026-02-09,Bayan,Kare-Kare,Baka,20,10,120,78,Sunny
+KR-00608,2026-02-09,Bayan,Fried Galunggong,Isda,28,28,60,34,Sunny
+KR-00609,2026-02-09,Bayan,Lechon Kawali,Baboy,26,26,110,66,Sunny
+KR-00610,2026-02-09,Bayan,Tinolang Manok,Manok,24,18,75,40,Sunny
+KR-00611,2026-02-09,Palengke,Menudo,Baboy,20,15,75,44,Sunny
+KR-00612,2026-02-09,Palengke,Tinolang Manok,Manok,19,17,₱75,40,Sunny
+KR-00613,2026-02-09,Palengke,Pinakbet,Gulay,17,16,55,26,Sunny
+KR-00614,2026-02-09,Palengke,Dinuguan,Baboy,15,9,70,40,Sunny
+KR-00615,09-Feb-2026,Palengke,Sinigang na Baboy,Baboy,23,,85,50,Sunny
+KR-00616,2026-02-09,Palengke,Ginisang Monggo,Gulay,19,19,45,18,Sunny
+KR-00617,2026-02-09,Palengke,Pritong Galunggong,Isda,20,20,60,34,Sunny
+KR-00618,2026-02-09,Palengke,Laing,Gulay,15,10,50,24,Sunny
+KR-00619,2026-02-09,Palengke,Bicol Express,Baboy,19,14,80,46,Sunny
+KR-00620,2026-02-09,Palengke,Chopsuey,Gulay,15,15,60,30,Sunny
+KR-00621,2026-02-10,Bayan,Laing,Gulay,19,13,50,24,Sunny
+KR-00622,2026-02-10,Bayan,Dinuguan,Baboy,17,9,70,40,Sunny
+KR-00623,2026-02-10,Bayan,Pritong Galunggong,Isda,27,21,60,34,Sunny
+KR-00624,2026-02-10,Bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-00625,02/10/2026,Bayan,Sinigang na Baboy,Baboy,31,28,85,50,Sunny
+KR-00626,2026-02-10,Bayan,Chopsuey,Gulay,18,12,60,30,Sunny
+KR-00627,2026-02-10,Bayan,Bicol Express,Baboy,22,17,80,46,Sunny
+KR-00628,2026-02-10,Bayan,Tortang Talong,Gulay,21,17,45,20,Sunny
+KR-00629,2026-02-10,Bayan,Menudo,Baboy,26,19,75,44,Sunny
+KR-00630,2026-02-10,Bayan,Adobong Manok,Manok,35,35,70,38,Sunny
+KR-00631,2026-02-10,BAYAN,Lechon Kawali,Baboy,19,16,110,66,Sunny
+KR-00632,2026-02-10,Palengke,Tinolang Manok,Manok,17,16,75,40,Sunny
+KR-00633,2026-02-10,Palengke,Pinakbet,Gulay,17,11,55,26,Sunny
+KR-00634,2026-02-10,Palengke,Pritong Galunggong,Isda,22,17,60,34,Sunny
+KR-00635,2026-02-10,Palengke,Laing,Gulay,16,9,50,24,Sunny
+KR-00636,2026-02-10,Palengke,Sinigang na Baboy,Baboy,24,19,85,50,Sunny
+KR-00637,2026-02-10,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-00638,2026-02-10,Palengke,Bicol Express,Baboy,17,13,80,46,Sunny
+KR-00639,2026-02-10,Palengke,Menudo,Baboy,19,19,75,44,Sunny
+KR-00640,2026-02-10,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00641,2026-02-11,Bayan,Tortang Talong,Gulay,21,21,45,20,Rainy
+KR-00642,2026-02-11,Bayan,Bicol Express,Baboy,24,19,80,46,Rainy
+KR-00643,2026-02-11,Bayan,Kare-Kare,Baka,20,,120,78,Rainy
+KR-00644,2026-02-11,Bayan,Menudo,Baboy,24,21,75,44,Rainy
+KR-00645,2026-02-11,Bayan,Chopsuey,Gulay,18,15,60,30,Rainy
+KR-00646,2026-02-11,Bayan,Pritong Galunggong,Isda,27,22,60,34,Rainy
+KR-00647,2026-02-11,Bayan,Laing,Gulay,18,9,50,24,Rainy
+KR-00648,2026-02-11,Bayan,Adobong Manok,Manok,38,23,70,38,Rainy
+KR-00649,2026-02-11,Bayan,Sinigang na Baboy,Baboy,29,,85,50,Rainy
+KR-00650,2026-02-11,Bayan,Tinolang Manok,Manok,23,23,75,40,Rainy
+KR-00651,2026-02-11,Palengke,Menudo,Baboy,20,13,75,44,Rainy
+KR-00652,2026-02-11,Palengke,Pritong Galunggong,Isda,22,18,60,34,Rainy
+KR-00653,2026-02-11,Palengke,Tinolang Manok,Manok,17,17,75,40,Rainy
+KR-00654,2026-02-11,Palengke,Tortang Talong,Gulay,17,14,45,20,Rainy
+KR-00655,2026-02-11,Palengke,Ginisang Monggo,Gulay,21,19,45,18,Rainy
+KR-00656,2026-02-11,Palengke,Lechon Kawali,Baboy,20,14,110,66,Rainy
+KR-00657,2026-02-11,Palengke,Dinuguan,Baboy,14,6,70,40,Rainy
+KR-00658,2026-02-11,Palengke,Adobong Manok,Manok,30,17,70,38,Rainy
+KR-00659,2026-02-11,Palengke,Laing,Gulay,14,9,50,24,Rainy
+KR-00660,2026-02-11,Palengke,Pinakbet,Gulay,16,14,55,26,Rainy
+KR-00661,2026-02-12,Bayan Branch,Pinakbet,Gulay,21,14,55,26,Sunny
+KR-00662,2026-02-12,Bayan Branch,Chopsuey,Gulay,18,13,60,30,Sunny
+KR-00663,2026-02-12,Bayan,Tinolang Manok,Manok,22,22,75,40,Sunny
+KR-00664,2026-02-12,Bayan,Adobong Manok,Manok,37,33,70,38,Sunny
+KR-00665,2026-02-12,Bayan,Menudo,Baboy,24,24,75,44,Sunny
+KR-00666,2026-02-12,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Sunny
+KR-00667,2026-02-12,Bayan,Tortang Talong,Gulay,23,20,45,20,Sunny
+KR-00668,2026-02-12,Bayan,Laing,Gulay,17,17,₱50,24,Sunny
+KR-00669,2026-02-12,Bayan,Kare-Kare,Baka,18,14,120,78,Sunny
+KR-00670,2026-02-12,Bayan,Pritong Galunggong,Isda,27,27,60,34,Sunny
+KR-00671,2026-02-12,Palengke,Menudo,Baboy,22,18,75,44,Sunny
+KR-00672,2026-02-12,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00673,2026-02-12,BAYAN,Laing,Gulay,15,,50,24,Sunny
+KR-00674,2026-02-12,Palengke,Pinakbet,Gulay,16,12,55,26,Sunny
+KR-00675,2026-02-12,Palengke,Adobong Manok,Manok,31,22,70,38,Sunny
+KR-00676,2026-02-12,Palengke,Kare-Kare,Baka,16,12,120,78,Sunny
+KR-00677,2026-02-12,Palengke,Sinigang na Baboy,Baboy,24,22,85,50,Sunny
+KR-00678,2026-02-12,Palengke,Bicol Express,Baboy,19,13,80,46,Sunny
+KR-00679,2026-02-12,Palengke,Tortang Talong,Gulay,18,17,45,20,Sunny
+KR-00680,2026-02-12,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-00681,2026-02-13,Bayan,Laing,Gulay,18,13,50,24,Sunny
+KR-00682,2026-02-13,Bayan,Kare-Kare,Baka,18,12,120,78,Sunny
+KR-00683,2026-02-13,Bayan,Sinigang na Baboy,Baboy,30,29,85,50,Sunny
+KR-00684,2026-02-13,BAYAN,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-00685,2026-02-13,BAYAN,Tinolang Manok,Manok,23,23,75,40,Sunny
+KR-00686,2026-02-13,Bayan,Pritong Galunggong,Isda,28,28,60,34,Sunny
+KR-00687,2026-02-13,Bayan,Dinuguan,Baboy,17,,70,40,Sunny
+KR-00688,2026-02-13,Bayan,Lechon Kawali,Baboy,27,27,110,66,Sunny
+KR-00689,2026-02-13,Bayan,Adobong Manok,Manok,37,26,70,38,Sunny
+KR-00690,2026-02-13,Bayan,Pinakbet,Gulay,21,19,55,26,Sunny
+KR-00691,2026-02-13,Palengke,Pinakbet,Gulay,18,13,55,26,Sunny
+KR-00692,2026-02-13,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00693,2026-02-13,Palengke,Bicol Express,Baboy,19,15,80,46,Sunny
+KR-00694,2026-02-13,Palengke,Chopsuey,Gulay,14,12,60,30,Sunny
+KR-00695,2026-02-13,Palengke,Lechon Kawali,Baboy,22,16,110,66,Sunny
+KR-00696,2026-02-13,Palengke,Sinigang na Baboy,Baboy,25,25,85,50,Sunny
+KR-00697,2026-02-13,Palengke,Tortang Talong,Gulay,17,14,45,20,Sunny
+KR-00698,2026-02-13,Palengke,Kare-Kare,Baka,15,12,120,78,Sunny
+KR-00699,2026-02-13,Palengke,Tinolang Manok,Manok,18,16,75,40,Sunny
+KR-00700,2026-02-13,Palengke,Laing,Gulay,14,13,₱50,24,Sunny
+KR-00701,2026-02-14,Bayan,Laing,Gulay,18,18,50,24,Sunny
+KR-00702,2026-02-14,Bayan,Pritong Galunggong,Isda,27,24,60,34,Sunny
+KR-00703,02/14/2026,Bayan,Lechon Kawali,Baboy,26,26,110,66,Sunny
+KR-00704,2026-02-14,Bayan,Sinigang na Baboy,Baboy,28,28,85,50,Sunny
+KR-00705,2026-02-14,Bayan,Dinuguan,Baboy,18,10,70,40,Sunny
+KR-00706,2026-02-14,Bayan,Kare Kare,Baka,20,11,120,78,Sunny
+KR-00707,2026-02-14,Bayan,Menudo,Baboy,27,22,75,44,Sunny
+KR-00708,2026-02-14,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-00709,2026-02-14,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-00710,2026-02-14,Bayan,Adobong Manok,Manok,35,35,70,38,Sunny
+KR-00711,2026-02-14,Palengke,Tinolang Manok,Manok,18,18,₱75,40,Sunny
+KR-00712,2026-02-14,Palengke,Pritong Galunggong,Isda,20,20,60,34,Sunny
+KR-00713,2026-02-14,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00714,2026-02-14,BAYAN,Chopsuey,Gulay,14,14,60,30,Sunny
+KR-00715,2026-02-14,BAYAN,Bicol Express,Baboy,19,19,80,46,Sunny
+KR-00716,2026-02-14,Palengke,Pinakbet,Gulay,16,14,55,26,Sunny
+KR-00717,2026-02-14,Palengke,Dinuguan,Baboy,15,9,70,40,Sunny
+KR-00718,2026-02-14,bayan,Adobong Manok,Manok,28,26,70,38,Sunny
+KR-00719,2026-02-14,Palengke,Kare-Kare,Baka,14,13,120,78,Sunny
+KR-00720,2026-02-14,Palengke,Sinigang na Baboy,Baboy,24,24,85,50,Sunny
+KR-00721,2026-02-16,Bayan,Bicol Express,Baboy,24,22,80,46,Sunny
+KR-00722,2026-02-16,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-00723,02/16/2026,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-00724,2026-02-16,Bayan,Menudo,Baboy,26,24,75,44,Sunny
+KR-00725,2026-02-16,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-00726,2026-02-16,Bayan,Kare-Kare,Baka,20,14,120,78,Sunny
+KR-00727,2026-02-16,Bayan,Laing,Gulay,17,14,50,24,Sunny
+KR-00728,02/16/2026,Bayan,Dinuguan,Baboy,18,11,70,40,Sunny
+KR-00729,2026-02-16,Bayan,Pritong Galunggong,Isda,28,28,60,34,Sunny
+KR-00730,2026-02-16,Bayan,Pinakbet,Gulay,22,22,55,26,Sunny
+KR-00731,2026-02-16,Palengke,Bicol Express,Baboy,19,17,80,46,Sunny
+KR-00732,2026-02-16,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00733,2026-02-16,Palengke,Adobong Manok,Manok,27,27,70,38,Sunny
+KR-00734,2026-02-16,Palengke,Laing,Gulay,15,10,50,24,Sunny
+KR-00735,2026-02-16,Palengke,Menudo,Baboy,21,18,75,44,Sunny
+KR-00736,2026-02-16,bayan,Fried Galunggong,Isda,23,21,60,34,Sunny
+KR-00737,2026-02-16,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00738,2026-02-16,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-00739,2026-02-16,Palengke,Dinuguan,Baboy,15,9,70,40,Sunny
+KR-00740,2026-02-16,Palengke,Sinigang na Baboy,Baboy,25,17,85,50,Sunny
+KR-00741,2026-02-17,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-00742,2026-02-17,Bayan,Menudo,Baboy,26,25,75,44,Sunny
+KR-00743,02/17/2026,Bayan,Laing,Gulay,18,13,50,24,Sunny
+KR-00744,2026-02-17,Bayan,Tinolang Manok,Manok,22,19,75,40,Sunny
+KR-00745,2026-02-17,Bayan,Chopsuey,Gulay,18,18,60,30,Sunny
+KR-00746,2026-02-17,Bayan,Bicol Express,Baboy,21,20,80,46,Sunny
+KR-00747,2026-02-17,Bayan,Sinigang na Baboy,Baboy,29,29,85,50,Sunny
+KR-00748,2026-02-17,Bayan,Pritong Galunggong,Isda,28,25,60,34,Sunny
+KR-00749,2026-02-17,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-00750,2026-02-17,Bayan,Pinakbet,Gulay,20,18,55,26,Sunny
+KR-00751,2026-02-17,Palengke,Sinigang na Baboy,Baboy,22,22,85,50,Sunny
+KR-00752,2026-02-17,Palengke,Bicol Express,Baboy,19,13,80,46,Sunny
+KR-00753,2026-02-17,bayan,Laing,Gulay,15,10,50,24,Sunny
+KR-00754,2026-02-17,Palengke,Dinuguan,Baboy,14,8,70,40,Sunny
+KR-00755,2026-02-17,Palengke,Pinakbet,Gulay,18,16,55,26,Sunny
+KR-00756,2026-02-17,Palengke,Lechon Kawali,Baboy,21,21,110,66,Sunny
+KR-00757,2026-02-17,Palengke,Ginisang Monggo,Gulay,20,19,45,18,Sunny
+KR-00758,2026-02-17,Palengke,Tinolang Manok,Manok,17,16,75,40,Sunny
+KR-00759,2026-02-17,Palengke,Pritong Galunggong,Isda,20,17,60,34,Sunny
+KR-00760,2026-02-17,Palengke,Menudo,Baboy,22,22,75,44,Sunny
+KR-00761,2026-02-18,Bayan,Laing,Gulay,18,10,50,24,Rainy
+KR-00762,2026-02-18,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Rainy
+KR-00763,2026-02-18,Bayan,Ginisang Monggo,Gulay,23,21,45,18,Rainy
+KR-00764,2026-02-18,Bayan,Lechon Kawali,Baboy,26,21,110,66,Rainy
+KR-00765,2026-02-18,Bayan,Kare-Kare,Baka,19,12,120,78,Rainy
+KR-00766,2026-02-18,Bayan,Adobong Manok,Manok,38,23,70,38,Rainy
+KR-00767,2026-02-18,Bayan,Chopsuey,Gulay,18,,60,30,Rainy
+KR-00768,2026-02-18,Bayan,Tinolang Manok,Manok,23,23,75,40,Rainy
+KR-00769,2026-02-18,Bayan,Pinakbet,Gulay,21,18,55,26,Rainy
+KR-00770,2026-02-18,Bayan,Dinuguan,Baboy,19,8,70,40,Rainy
+KR-00771,2026-02-18,Palengke,Pinakbet,Gulay,17,11,55,26,Rainy
+KR-00772,2026-02-18,Palengke,Bicol Express,Baboy,17,12,80,46,Rainy
+KR-00773,2026-02-18,BAYAN,Chopsuey,Gulay,13,11,60,30,Rainy
+KR-00774,2026-02-18,Palengke,Lechon Kawali,Baboy,19,19,110,66,Rainy
+KR-00775,2026-02-18,Bayan Branch,Tinolang Manok,Manok,17,17,₱75,40,Rainy
+KR-00776,2026-02-18,Palengke,Kare-Kare,Baka,14,9,120,78,Rainy
+KR-00777,2026-02-18,Palengke,Pritong Galunggong,Isda,21,16,60,34,Rainy
+KR-00778,2026-02-18,Palengke,Menudo,Baboy,20,13,75,44,Rainy
+KR-00779,2026-02-18,Palengke,Adobong Manok,Manok,28,23,70,38,Rainy
+KR-00780,2026-02-18,Palengke,Laing,Gulay,15,8,50,24,Rainy
+KR-00781,2026-02-19,Bayan,Pinakbet,Gulay,23,20,55,26,Sunny
+KR-00782,2026-02-19,Bayan,Kare-Kare,Baka,20,14,120,78,Sunny
+KR-00783,2026-02-19,Bayan,Adobong Manok,Manok,34,34,70,38,Sunny
+KR-00784,2026-02-19,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00785,2026-02-19,Bayan,Chopsuey,Gulay,19,17,60,30,Sunny
+KR-00786,2026-02-19,Bayan,Tinolang Manok,Manok,24,23,75,40,Sunny
+KR-00787,2026-02-19,Bayan,Dinuguan,Baboy,19,13,70,40,Sunny
+KR-00788,2026-02-19,Bayan,Pritong Galunggong,Isda,27,26,60,34,Sunny
+KR-00789,2026-02-19,Bayan,Lechon Kawali,Baboy,27,27,110,66,Sunny
+KR-00790,2026-02-19,Bayan,Sinigang na Baboy,Baboy,29,29,85,50,Sunny
+KR-00791,2026-02-19,Palengke,Kare-Kare,Baka,15,10,120,78,Sunny
+KR-00792,2026-02-19,Palengke,Laing,Gulay,14,12,50,24,Sunny
+KR-00793,2026-02-19,BAYAN,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00794,2026-02-19,Palengke,Dinuguan,Baboy,15,8,70,40,Sunny
+KR-00795,2026-02-19,Palengke,Sinigang na Baboy,Baboy,25,20,85,50,Sunny
+KR-00796,2026-02-19,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-00797,2026-02-19,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00798,2026-02-19,Palengke,Adobong Manok,Manok,31,30,70,38,Sunny
+KR-00799,2026-02-19,Palengke,Pritong Galunggong,Isda,22,19,60,34,Sunny
+KR-00800,2026-02-19,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-00801,2026-02-20,Bayan,Sinigang na Baboy,Baboy,30,23,85,50,Sunny
+KR-00802,2026-02-20,Bayan,Pritong Galunggong,Isda,25,25,60,34,Sunny
+KR-00803,2026-02-20,Bayan,Ginisang Monggo,Gulay,24,24,45,18,Sunny
+KR-00804,2026-02-20,Bayan,Laing,Gulay,19,12,₱50,24,Sunny
+KR-00805,2026-02-20,Bayan,Tinolang Manok,Manok,22,20,75,40,Sunny
+KR-00806,2026-02-20,Bayan,Chopsuey,Gulay,18,16,60,30,Sunny
+KR-00807,2026-02-20,Bayan,Menudo,Baboy,26,22,75,44,Sunny
+KR-00808,2026-02-20,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00809,2026-02-20,Bayan,Kare Kare,Baka,20,13,120,78,Sunny
+KR-00810,2026-02-20,Bayan,Dinuguan,Baboy,18,9,70,40,Sunny
+KR-00811,2026-02-20,Palengke,Sinigang na Baboy,Baboy,24,20,85,50,Sunny
+KR-00812,2026-02-20,Palengke,Pritong Galunggong,Isda,20,16,60,34,Sunny
+KR-00813,2026-02-20,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-00814,2026-02-20,Palengke,Adobong Manok,Manok,31,27,70,38,Sunny
+KR-00815,2026-02-20,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00816,2026-02-20,Palengke,Pinakbet,Gulay,16,16,55,26,Sunny
+KR-00817,2026-02-20,Palengke,Bicol Express,Baboy,17,16,80,46,Sunny
+KR-00818,2026-02-20,Palengke,Laing,Gulay,14,10,50,24,Sunny
+KR-00819,2026-02-20,Palengke,Kare-Kare,Baka,16,11,120,78,Sunny
+KR-00820,2026-02-20,Palengke,Tinolang Manok,Manok,17,17,75,40,Sunny
+KR-00821,2026-02-21,Bayan,Laing,Gulay,18,18,50,24,Sunny
+KR-00822,2026-02-21,Bayan,Menudo,Baboy,24,24,75,44,Sunny
+KR-00823,2026-02-21,Bayan,Tortang Talong,Gulay,23,23,45,20,Sunny
+KR-00824,2026-02-21,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Sunny
+KR-00825,2026-02-21,Bayan,Lechon Kawali,Baboy,26,23,110,66,Sunny
+KR-00826,2026-02-21,Bayan,Chopsuey,Gulay,18,14,60,30,Sunny
+KR-00827,2026-02-21,Bayan,Pinakbet,Gulay,21,20,55,26,Sunny
+KR-00828,2026-02-21,Bayan,Tinolang Manok,Manok,23,23,75,40,Sunny
+KR-00829,2026-02-21,Bayan,Fried Galunggong,Isda,26,25,60,34,Sunny
+KR-00830,2026-02-21,Bayan,Ginisang Monggo,Gulay,26,26,45,18,Sunny
+KR-00831,2026-02-21,Palengke,Ginisang Monggo,Gulay,19,19,45,18,Sunny
+KR-00832,2026-02-21,Palengke,Sinigang na Baboy,Baboy,24,24,85,50,Sunny
+KR-00833,2026-02-21,Bayan Branch,Menudo,Baboy,21,21,75,44,Sunny
+KR-00834,2026-02-21,Palengke,Tinolang Manok,Manok,17,17,75,40,Sunny
+KR-00835,2026-02-21,Palengke,Lechon Kawali,Baboy,21,21,110,66,Sunny
+KR-00836,2026-02-21,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-00837,2026-02-21,Palengke,adobong manok,Manok,28,28,70,38,Sunny
+KR-00838,2026-02-21,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00839,2026-02-21,Palengke,Chopsuey,Gulay,15,15,60,30,Sunny
+KR-00237,2026-01-17,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00840,2026-02-21,Palengke,Kare-Kare,Baka,15,11,120,78,Sunny
+KR-00841,2026-02-23,Bayan,Dinuguan,Baboy,17,11,70,40,Sunny
+KR-00842,2026-02-23,Bayan,Adobong Manok,Manok,36,26,70,38,Sunny
+KR-00843,2026-02-23,Bayan,Chopsuey,Gulay,18,18,60,30,Sunny
+KR-00844,2026-02-23,Bayan,Bicol Express,Baboy,23,23,80,46,Sunny
+KR-00845,2026-02-23,Bayan,Lechon Kawali,Baboy,27,23,110,66,Sunny
+KR-00846,2026-02-23,Bayan,Pinakbet,Gulay,22,18,₱55,26,Sunny
+KR-00847,2026-02-23,Bayan,Laing,Gulay,19,11,50,24,Sunny
+KR-00848,2026-02-23,Bayan,Pritong Galunggong,Isda,26,20,60,34,Sunny
+KR-00849,2026-02-23,Bayan,Kare-Kare,Baka,20,14,120,78,Sunny
+KR-00850,02/23/2026,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-00851,2026-02-23,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00852,2026-02-23,Palengke,Laing,Gulay,16,10,50,24,Sunny
+KR-00853,2026-02-23,Palengke,Lechon Kawali,Baboy,20,18,110,66,Sunny
+KR-00854,2026-02-23,Palengke,Bicol Express,Baboy,17,17,80,46,Sunny
+KR-00855,02/23/2026,Palengke,Pinakbet,Gulay,18,18,55,26,Sunny
+KR-00856,2026-02-23,Palengke,Adobong Manok,Manok,28,23,₱70,38,Sunny
+KR-00857,2026-02-23,Palengke,Chopsuey,Gulay,15,13,60,30,Sunny
+KR-00858,2026-02-23,Palengke,Menudo,Baboy,22,15,75,44,Sunny
+KR-00859,2026-02-23,Palengke,Kare-Kare,Baka,16,12,120,78,Sunny
+KR-00860,23-Feb-2026,Palengke,Dinuguan,Baboy,14,10,70,40,Sunny
+KR-00861,2026-02-24,Bayan,Sinigang na Baboy,Baboy,28,24,85,50,Sunny
+KR-00862,2026-02-24,Bayan,Adobong Manok,Manok,34,26,70,38,Sunny
+KR-00863,2026-02-24,bayan,Dinuguan,Baboy,17,10,70,40,Sunny
+KR-00864,2026-02-24,Bayan,Bicol Express,Baboy,23,23,80,46,Sunny
+KR-00865,2026-02-24,Bayan,Lechon Kawali,Baboy,27,24,110,66,Sunny
+KR-00866,2026-02-24,Bayan,Pritong Galunggong,Isda,28,28,60,34,Sunny
+KR-00867,2026-02-24,Bayan,Chopsuey,Gulay,18,17,60,30,Sunny
+KR-00868,2026-02-24,Bayan,Kare-Kare,Baka,19,13,120,78,Sunny
+KR-00869,2026-02-24,Bayan,Ginisang Monggo,Gulay,25,,45,18,Sunny
+KR-00870,2026-02-24,Bayan,Laing,Gulay,18,11,50,24,Sunny
+KR-00871,2026-02-24,Palengke,Laing,Gulay,15,9,50,24,Sunny
+KR-00872,2026-02-24,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-00873,2026-02-24,Palengke,Kare-Kare,Baka,15,10,120,78,Sunny
+KR-00874,2026-02-24,Palengke,Tinolang Manok,Manok,19,18,75,40,Sunny
+KR-00875,2026-02-24,Palengke,Chopsuey,Gulay,14,14,60,30,Sunny
+KR-00876,2026-02-24,Palengke,Sinigang na Baboy,Baboy,25,24,85,50,Sunny
+KR-00877,2026-02-24,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-00878,2026-02-24,Palengke,Bicol Express,Baboy,18,16,80,46,Sunny
+KR-00879,2026-02-24,Palengke,Dinuguan,Baboy,15,7,70,40,Sunny
+KR-00880,2026-02-24,Palengke,Pinakbet,Gulay,16,15,55,26,Sunny
+KR-00881,2026-02-25,Bayan,Bicol Express,Baboy,22,22,80,46,Sunny
+KR-00882,2026-02-25,Bayan,Laing,Gulay,19,15,50,24,Sunny
+KR-00883,2026-02-25,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Sunny
+KR-00884,2026-02-25,Bayan,Menudo,Baboy,25,25,75,44,Sunny
+KR-00885,2026-02-25,Bayan,Kare-Kare,Baka,19,12,120,78,Sunny
+KR-00886,2026-02-25,Bayan,Chopsuey,Gulay,18,16,60,30,Sunny
+KR-00887,2026-02-25,Bayan,Tortang Talong,Gulay,22,17,45,20,Sunny
+KR-00888,2026-02-25,Bayan,Tinolang Manok,Manok,23,17,75,40,Sunny
+KR-00889,2026-02-25,Bayan,Pritong Galunggong,Isda,25,25,60,34,Sunny
+KR-00890,2026-02-25,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-00891,2026-02-25,Palengke,Kare-Kare,Baka,16,8,120,78,Sunny
+KR-00892,2026-02-25,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-00893,2026-02-25,Palengke,Tinolang Manok,Manok,19,18,75,40,Sunny
+KR-00894,2026-02-25,Palengke,Sinigang na Baboy,Baboy,23,23,85,50,Sunny
+KR-00895,2026-02-25,Bayan Branch,Laing,Gulay,15,11,50,24,Sunny
+KR-00896,2026-02-25,Palengke,Chopsuey,Gulay,14,11,60,30,Sunny
+KR-00897,2026-02-25,Palengke,Ginisang Monggo,Gulay,19,19,45,18,Sunny
+KR-00898,2026-02-25,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-00899,2026-02-25,Palengke,Pinakbet,Gulay,16,14,55,26,Sunny
+KR-00900,2026-02-25,Palengke,Tortang Talong,Gulay,18,16,45,20,Sunny
+KR-00901,2026-02-26,Bayan,Laing,Gulay,19,12,50,24,Sunny
+KR-00902,2026-02-26,Bayan,Chopsuey,Gulay,19,13,₱60,30,Sunny
+KR-00903,2026-02-26,BAYAN,Dinuguan,Baboy,19,13,70,40,Sunny
+KR-00904,2026-02-26,Bayan,Tinolang Manok,Manok,22,17,75,40,Sunny
+KR-00905,2026-02-26,bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-00906,2026-02-26,Bayan,Menudo,Baboy,27,19,75,44,Sunny
+KR-00907,2026-02-26,Bayan,Sinigang na Baboy,Baboy,31,26,85,50,Sunny
+KR-00908,2026-02-26,Bayan,Pinakbet,Gulay,22,,55,26,Sunny
+KR-00909,2026-02-26,Bayan,Bicol Express,Baboy,24,16,80,46,Sunny
+KR-00910,2026-02-26,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00911,02/26/2026,Palengke,Ginisang Munggo,Gulay,21,21,45,18,Sunny
+KR-00912,2026-02-26,Palengke,Menudo,Baboy,19,17,75,44,Sunny
+KR-00913,2026-02-26,Palengke,Bicol Express,Baboy,18,15,80,46,Sunny
+KR-00914,2026-02-26,Palengke,Adobong Manok,Manok,29,22,70,38,Sunny
+KR-00915,2026-02-26,Palengke,Chopsuey,Gulay,14,14,60,30,Sunny
+KR-00916,02/26/2026,Palengke,Tortang Talong,Gulay,19,16,45,20,Sunny
+KR-00917,2026-02-26,Palengke,Lechon Kawali,Baboy,19,16,110,66,Sunny
+KR-00918,2026-02-26,Palengke,Kare-Kare,Baka,16,11,120,78,Sunny
+KR-00919,2026-02-26,Palengke,Laing,Gulay,16,12,50,24,Sunny
+KR-00920,2026-02-26,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-00921,27-Feb-2026,Bayan,Menudo,Baboy,24,19,75,44,Sunny
+KR-00922,2026-02-27,Bayan,Laing,Gulay,20,12,50,24,Sunny
+KR-00923,2026-02-27,Bayan,Pritong Galunggong,Isda,27,27,60,34,Sunny
+KR-00924,2026-02-27,Bayan,Bicol Express,Baboy,22,17,80,46,Sunny
+KR-00925,2026-02-27,Bayan,Ginisang Monggo,Gulay,26,26,45,18,Sunny
+KR-00926,2026-02-27,Bayan,Kare-Kare,Baka,20,15,120,78,Sunny
+KR-00927,2026-02-27,Bayan,Lechon Kawali,Baboy,25,20,110,66,Sunny
+KR-00928,2026-02-27,Bayan,Tinolang Manok,Manok,22,22,75,40,Sunny
+KR-00929,2026-02-27,Bayan,Pinakbet,Gulay,22,22,55,26,Sunny
+KR-00930,2026-02-27,BAYAN,Dinuguan,Baboy,19,11,70,40,Sunny
+KR-00931,2026-02-27,Palengke,Laing,Gulay,14,14,50,24,Sunny
+KR-00932,2026-02-27,Palengke,Tortang Talong,Gulay,18,16,45,20,Sunny
+KR-00933,2026-02-27,Palengke,Kare-Kare,Baka,15,9,120,78,Sunny
+KR-00934,2026-02-27,Palengke,Tinolang Manok,Manok,19,19,75,40,Sunny
+KR-00935,2026-02-27,Palengke,Chopsuey,Gulay,15,13,60,30,Sunny
+KR-00936,2026-02-27,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-00937,2026-02-27,Palengke,Bicol Express,Baboy,17,17,80,46,Sunny
+KR-00938,2026-02-27,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-00939,2026-02-27,Palengke,Adobong Manok,Manok,30,26,70,38,Sunny
+KR-00940,2026-02-27,Palengke,Pritong Galunggong,Isda,20,20,60,34,Sunny
+KR-00941,2026-02-28,Bayan,Pritong Galunggong,Isda,27,27,60,34,Sunny
+KR-00942,2026-02-28,Bayan,Adobong Manok,Manok,39,36,70,38,Sunny
+KR-00943,2026-02-28,Bayan,Dinuguan,Baboy,18,12,70,40,Sunny
+KR-00944,02/28/2026,Bayan,Lechon Kawali,Baboy,27,26,110,66,Sunny
+KR-00945,2026-02-28,Bayan,Tinolang Manok,Manok,23,20,₱75,40,Sunny
+KR-00946,2026-02-28,Bayan,Pinakbet,Gulay,20,20,55,26,Sunny
+KR-00947,2026-02-28,Bayan,Laing,Gulay,18,,50,24,Sunny
+KR-00948,2026-02-28,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-00949,2026-02-28,Bayan,Menudo,Baboy,27,27,75,44,Sunny
+KR-00950,2026-02-28,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Sunny
+KR-00951,2026-02-28,Palengke,Tortang Talong,Gulay,19,18,45,20,Sunny
+KR-00952,2026-02-28,Palengke,Pinakbet,Gulay,16,13,55,26,Sunny
+KR-00953,2026-02-28,Palengke,Adobong Manok,Manok,28,28,70,38,Sunny
+KR-00145,13-Jan-2026,Bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-00954,02/28/2026,Palengke,Lechon Kawali,Baboy,20,18,110,66,Sunny
+KR-00955,2026-02-28,Palengke,Bicol Express,Baboy,18,17,80,46,Sunny
+KR-00956,2026-02-28,Palengke,Dinuguan,Baboy,15,8,70,40,Sunny
+KR-00957,2026-02-28,Palengke,Kare-Kare,Baka,16,12,120,78,Sunny
+KR-00958,2026-02-28,Palengke,Laing,Gulay,14,10,50,24,Sunny
+KR-00959,2026-02-28,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-00960,28-Feb-2026,Palengke,Sinigang na Baboy,Baboy,25,22,85,50,Sunny
+KR-00961,2026-03-02,Bayan,Pritong Galunggong,Isda,27,20,60,34,Sunny
+KR-00962,2026-03-02,Bayan,Lechon Kawali,Baboy,24,21,110,66,Sunny
+KR-00963,2026-03-02,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-00964,2026-03-02,Bayan,Dinuguan,Baboy,18,10,70,40,Sunny
+KR-00965,2026-03-02,Bayan,Adobong Manok,Manok,37,37,70,38,Sunny
+KR-00966,2026-03-02,Bayan,Menudo,Baboy,27,21,75,44,Sunny
+KR-00967,2026-03-02,Bayan,Tortang Talong,Gulay,23,23,45,20,Sunny
+KR-00968,2026-03-02,Bayan,Pinakbet,Gulay,20,17,55,26,Sunny
+KR-00969,2026-03-02,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-00970,2026-03-02,Bayan,Sinigang na Baboy,Baboy,29,25,85,50,Sunny
+KR-00971,2026-03-02,Palengke,Kare-Kare,Baka,16,7,120,78,Sunny
+KR-00972,2026-03-02,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-00973,2026-03-02,Palengke,Tortang Talong,Gulay,17,14,45,20,Sunny
+KR-00974,2026-03-02,Palengke,Sinigang na Baboy,Baboy,26,19,85,50,Sunny
+KR-00975,03/02/2026,Palengke,Chopsuey,Gulay,14,11,60,30,Sunny
+KR-00976,2026-03-02,Palengke,Ginisang Monggo,Gulay,18,18,45,18,Sunny
+KR-00977,2026-03-02,Bayan Branch,Tinolang Manok,Manok,18,17,75,40,Sunny
+KR-00978,2026-03-02,Palengke,Pinakbet,Gulay,18,15,₱55,26,Sunny
+KR-00979,2026-03-02,Palengke,Menudo,Baboy,21,16,75,44,Sunny
+KR-00980,2026-03-02,Palengke,Pritong Galunggong,Isda,21,20,60,34,Sunny
+KR-00981,2026-03-03,Bayan,Chopsuey,Gulay,17,14,60,30,Rainy
+KR-00982,2026-03-03,Bayan,Ginisang Monggo,Gulay,26,23,45,18,Rainy
+KR-00983,2026-03-03,Bayan,Kare-Kare,Baka,19,10,120,78,Rainy
+KR-00984,2026-03-03,Bayan,Bicol Express,Baboy,22,18,80,46,Rainy
+KR-00985,2026-03-03,Bayan,Tinolang Manok,Manok,23,23,75,40,Rainy
+KR-00986,2026-03-03,Bayan,Menudo,Baboy,27,19,75,44,Rainy
+KR-00987,2026-03-03,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Rainy
+KR-00988,2026-03-03,Bayan,Pinakbet,Gulay,21,15,55,26,Rainy
+KR-00989,2026-03-03,Bayan,Adobong Manok,Manok,35,26,70,38,Rainy
+KR-00990,2026-03-03,Bayan,Pritong Galunggong,Isda,29,16,60,34,Rainy
+KR-00991,2026-03-03,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Rainy
+KR-00992,2026-03-03,Palengke,Adobong Manok,Manok,29,26,70,38,Rainy
+KR-00993,2026-03-03,Palengke,Tortang Talong,Gulay,18,15,45,20,Rainy
+KR-00994,2026-03-03,Palengke,Menudo,Baboy,22,13,₱75,44,Rainy
+KR-00995,2026-03-03,Palengke,Chopsuey,Gulay,14,9,60,30,Rainy
+KR-00996,2026-03-03,Palengke,Laing,Gulay,15,11,₱50,24,Rainy
+KR-00997,2026-03-03,Palengke,Bicol Express,Baboy,19,10,80,46,Rainy
+KR-00998,03/03/2026,Palengke,Pritong Galunggong,Isda,22,18,60,34,Rainy
+KR-00999,2026-03-03,Palengke,Dinuguan,Baboy,14,6,70,40,Rainy
+KR-01000,2026-03-03,Palengke,Tinolang Manok,Manok,18,18,₱75,40,Rainy
+KR-01001,2026-03-04,bayan,Dinuguan,Baboy,18,7,70,40,Rainy
+KR-01002,2026-03-04,BAYAN,Chopsuey,Gulay,19,13,60,30,Rainy
+KR-01003,2026-03-04,Bayan,Sinigang na Baboy,Baboy,28,28,85,50,Rainy
+KR-01004,2026-03-04,Bayan,Kare-Kare,Baka,19,8,120,78,Rainy
+KR-01005,2026-03-04,Bayan,Pritong Galunggong,Isda,27,18,60,34,Rainy
+KR-01006,2026-03-04,Bayan,Pinakbet,Gulay,22,17,55,26,Rainy
+KR-01007,2026-03-04,Bayan,Laing,Gulay,20,10,50,24,Rainy
+KR-01008,2026-03-04,Bayan,Menudo,Baboy,26,20,75,44,Rainy
+KR-01009,03/04/2026,Bayan,Tortang Talong,Gulay,23,17,45,20,Rainy
+KR-01010,2026-03-04,Bayan,Tinolang Manok,Manok,23,23,75,40,Rainy
+KR-01011,2026-03-04,Palengke,Bicol Express,Baboy,18,16,80,46,Rainy
+KR-01012,2026-03-04,Palengke,Lechon Kawali,Baboy,21,16,110,66,Rainy
+KR-01013,2026-03-04,Palengke,Pritong Galunggong,Isda,20,13,60,34,Rainy
+KR-01014,2026-03-04,Palengke,Tinolang Manok,Manok,17,17,75,40,Rainy
+KR-01015,2026-03-04,Palengke,Ginisang Monggo,Gulay,21,20,45,18,Rainy
+KR-01016,2026-03-04,Palengke,Kare-Kare,Baka,16,9,120,78,Rainy
+KR-01017,2026-03-04,Palengke,Adobong Manok,Manok,28,18,70,38,Rainy
+KR-01018,2026-03-04,Palengke,Laing,Gulay,16,10,50,24,Rainy
+KR-01019,2026-03-04,Palengke,Tortang Talong,Gulay,18,12,45,20,Rainy
+KR-01020,2026-03-04,Palengke,Menudo,Baboy,20,14,75,44,Rainy
+KR-01021,2026-03-05,Bayan,Lechon Kawali,Baboy,24,,110,66,Sunny
+KR-01022,2026-03-05,bayan,Dinuguan,Baboy,18,10,70,40,Sunny
+KR-01023,2026-03-05,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-01024,2026-03-05,Bayan,Tinolang Manok,Manok,22,22,75,40,Sunny
+KR-01025,2026-03-05,Bayan,Pritong Galunggong,Isda,27,27,60,34,Sunny
+KR-01026,2026-03-05,Bayan,Laing,Gulay,19,16,50,24,Sunny
+KR-01027,2026-03-05,Bayan,Chopsuey,Gulay,18,18,60,30,Sunny
+KR-01028,2026-03-05,Bayan,Adobong Manok,Manok,37,32,70,38,Sunny
+KR-01029,2026-03-05,Bayan,Kare-Kare,Baka,18,14,120,78,Sunny
+KR-01030,2026-03-05,Bayan,Ginisang Monggo,Gulay,26,26,45,18,Sunny
+KR-01031,2026-03-05,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-01032,2026-03-05,Palengke,Kare-Kare,Baka,15,8,120,78,Sunny
+KR-01033,2026-03-05,Palengke,Sinigang na Baboy,Baboy,24,18,85,50,Sunny
+KR-01034,2026-03-05,Palengke,Dinuguan,Baboy,15,8,70,40,Sunny
+KR-01035,2026-03-05,Palengke,Bicol Express,Baboy,18,18,80,46,Sunny
+KR-01036,2026-03-05,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-01037,2026-03-05,Palengke,Laing,Gulay,15,10,50,24,Sunny
+KR-01038,2026-03-05,Palengke,Fried Galunggong,Isda,21,19,60,34,Sunny
+KR-01039,2026-03-05,Palengke,Lechon Kawali,Baboy,20,20,110,66,Sunny
+KR-01040,2026-03-05,Palengke,Tortang Talong,Gulay,19,19,45,20,Sunny
+KR-01041,2026-03-06,Bayan,Adobong Manok,Manok,37,26,70,38,Sunny
+KR-01042,2026-03-06,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-01043,2026-03-06,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-01044,2026-03-06,Bayan,Bicol Express,Baboy,21,18,80,46,Sunny
+KR-01045,2026-03-06,Bayan,Laing,Gulay,19,14,50,24,Sunny
+KR-01046,2026-03-06,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-01047,2026-03-06,Bayan,Menudo,Baboy,27,21,75,44,Sunny
+KR-01048,2026-03-06,Bayan,Sinigang na Baboy,Baboy,28,28,85,50,Sunny
+KR-01049,2026-03-06,Bayan,Pritong Galunggong,Isda,27,27,60,34,Sunny
+KR-01050,2026-03-06,Bayan,Tinolang Manok,Manok,23,23,75,40,Sunny
+KR-01051,2026-03-06,Palengke,Dinuguan,Baboy,14,9,70,40,Sunny
+KR-01052,2026-03-06,Palengke,Laing,Gulay,15,9,50,24,Sunny
+KR-01053,2026-03-06,Palengke,Adobong Manok,Manok,30,28,70,38,Sunny
+KR-01054,2026-03-06,Palengke,Chopsuey,Gulay,15,15,60,30,Sunny
+KR-01055,2026-03-06,Palengke,Ginisang Monggo,Gulay,19,19,45,18,Sunny
+KR-01056,2026-03-06,Palengke,Menudo,Baboy,22,16,75,44,Sunny
+KR-01057,2026-03-06,Palengke,Kare-Kare,Baka,15,11,120,78,Sunny
+KR-01058,2026-03-06,Palengke,Bicol Express,Baboy,19,19,80,46,Sunny
+KR-01059,2026-03-06,Palengke,Tinolang Manok,Manok,17,17,75,40,Sunny
+KR-01060,2026-03-06,Palengke,Sinigang na Baboy,Baboy,24,24,85,50,Sunny
+KR-01061,2026-03-07,Bayan,Dinuguan,Baboy,18,10,70,40,Rainy
+KR-01062,2026-03-07,Bayan,Bicol Express,Baboy,21,16,80,46,Rainy
+KR-01063,2026-03-07,Bayan,Chopsuey,Gulay,19,17,₱60,30,Rainy
+KR-01064,2026-03-07,Bayan,Pinakbet,Gulay,21,19,55,26,Rainy
+KR-01065,2026-03-07,Bayan,Adobong Manok,Manok,38,35,70,38,Rainy
+KR-01066,2026-03-07,Bayan,Laing,Gulay,17,13,50,24,Rainy
+KR-01067,2026-03-07,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Rainy
+KR-01068,2026-03-07,Bayan,Menudo,Baboy,24,24,75,44,Rainy
+KR-01069,2026-03-07,Bayan,Lechon Kawali,Baboy,24,24,110,66,Rainy
+KR-01070,2026-03-07,Bayan,Kare-Kare,Baka,18,13,120,78,Rainy
+KR-01071,2026-03-07,Palengke,Laing,Gulay,15,10,50,24,Rainy
+KR-01072,2026-03-07,Palengke,Monggo,Gulay,21,21,45,18,Rainy
+KR-01073,2026-03-07,Palengke,Chopsuey,Gulay,15,13,60,30,Rainy
+KR-01074,2026-03-07,Palengke,Pinakbet,Gulay,17,12,55,26,Rainy
+KR-01075,2026-03-07,Palengke,Tortang Talong,Gulay,18,13,45,20,Rainy
+KR-01076,2026-03-07,Palengke,Kare-Kare,Baka,14,11,120,78,Rainy
+KR-01077,2026-03-07,Palengke,Dinuguan,Baboy,15,7,70,40,Rainy
+KR-01078,2026-03-07,Palengke,Tinolang Manok,Manok,17,17,75,40,Rainy
+KR-01079,2026-03-07,Palengke,Sinigang na Baboy,Baboy,25,25,85,50,Rainy
+KR-01080,2026-03-07,Palengke,Adobong Manok,Manok,30,29,70,38,Rainy
+KR-01081,2026-03-09,Bayan,Adobong Manok,Manok,39,39,70,38,Sunny
+KR-01082,2026-03-09,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Sunny
+KR-01083,2026-03-09,Bayan,Pinakbet,Gulay,20,15,55,26,Sunny
+KR-01084,2026-03-09,Bayan,Tortang Talong,Gulay,24,24,45,20,Sunny
+KR-01085,2026-03-09,Bayan,Laing,Gulay,19,17,50,24,Sunny
+KR-01086,09-Mar-2026,Bayan,Lechon Kawali,Baboy,26,21,110,66,Sunny
+KR-01087,2026-03-09,Bayan,Bicol Express,Baboy,23,16,80,46,Sunny
+KR-01088,03/09/2026,Bayan,Chopsuey,Gulay,17,15,60,30,Sunny
+KR-01089,2026-03-09,Bayan,Tinolang Manok,Manok,24,17,75,40,Sunny
+KR-01090,2026-03-09,Bayan,Dinuguan,Baboy,19,11,70,40,Sunny
+KR-01091,2026-03-09,Palengke,Tinolang Manok,Manok,18,15,75,40,Sunny
+KR-01092,2026-03-09,Palengke,Pritong Galunggong,Isda,21,19,60,34,Sunny
+KR-01093,2026-03-09,Palengke,Laing,Gulay,15,11,50,24,Sunny
+KR-01094,2026-03-09,Palengke,Menudo,Baboy,21,21,75,44,Sunny
+KR-01095,2026-03-09,Palengke,Tortang Talong,Gulay,17,14,45,20,Sunny
+KR-01096,2026-03-09,Bayan Branch,Bicol Express,Baboy,18,18,80,46,Sunny
+KR-01097,2026-03-09,Palengke,adobong manok,Manok,29,26,70,38,Sunny
+KR-01098,2026-03-09,Palengke,Kare-Kare,Baka,15,11,120,78,Sunny
+KR-01099,2026-03-09,Palengke,Lechon Kawali,Baboy,21,19,110,66,Sunny
+KR-01100,2026-03-09,Palengke,Pinakbet,Gulay,16,15,55,26,Sunny
+KR-01101,2026-03-10,Bayan,Adobong Manok,Manok,38,30,70,38,Sunny
+KR-01102,2026-03-10,BAYAN,Tortang Talong,Gulay,23,19,45,20,Sunny
+KR-01103,2026-03-10,Bayan,Lechon Kawali,Baboy,25,25,110,66,Sunny
+KR-01104,2026-03-10,Bayan,Ginisang Monggo,Gulay,24,24,45,18,Sunny
+KR-01105,2026-03-10,Bayan,Sinigang na Baboy,Baboy,31,22,85,50,Sunny
+KR-01106,2026-03-10,bayan,Pinakbet,Gulay,22,18,55,26,Sunny
+KR-01107,2026-03-10,Bayan,Kare-Kare,Baka,19,9,120,78,Sunny
+KR-01108,2026-03-10,Bayan,Bicol Express,Baboy,21,21,₱80,46,Sunny
+KR-01109,2026-03-10,Bayan,Dinuguan,Baboy,19,9,70,40,Sunny
+KR-01110,2026-03-10,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-01111,2026-03-10,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-01112,2026-03-10,Palengke,Laing,Gulay,15,11,50,24,Sunny
+KR-01113,2026-03-10,Palengke,Dinuguan,Baboy,14,9,₱70,40,Sunny
+KR-01114,2026-03-10,Palengke,Menudo,Baboy,21,17,75,44,Sunny
+KR-01115,2026-03-10,Palengke,Pinakbet,Gulay,16,16,55,26,Sunny
+KR-01116,2026-03-10,Palengke,Pritong Galunggong,Isda,22,18,60,34,Sunny
+KR-01117,2026-03-10,Palengke,Kare-Kare,Baka,15,12,120,78,Sunny
+KR-01118,2026-03-10,Palengke,Sinigang na Baboy,Baboy,23,19,₱85,50,Sunny
+KR-01119,2026-03-10,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-01120,2026-03-10,Palengke,Tinolang Manok,Manok,17,16,75,40,Sunny
+KR-01121,2026-03-11,Bayan,Tinolang Manok,Manok,24,23,75,40,Sunny
+KR-01122,2026-03-11,Bayan,Menudo,Baboy,28,21,75,44,Sunny
+KR-01123,2026-03-11,Bayan,Dinuguan,Baboy,19,9,70,40,Sunny
+KR-01124,2026-03-11,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-01125,2026-03-11,Bayan,Pinakbet,Gulay,21,19,55,26,Sunny
+KR-01126,2026-03-11,Bayan,Lechon Kawali,Baboy,26,26,110,66,Sunny
+KR-01127,2026-03-11,Bayan,Chopsuey,Gulay,18,13,60,30,Sunny
+KR-01128,2026-03-11,Bayan,Kare-Kare,Baka,20,12,120,78,Sunny
+KR-01129,03/11/2026,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-01130,2026-03-11,Bayan,Adobong Manok,Manok,39,29,70,38,Sunny
+KR-01131,2026-03-11,Palengke,Adobong Manok,Manok,31,26,₱70,38,Sunny
+KR-01132,2026-03-11,Palengke,Tortang Talong,Gulay,18,14,45,20,Sunny
+KR-01133,2026-03-11,Palengke,Lechon Kawali,Baboy,20,17,110,66,Sunny
+KR-01134,2026-03-11,Palengke,Pinakbet,Gulay,16,14,55,26,Sunny
+KR-01135,2026-03-11,Palengke,Bicol Express,Baboy,18,18,80,46,Sunny
+KR-01136,2026-03-11,Palengke,Menudo,Baboy,19,16,75,44,Sunny
+KR-01137,2026-03-11,Palengke,Chopsuey,Gulay,14,14,60,30,Sunny
+KR-01138,2026-03-11,Palengke,Laing,Gulay,15,9,50,24,Sunny
+KR-01139,2026-03-11,Palengke,Sinigang na Baboy,Baboy,25,25,85,50,Sunny
+KR-01140,2026-03-11,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-01141,2026-03-12,Bayan,Laing,Gulay,18,12,50,24,Sunny
+KR-01142,2026-03-12,Bayan,Adobong Manok,Manok,34,,70,38,Sunny
+KR-01143,2026-03-12,Bayan,Dinuguan,Baboy,18,11,70,40,Sunny
+KR-01144,2026-03-12,Bayan,Sinigang na Baboy,Baboy,31,29,85,50,Sunny
+KR-01145,2026-03-12,Bayan,Bicol Express,Baboy,21,18,80,46,Sunny
+KR-01146,2026-03-12,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-01147,2026-03-12,Bayan,Kare-Kare,Baka,19,11,120,78,Sunny
+KR-01148,2026-03-12,Bayan,Pritong Galunggong,Isda,28,20,60,34,Sunny
+KR-01149,2026-03-12,Bayan,Lechon Kawali,Baboy,24,21,110,66,Sunny
+KR-01150,2026-03-12,Bayan,Menudo,Baboy,25,25,₱75,44,Sunny
+KR-01151,2026-03-12,Palengke,Sinigang na Baboy,Baboy,24,22,85,50,Sunny
+KR-01152,2026-03-12,Palengke,Bicol Express,Baboy,19,19,80,46,Sunny
+KR-01153,2026-03-12,Palengke,Pritong Galunggong,Isda,20,16,60,34,Sunny
+KR-01154,2026-03-12,Palengke,Dinuguan,Baboy,15,9,70,40,Sunny
+KR-01155,2026-03-12,Palengke,Tinolang Manok,Manok,19,19,75,40,Sunny
+KR-01156,2026-03-12,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-01157,2026-03-12,Palengke,Adobong Manok,Manok,28,27,70,38,Sunny
+KR-01158,2026-03-12,Palengke,Pinakbet,Gulay,16,13,55,26,Sunny
+KR-01159,2026-03-12,Palengke,Laing,Gulay,15,9,50,24,Sunny
+KR-01160,2026-03-12,Palengke,Menudo,Baboy,20,17,75,44,Sunny
+KR-01161,2026-03-13,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-01162,2026-03-13,Bayan,Fried Galunggong,Isda,28,24,60,34,Sunny
+KR-01163,2026-03-13,Bayan,Laing,Gulay,20,12,50,24,Sunny
+KR-01164,2026-03-13,Bayan,Dinuguan,Baboy,17,12,70,40,Sunny
+KR-01165,2026-03-13,Bayan,Kare-Kare,Baka,19,10,120,78,Sunny
+KR-01166,2026-03-13,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-01167,2026-03-13,Bayan,Chopsuey,Gulay,18,18,60,30,Sunny
+KR-01168,2026-03-13,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-01169,2026-03-13,Bayan,Tortang Talong,Gulay,21,18,45,20,Sunny
+KR-01170,2026-03-13,Bayan,Bicol Express,Baboy,24,16,80,46,Sunny
+KR-01171,2026-03-13,Palengke,Tortang Talong,Gulay,19,16,45,20,Sunny
+KR-01172,2026-03-13,Palengke,Menudo,Baboy,20,19,75,44,Sunny
+KR-01173,2026-03-13,Bayan Branch,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-01174,2026-03-13,Palengke,adobong manok,Manok,30,26,70,38,Sunny
+KR-01175,2026-03-13,Palengke,Lechon Kawali,Baboy,21,18,110,66,Sunny
+KR-01176,2026-03-13,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-01177,2026-03-13,Palengke,Bicol Express,Baboy,17,17,80,46,Sunny
+KR-01178,13-Mar-2026,Palengke,Dinuguan,Baboy,15,9,70,40,Sunny
+KR-01179,2026-03-13,Palengke,Karekare,Baka,15,10,120,78,Sunny
+KR-01180,2026-03-13,Palengke,Pinakbet,Gulay,16,12,55,26,Sunny
+KR-01181,2026-03-14,Bayan,Kare-Kare,Baka,18,16,120,78,Sunny
+KR-01182,03/14/2026,Bayan,Tortang Talong,Gulay,24,24,45,20,Sunny
+KR-01183,2026-03-14,Bayan,Chopsuey,Gulay,17,17,60,30,Sunny
+KR-01184,2026-03-14,Bayan,Ginisang Monggo,Gulay,24,24,45,18,Sunny
+KR-01185,2026-03-14,bayan,Menudo,Baboy,26,26,75,44,Sunny
+KR-01186,2026-03-14,Bayan,Laing,Gulay,17,17,50,24,Sunny
+KR-01187,2026-03-14,bayan,Pinakbet,Gulay,21,21,55,26,Sunny
+KR-01188,2026-03-14,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-01189,2026-03-14,bayan,Pritong Galunggong,Isda,25,25,60,34,Sunny
+KR-01190,2026-03-14,Bayan,Dinuguan,Baboy,17,15,70,40,Sunny
+KR-01191,2026-03-14,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-01192,03/14/2026,Palengke,Pinakbet,Gulay,17,14,55,26,Sunny
+KR-01193,2026-03-14,Palengke,Lechon Kawali,Baboy,21,21,110,66,Sunny
+KR-01194,2026-03-14,Palengke,Chopsuey,Gulay,14,14,60,30,Sunny
+KR-01195,2026-03-14,Palengke,Kare-Kare,Baka,15,10,120,78,Sunny
+KR-01196,2026-03-14,bayan,Dinuguan,Baboy,14,11,70,40,Sunny
+KR-01197,2026-03-14,Palengke,Laing,Gulay,15,11,50,24,Sunny
+KR-01198,2026-03-14,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-01199,2026-03-14,Palengke,Tinolang Manok,Manok,19,19,75,40,Sunny
+KR-01200,03/14/2026,Palengke,adobong manok,Manok,30,30,70,38,Sunny
+KR-01201,2026-03-16,Bayan,Tinolang Manok,Manok,22,22,75,40,Sunny
+KR-01202,2026-03-16,Bayan,Ginisang Monggo,Gulay,24,24,45,18,Sunny
+KR-01203,2026-03-16,Bayan,Pinakbet,Gulay,22,21,55,26,Sunny
+KR-01204,2026-03-16,Bayan,Lechon Kawali,Baboy,26,26,₱110,66,Sunny
+KR-01205,2026-03-16,Bayan,Chopsuey,Gulay,19,18,60,30,Sunny
+KR-01206,03/16/2026,Bayan Branch,Adobong Manok,Manok,36,28,₱70,38,Sunny
+KR-01207,2026-03-16,Bayan,Bicol Express,Baboy,22,18,80,46,Sunny
+KR-01208,2026-03-16,Bayan,Tortang Talong,Gulay,23,18,45,20,Sunny
+KR-01209,2026-03-16,Bayan,Laing,Gulay,19,11,50,24,Sunny
+KR-01210,2026-03-16,Bayan,Dinuguan,Baboy,19,11,70,40,Sunny
+KR-01211,2026-03-16,Palengke,Laing,Gulay,16,10,50,24,Sunny
+KR-01212,2026-03-16,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-01213,2026-03-16,Palengke,Chopsuey,Gulay,15,14,60,30,Sunny
+KR-01214,2026-03-16,Palengke,Menudo,Baboy,21,17,75,44,Sunny
+KR-01215,2026-03-16,Palengke,Pinakbet,Gulay,18,11,55,26,Sunny
+KR-01216,2026-03-16,Palengke,Kare-Kare,Baka,16,12,120,78,Sunny
+KR-01217,2026-03-16,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-01218,2026-03-16,Palengke,Adobong Manok,Manok,29,29,70,38,Sunny
+KR-01219,2026-03-16,Palengke,Sinigang na Baboy,Baboy,26,23,85,50,Sunny
+KR-01220,16-Mar-2026,Palengke,Bicol Express,Baboy,18,15,80,46,Sunny
+KR-01221,2026-03-17,Bayan,Pritong Galunggong,Isda,29,20,60,34,Sunny
+KR-01222,2026-03-17,BAYAN,Bicol Express,Baboy,22,21,80,46,Sunny
+KR-01223,2026-03-17,Bayan,Kare-Kare,Baka,19,9,120,78,Sunny
+KR-01224,2026-03-17,Bayan,Tortang Talong,Gulay,22,21,45,20,Sunny
+KR-01225,2026-03-17,Bayan,Adobong Manok,Manok,34,34,70,38,Sunny
+KR-01226,2026-03-17,Bayan,Laing,Gulay,18,14,50,24,Sunny
+KR-01227,2026-03-17,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-01228,03/17/2026,bayan,Sinigang na Baboy,Baboy,29,23,85,50,Sunny
+KR-01229,2026-03-17,Bayan,Pinakbet,Gulay,22,22,55,26,Sunny
+KR-01230,2026-03-17,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-01231,2026-03-17,Palengke,Sinigang na Baboy,Baboy,25,22,85,50,Sunny
+KR-01232,2026-03-17,Palengke,Adobong Manok,Manok,28,24,70,38,Sunny
+KR-01233,2026-03-17,Palengke,Tinolang Manok,Manok,18,17,75,40,Sunny
+KR-01234,2026-03-17,Palengke,Tortang Talong,Gulay,17,13,45,20,Sunny
+KR-01235,2026-03-17,Palengke,Laing,Gulay,16,10,50,24,Sunny
+KR-01236,2026-03-17,Palengke,Chopsuey,Gulay,14,12,₱60,30,Sunny
+KR-01237,2026-03-17,Palengke,Menudo,Baboy,22,20,75,44,Sunny
+KR-01238,2026-03-17,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-01239,2026-03-17,Palengke,Kare-Kare,Baka,16,8,120,78,Sunny
+KR-01240,2026-03-17,Palengke,Bicol Express,Baboy,18,18,80,46,Sunny
+KR-01241,18-Mar-2026,Bayan,Laing,Gulay,20,14,₱50,24,Sunny
+KR-01242,2026-03-18,Bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-01243,2026-03-18,Bayan,Lechon Kawali,Baboy,26,21,110,66,Sunny
+KR-01244,2026-03-18,Bayan,Fried Galunggong,Isda,26,26,60,34,Sunny
+KR-01245,2026-03-18,Bayan,Sinigang na Baboy,Baboy,29,24,85,50,Sunny
+KR-01246,03/18/2026,Bayan,Chopsuey,Gulay,19,18,60,30,Sunny
+KR-01247,2026-03-18,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-01248,2026-03-18,Bayan,Pinakbet,Gulay,21,21,55,26,Sunny
+KR-01249,2026-03-18,Bayan,Tinolang Manok,Manok,21,20,75,40,Sunny
+KR-01250,2026-03-18,Bayan,Kare-Kare,Baka,20,10,120,78,Sunny
+KR-01251,2026-03-18,Palengke,Chopsuey,Gulay,14,10,60,30,Sunny
+KR-01252,2026-03-18,Palengke,Fried Galunggong,Isda,20,20,60,34,Sunny
+KR-01253,2026-03-18,Palengke,Adobong Manok,Manok,30,24,70,38,Sunny
+KR-01254,2026-03-18,Palengke,Bicol Express,Baboy,17,16,80,46,Sunny
+KR-01255,2026-03-18,Bayan Branch,Pinakbet,Gulay,17,13,55,26,Sunny
+KR-01256,2026-03-18,BAYAN,Sinigang na Baboy,Baboy,23,20,85,50,Sunny
+KR-01257,2026-03-18,Palengke,Menudo,Baboy,21,21,₱75,44,Sunny
+KR-01258,2026-03-18,Palengke,Lechon Kawali,Baboy,22,15,110,66,Sunny
+KR-01259,2026-03-18,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-01260,2026-03-18,Palengke,Dinuguan,Baboy,15,8,70,40,Sunny
+KR-01261,2026-03-19,Bayan,Kare Kare,Baka,18,15,120,78,Sunny
+KR-01262,2026-03-19,Bayan,Pritong Galunggong,Isda,27,23,60,34,Sunny
+KR-01263,2026-03-19,Bayan,Lechon Kawali,Baboy,25,25,110,66,Sunny
+KR-01264,2026-03-19,Bayan,Pinakbet,Gulay,21,14,55,26,Sunny
+KR-01265,2026-03-19,Bayan,Tortang Talong,Gulay,21,17,45,20,Sunny
+KR-01266,2026-03-19,bayan,Menudo,Baboy,26,20,₱75,44,Sunny
+KR-01267,2026-03-19,Bayan,Laing,Gulay,19,11,50,24,Sunny
+KR-01268,2026-03-19,Bayan,Sinigang na Baboy,Baboy,31,31,85,50,Sunny
+KR-01269,2026-03-19,Bayan,Dinuguan,Baboy,19,22,70,40,Sunny
+KR-01270,2026-03-19,Bayan,Bicol Express,Baboy,21,21,80,46,Sunny
+KR-01271,2026-03-19,Palengke,Bicol Express,Baboy,18,13,80,46,Sunny
+KR-01272,2026-03-19,Palengke,Monggo,Gulay,21,21,45,18,Sunny
+KR-01273,2026-03-19,Bayan Branch,Tinolang Manok,Manok,18,17,75,40,Sunny
+KR-01274,2026-03-19,Palengke,Sinigang na Baboy,Baboy,23,23,85,50,Sunny
+KR-01275,2026-03-19,Palengke,Laing,Gulay,15,13,50,24,Sunny
+KR-01276,2026-03-19,Palengke,Lechon Kawali,Baboy,22,22,110,66,Sunny
+KR-01277,2026-03-19,Palengke,Menudo,Baboy,21,21,75,44,Sunny
+KR-01278,2026-03-19,Palengke,Adobong Manok,Manok,30,23,70,38,Sunny
+KR-01279,2026-03-19,Palengke,Chopsuey,Gulay,14,14,60,30,Sunny
+KR-01280,2026-03-19,Palengke,Karekare,Baka,14,8,120,78,Sunny
+KR-01281,2026-03-20,Bayan,Bicol Express,Baboy,24,23,80,46,Sunny
+KR-01282,2026-03-20,Bayan,Lechon Kawali,Baboy,27,22,110,66,Sunny
+KR-01283,2026-03-20,Bayan,Adobong Manok,Manok,36,36,70,38,Sunny
+KR-01284,2026-03-20,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-01285,2026-03-20,Bayan,Chopsuey,Gulay,18,16,60,30,Sunny
+KR-01286,03/20/2026,BAYAN,Pritong Galunggong,Isda,26,26,60,34,Sunny
+KR-01287,2026-03-20,Bayan,Menudo,Baboy,25,25,75,44,Sunny
+KR-01288,2026-03-20,Bayan,Laing,Gulay,18,12,50,24,Sunny
+KR-01289,2026-03-20,Bayan,Sinigang na Baboy,Baboy,29,29,85,50,Sunny
+KR-01290,2026-03-20,Bayan,Kare-Kare,Baka,18,14,120,78,Sunny
+KR-01291,2026-03-20,bayan,Menudo,Baboy,21,21,75,44,Sunny
+KR-01292,2026-03-20,Palengke,Pritong Galunggong,Isda,23,17,60,34,Sunny
+KR-01293,2026-03-20,Palengke,Tortang Talong,Gulay,18,17,45,20,Sunny
+KR-01294,2026-03-20,Palengke,Sinigang na Baboy,Baboy,22,22,85,50,Sunny
+KR-01295,2026-03-20,Palengke,Kare-Kare,Baka,15,8,120,78,Sunny
+KR-00176,2026-01-14,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-01296,2026-03-20,Palengke,Laing,Gulay,16,10,50,24,Sunny
+KR-01297,2026-03-20,Palengke,Tinolang Manok,Manok,18,13,75,40,Sunny
+KR-01298,2026-03-20,Palengke,Dinuguan,Baboy,14,17,70,40,Sunny
+KR-01299,2026-03-20,Palengke,Pinakbet,Gulay,16,14,55,26,Sunny
+KR-01300,2026-03-20,Palengke,Bicol Express,Baboy,18,13,80,46,Sunny
+KR-01301,2026-03-21,Bayan,Pritong Galunggong,Isda,26,26,60,34,Sunny
+KR-01302,2026-03-21,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Sunny
+KR-01303,2026-03-21,Bayan,Kare-Kare,Baka,19,17,120,78,Sunny
+KR-01304,2026-03-21,Bayan,Chopsuey,Gulay,18,18,60,30,Sunny
+KR-01305,2026-03-21,Bayan,Adobong Manok,Manok,39,36,70,38,Sunny
+KR-01306,2026-03-21,Bayan,Bicol Express,Baboy,23,19,80,46,Sunny
+KR-01307,2026-03-21,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-01308,2026-03-21,Bayan,Tortang Talong,Gulay,22,19,45,20,Sunny
+KR-01309,2026-03-21,Bayan,Laing,Gulay,17,16,50,24,Sunny
+KR-01310,2026-03-21,Bayan,Menudo,Baboy,26,26,75,44,Sunny
+KR-01311,2026-03-21,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-01312,2026-03-21,Palengke,Sinigang na Baboy,Baboy,25,25,85,50,Sunny
+KR-01313,2026-03-21,Palengke,Pinakbet,Gulay,18,18,55,26,Sunny
+KR-01314,2026-03-21,Palengke,Pritong Galunggong,Isda,22,22,60,34,Sunny
+KR-01315,2026-03-21,Palengke,Lechon Kawali,Baboy,21,21,110,66,Sunny
+KR-01316,2026-03-21,Palengke,Kare-Kare,Baka,16,12,120,78,Sunny
+KR-01317,2026-03-21,Palengke,Adobong Manok,Manok,29,29,70,38,Sunny
+KR-01318,2026-03-21,Palengke,Tortang Talong,Gulay,17,17,45,20,Sunny
+KR-01319,2026-03-21,Palengke,Bicol Express,Baboy,19,19,80,46,Sunny
+KR-01320,2026-03-21,Palengke,Laing,Gulay,15,14,50,24,Sunny
+KR-01321,2026-03-23,Bayan,Sinigang na Baboy,Baboy,31,27,85,50,Sunny
+KR-01322,2026-03-23,Bayan,Ginisang Monggo,Gulay,24,24,₱45,18,Sunny
+KR-01323,2026-03-23,Bayan,Tinolang Manok,Manok,22,17,75,40,Sunny
+KR-01324,2026-03-23,Bayan,Bicol Express,Baboy,21,17,80,46,Sunny
+KR-01325,2026-03-23,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-01326,2026-03-23,Bayan,Tortang Talong,Gulay,23,23,45,20,Sunny
+KR-01327,2026-03-23,Bayan,Menudo,Baboy,26,22,75,44,Sunny
+KR-01328,2026-03-23,Bayan,Pritong Galunggong,Isda,27,24,60,34,Sunny
+KR-01329,2026-03-23,Bayan,Pinakbet,Gulay,22,16,55,26,Sunny
+KR-01330,2026-03-23,Bayan,Dinuguan,Baboy,17,12,70,40,Sunny
+KR-01331,2026-03-23,Palengke,Ginisang Monggo,Gulay,19,19,45,18,Sunny
+KR-01332,2026-03-23,Palengke,Lechon Kawali,Baboy,22,18,110,66,Sunny
+KR-01333,2026-03-23,Palengke,Sinigang na Baboy,Baboy,23,20,85,50,Sunny
+KR-01334,2026-03-23,Palengke,Tortang Talong,Gulay,18,18,45,20,Sunny
+KR-01335,2026-03-23,Palengke,Kare-Kare,Baka,16,8,120,78,Sunny
+KR-01336,2026-03-23,Palengke,Chopsuey,Gulay,15,13,60,30,Sunny
+KR-01337,2026-03-23,Palengke,Bicol Express,Baboy,19,16,80,46,Sunny
+KR-01338,03/23/2026,Bayan Branch,Menudo,Baboy,19,18,75,44,Sunny
+KR-01339,03/23/2026,Palengke,Laing,Gulay,15,11,50,24,Sunny
+KR-01340,2026-03-23,Palengke,Dinuguan,Baboy,15,10,70,40,Sunny
+KR-01341,2026-03-24,Bayan,Tinolang Manok,Manok,21,19,75,40,Sunny
+KR-01342,03/24/2026,Bayan,Pinakbet,Gulay,22,21,₱55,26,Sunny
+KR-01343,2026-03-24,Bayan,Adobong Manok,Manok,35,35,70,38,Sunny
+KR-01344,2026-03-24,Bayan,Laing,Gulay,18,12,50,24,Sunny
+KR-01345,2026-03-24,Bayan,Pritong Galunggong,Isda,28,24,60,34,Sunny
+KR-01346,2026-03-24,bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-01347,2026-03-24,Bayan,Lechon Kawali,Baboy,24,24,110,66,Sunny
+KR-01348,2026-03-24,Bayan,Dinuguan,Baboy,17,9,70,40,Sunny
+KR-01349,2026-03-24,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Sunny
+KR-01350,2026-03-24,Bayan,Karekare,Baka,18,12,120,78,Sunny
+KR-01351,2026-03-24,Palengke,Menudo,Baboy,22,17,75,44,Sunny
+KR-01352,2026-03-24,Palengke,Adobong Manok,Manok,28,22,70,38,Sunny
+KR-01353,2026-03-24,Palengke,Dinuguan,Baboy,15,9,70,40,Sunny
+KR-01354,2026-03-24,Palengke,Tortang Talong,Gulay,17,15,45,20,Sunny
+KR-01355,2026-03-24,Palengke,Bicol Express,Baboy,18,18,80,46,Sunny
+KR-01356,2026-03-24,Palengke,Pritong Galunggong,Isda,20,20,60,34,Sunny
+KR-01357,2026-03-24,Palengke,Karekare,Baka,15,9,120,78,Sunny
+KR-01358,2026-03-24,BAYAN,Ginisang Monggo,Gulay,21,18,45,18,Sunny
+KR-01359,2026-03-24,Palengke,Laing,Gulay,15,9,50,24,Sunny
+KR-01360,2026-03-24,Palengke,Sinigang na Baboy,Baboy,24,19,85,50,Sunny
+KR-01361,25-Mar-2026,Bayan,Bicol Express,Baboy,22,19,80,46,Sunny
+KR-01362,2026-03-25,Bayan,Laing,Gulay,18,15,50,24,Sunny
+KR-01363,03/25/2026,Bayan,Lechon Kawali,Baboy,26,20,110,66,Sunny
+KR-01364,2026-03-25,Bayan,Kare-Kare,Baka,20,11,120,78,Sunny
+KR-01365,2026-03-25,Bayan,Sinigang na Baboy,Baboy,29,28,85,50,Sunny
+KR-01366,2026-03-25,Bayan Branch,Adobong Manok,Manok,36,27,70,38,Sunny
+KR-01367,2026-03-25,Bayan,Tortang Talong,Gulay,22,22,45,20,Sunny
+KR-01368,2026-03-25,Bayan Branch,Tinolang Manok,Manok,23,23,75,40,Sunny
+KR-01369,2026-03-25,Bayan,Chopsuey,Gulay,19,14,60,30,Sunny
+KR-01370,2026-03-25,Bayan,Ginisang Monggo,Gulay,25,25,45,18,Sunny
+KR-01371,2026-03-25,Palengke,Adobong Manok,Manok,28,26,70,38,Sunny
+KR-01372,2026-03-25,Palengke,Tinolang Manok,Manok,18,18,75,40,Sunny
+KR-01373,03/25/2026,Palengke,Menudo,Baboy,20,20,75,44,Sunny
+KR-01374,2026-03-25,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-01375,2026-03-25,Palengke,Kare-Kare,Baka,15,11,120,78,Sunny
+KR-01376,2026-03-25,Palengke,Laing,Gulay,16,14,50,24,Sunny
+KR-01377,2026-03-25,Palengke,Chopsuey,Gulay,15,11,60,30,Sunny
+KR-01378,2026-03-25,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-01379,2026-03-25,Palengke,Dinuguan,Baboy,15,10,70,40,Sunny
+KR-01380,2026-03-25,Palengke,Bicol Express,Baboy,18,15,80,46,Sunny
+KR-01381,2026-03-26,Bayan,Adobong Manok,Manok,37,37,70,38,Sunny
+KR-01382,2026-03-26,Bayan,Laing,Gulay,19,12,50,24,Sunny
+KR-01383,2026-03-26,Bayan,Menudo,Baboy,27,27,75,44,Sunny
+KR-01384,2026-03-26,Bayan,Dinuguan,Baboy,19,11,70,40,Sunny
+KR-01385,2026-03-26,Bayan,Pritong Galunggong,Isda,26,26,60,34,Sunny
+KR-01386,2026-03-26,Bayan,Kare-Kare,Baka,20,14,120,78,Sunny
+KR-01387,2026-03-26,bayan,Lechon Kawali,Baboy,27,27,110,66,Sunny
+KR-01388,2026-03-26,Bayan,Tinolang Manok,Manok,21,21,75,40,Sunny
+KR-01389,2026-03-26,Bayan,Pinakbet,Gulay,20,20,55,26,Sunny
+KR-01390,2026-03-26,Bayan,Tortang Talong,Gulay,21,21,45,20,Sunny
+KR-01391,2026-03-26,Palengke,Menudo,Baboy,22,17,75,44,Sunny
+KR-01392,2026-03-26,Palengke,Dinuguan,Baboy,15,21,70,40,Sunny
+KR-01393,2026-03-26,BAYAN,Bicol Express,Baboy,17,15,80,46,Sunny
+KR-01394,2026-03-26,Palengke,Ginisang Monggo,Gulay,21,21,₱45,18,Sunny
+KR-01395,2026-03-26,Palengke,Laing,Gulay,15,14,₱50,24,Sunny
+KR-01396,2026-03-26,Palengke,Fried Galunggong,Isda,22,17,60,34,Sunny
+KR-01397,03/26/2026,BAYAN,Kare-Kare,Baka,16,10,120,78,Sunny
+KR-01398,2026-03-26,Palengke,Lechon Kawali,Baboy,19,19,110,66,Sunny
+KR-01399,2026-03-26,Bayan Branch,Adobong Manok,Manok,28,23,70,38,Sunny
+KR-01400,2026-03-26,Palengke,Tinolang Manok,Manok,17,17,75,40,Sunny
+KR-01401,2026-03-27,Bayan,Menudo,Baboy,24,24,75,44,Sunny
+KR-01402,2026-03-27,Bayan,Tinolang Manok,Manok,22,22,75,40,Sunny
+KR-01403,2026-03-27,Bayan,Pritong Galunggong,Isda,26,26,60,34,Sunny
+KR-01404,2026-03-27,Bayan,Bicol Express,Baboy,23,16,80,46,Sunny
+KR-01405,2026-03-27,Bayan,Tortang Talong,Gulay,21,20,45,20,Sunny
+KR-01406,2026-03-27,Bayan,Sinigang na Baboy,Baboy,30,30,85,50,Sunny
+KR-01407,2026-03-27,Bayan,Laing,Gulay,20,15,50,24,Sunny
+KR-01408,2026-03-27,Bayan,Ginisang Monggo,Gulay,23,23,45,18,Sunny
+KR-01409,2026-03-27,Bayan,Chopsuey,Gulay,18,15,60,30,Sunny
+KR-01410,2026-03-27,Bayan,Pinakbet,Gulay,21,19,55,26,Sunny
+KR-01411,2026-03-27,Palengke,Lechon Kawali,Baboy,19,15,110,66,Sunny
+KR-01412,27-Mar-2026,Palengke,Kare-Kare,Baka,15,12,120,78,Sunny
+KR-01413,2026-03-27,Palengke,Menudo,Baboy,22,15,75,44,Sunny
+KR-01414,03/27/2026,Palengke,Tortang Talong,Gulay,19,19,45,20,Sunny
+KR-01415,2026-03-27,Palengke,Ginisang Monggo,Gulay,20,20,45,18,Sunny
+KR-01416,2026-03-27,Palengke,Dinuguan,Baboy,15,8,70,40,Sunny
+KR-01417,2026-03-27,Palengke,Bicol Express,Baboy,18,18,80,46,Sunny
+KR-01418,2026-03-27,Palengke,Laing,Gulay,14,14,50,24,Sunny
+KR-01419,2026-03-27,Palengke,Chopsuey,Gulay,15,15,60,30,Sunny
+KR-01420,2026-03-27,Palengke,Sinigang na Baboy,Baboy,24,20,85,50,Sunny
+KR-01421,2026-03-28,Bayan,Bicol Express,Baboy,24,19,80,46,Sunny
+KR-01422,2026-03-28,Bayan,Menudo,Baboy,27,25,75,44,Sunny
+KR-01423,2026-03-28,Bayan,Adobong Manok,Manok,37,37,70,38,Sunny
+KR-01424,2026-03-28,Bayan,Pritong Galunggong,Isda,25,25,60,34,Sunny
+KR-01425,2026-03-28,Bayan,Dinuguan,Baboy,18,14,70,40,Sunny
+KR-01426,2026-03-28,Bayan,Chopsuey,Gulay,18,15,60,30,Sunny
+KR-01427,2026-03-28,Bayan,Tortang Talong,Gulay,23,23,45,20,Sunny
+KR-01428,2026-03-28,Bayan,Sinigang na Baboy,Baboy,29,29,85,50,Sunny
+KR-01429,2026-03-28,Bayan,Kare Kare,Baka,19,15,120,78,Sunny
+KR-01430,2026-03-28,Bayan,Pinakbet,Gulay,21,20,55,26,Sunny
+KR-01431,2026-03-28,Palengke,Sinigang na Baboy,Baboy,24,24,85,50,Sunny
+KR-01432,2026-03-28,bayan,Menudo,Baboy,22,22,75,44,Sunny
+KR-01433,2026-03-28,Palengke,Pritong Galunggong,Isda,21,21,60,34,Sunny
+KR-01434,2026-03-28,Palengke,Ginisang Monggo,Gulay,21,21,45,18,Sunny
+KR-01435,28-Mar-2026,Palengke,Chopsuey,Gulay,15,15,60,30,Sunny
+KR-01436,2026-03-28,Palengke,Kare-Kare,Baka,16,11,120,78,Sunny
+KR-01437,2026-03-28,Palengke,Laing,Gulay,15,14,50,24,Sunny
+KR-01438,2026-03-28,BAYAN,Bicol Express,Baboy,17,17,80,46,Sunny
+KR-01439,2026-03-28,Palengke,Pinakbet,Gulay,18,18,55,26,Sunny
+KR-01440,2026-03-28,Palengke,Dinuguan,Baboy,15,11,70,40,Sunny
