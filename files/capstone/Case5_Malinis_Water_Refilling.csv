@@ -1,0 +1,1483 @@
+﻿Delivery_ID,Order_Date,Order_Time,Barangay,Customer_Type,Gallons,Price_per_Gallon,Rider,Promised_Time,Delivered_Time,Containers_Returned
+WR-00001,2026-01-05,09:53,Bagong Silang,Household,1,25,Rider Jun,10:53,10:19,1
+WR-00002,2026-01-05,17:33,Sta. Lucia,Sari-sari Store,7,22,Rider Boyet,18:33,18:23,7
+WR-00003,2026-01-05,10:58,San Roque,Household,1,25,Rider Boyet,11:58,11:13,1
+WR-00004,2026-01-05,16:38,San Roque,Household,2,25,Rider Jun,17:38,17:31,2
+WR-00005,2026-01-05,15:47,Mayamot,Household,3,25,Rider Jun,16:47,16:38,3
+WR-00006,2026-01-05,18:28,Dela Paz,Sari-sari Store,6,22,Rider Jun,19:28,19:38,1
+WR-00007,01/05/2026,08:17,Bagong Silang,Sari-sari Store,5,22,Rider Jun,09:17,09:05,5
+WR-00008,2026-01-05,11:03,Dela Paz,Household,3,25,Rider Boyet,12:03,12:05,3
+WR-00009,2026-01-05,16:13,San Roque,Household,1,25,Rider Jun,17:13,05:02 PM,1
+WR-00010,2026-01-05,18:16,Mayamot,Household,3,25,Rider Boyet,19:16,19:33,3
+WR-00011,01/05/2026,09:26,Bagong Silang,Sari-sari Store,7,22,Rider Jun,10:26,10:20 AM,6
+WR-00012,2026-01-05,10:25,San Roque,Household,3,25,Rider Boyet,11:25,10:32,3
+WR-00013,2026-01-05,11:23,San Roque,Household,3,25,Rider Boyet,12:23,12:04,3
+WR-00014,2026-01-05,15:20,Bagong Silang,Household,1,25,Rider Boyet,16:20,15:47,1
+WR-00015,2026-01-05,11:09,San Roque,Household,3,25,Rider Boyet,12:09,11:45,3
+WR-00016,2026-01-05,17:09,Inarawan,Household,3,25,Rider Jun,18:09,18:37,3
+WR-00017,2026-01-05,11:40,Bagong Silang,Household,3,25,Rider Jun,12:40,12:42 PM,3
+WR-00018,2026-01-05,11:51,Bagong Silang,Household,3,25,Rider Boyet,12:51,12:45,3
+WR-00019,01/05/2026,16:12,Dela Paz,Sari-sari Store,6,22,Rider Boyet,17:12,16:26,6
+WR-00020,05-Jan-2026,18:03,San Roque,Household,3,25,Rider Jun,19:03,19:17,3
+WR-00021,2026-01-06,12:54,STA. LUCIA,Household,2,25,Rider Jun,13:54,14:05,2
+WR-00022,2026-01-06,17:54,Dela Paz,Household,3,25,Rider Boyet,18:54,06:55 PM,3
+WR-00023,2026-01-06,09:04,Dela Paz,Household,1,25,Rider Boyet,10:04,09:42,1
+WR-00024,2026-01-06,08:52,Dela Paz,Household,3,25,Rider Boyet,09:52,09:32,3
+WR-00025,2026-01-06,11:29,San Roque,Household,1,25,Rider Boyet,12:29,12:09,1
+WR-00026,01/06/2026,18:06,Dela Paz,Household,2,25,Rider Boyet,19:06,19:01,2
+WR-00027,06-Jan-2026,11:31,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,12:31,12:40,8
+WR-00028,2026-01-06,12:59,Inarawan,Office,6,22,Rider Boyet,13:59,14:26,6
+WR-00029,2026-01-06,08:48,Dela Paz,Household,2,25,Rider Jun,09:48,09:34,2
+WR-00030,2026-01-06,14:23,Dela Paz,Sari-sari Store,6,22,Rider Boyet,15:23,14:43,6
+WR-00031,2026-01-06,12:14,Brgy. Sta. Lucia,Sari-sari Store,5,22,Rider Boyet,13:14,01:02 PM,5
+WR-00032,2026-01-06,11:51,San Roque,Household,1,25,Rider Jun,12:51,13:10,1
+WR-00033,2026-01-06,16:51,Bagong Silang,Household,2,25,Rider Jun,17:51,17:16,2
+WR-00034,2026-01-06,10:40,Inarawan,Household,3,25,Rider Jun,11:40,11:50,3
+WR-00035,2026-01-06,10:06,Sta. Lucia,Household,2,25,Rider Boyet,11:06,10:13,2
+WR-00036,2026-01-06,09:11,Dela Paz,Sari-sari Store,7,22,Rider Jun,10:11,10:08,4
+WR-00037,2026-01-06,15:42,Dela Paz,Household,2,25,Rider Jun,16:42,16:40,2
+WR-00038,2026-01-06,17:56,Dela Paz,Household,2,25,Rider Boyet,18:56,18:45,1
+WR-00039,2026-01-06,11:02,Dela Paz,Sari-sari Store,7,22,Rider Jun,12:02,12:07,7
+WR-00040,2026-01-07,12:46,Inarawan,Sari-sari Store,3,22,Rider Boyet,13:46,13:54,1
+WR-00041,2026-01-07,11:15,San Roque,Household,2,25,Rider Jun,12:15,12:05,2
+WR-00042,2026-01-07,12:34,Bagong Silang,Household,3,25,Rider Jun,13:34,13:33,3
+WR-00043,2026-01-07,18:19,Dela Paz,Sari-sari Store,4,22,Rider Jun,19:19,19:43,3
+WR-00044,2026-01-07,19:07,Dela Paz,Household,2,25,Rider Jun,20:07,19:45,2
+WR-00045,2026-01-07,12:43,Bagong Silang,Sari-sari Store,3,22,Rider Jun,13:43,01:50 PM,2
+WR-00046,2026-01-07,13:44,Bagong Silang,Office,9,22,Rider Jun,14:44,14:36,9
+WR-00047,2026-01-07,18:47,Sta. Lucia,Sari-sari Store,7,22,Rider Boyet,19:47,19:58,3
+WR-00048,07-Jan-2026,12:10,Inarawan,Sari-sari Store,3,22,Rider Boyet,13:10,13:17,3
+WR-00049,01/07/2026,07:36,Dela Paz,Household,1,25,Rider Boyet,08:36,07:55,0
+WR-00050,2026-01-07,08:21,Sta. Lucia,Sari-sari Store,4,22,Rider Jun,09:21,09:04,4
+WR-00051,2026-01-07,17:35,Bagong Silang,Sari-sari Store,6,22,Rider Jun,18:35,18:54,5
+WR-00052,2026-01-07,18:43,San Roque,Household,1,25,Rider Jun,19:43,19:35,1
+WR-00053,2026-01-07,17:38,San Roque,Sari-sari Store,6,22,Rider Jun,18:38,18:59,3
+WR-00054,2026-01-07,10:57,DELA PAZ,Household,3,25,Rider Boyet,11:57,11:18,3
+WR-00055,2026-01-07,16:36,Sta. Lucia,Household,2,25,Rider Boyet,17:36,17:13,2
+WR-00056,2026-01-07,13:22,BAGONG SILANG,Household,1,25,Rider Boyet,14:22,13:54,1
+WR-00057,2026-01-07,17:09,Sta. Lucia,Household,2,25,Rider Jun,18:09,18:20,2
+WR-00058,2026-01-07,17:17,Dela Paz,Household,3,25,Rider Jun,18:17,18:46,3
+WR-00059,2026-01-07,12:29,Mayamot,Office,6,22,Rider Boyet,13:29,13:35,4
+WR-00060,2026-01-08,12:13,Dela Paz,Office,9,22,Rider Boyet,13:13,13:21,9
+WR-00061,2026-01-08,08:03,Sta. Lucia,Household,3,25,Rider Jun,09:03,08:56,3
+WR-00637,2026-02-09,19:07,Dela Paz,Sari-sari Store,5,22,Rider Jun,20:07,19:34,2
+WR-00062,2026-01-08,12:13,Dela Paz,Household,2,25,Rider Boyet,13:13,12:55,2
+WR-00063,2026-01-08,16:58,Mayamot,Household,2,25,Rider Jun,17:58,17:52,2
+WR-00064,2026-01-08,09:04,San Roque,Household,3,25,Rider Boyet,10:04,09:35,3
+WR-00065,2026-01-08,08:26,Bagong Silang,Sari-sari Store,6,22,Rider Boyet,09:26,08:50,6
+WR-00066,2026-01-08,11:50,Dela Paz,Sari-sari Store,6,22,Rider Boyet,12:50,12:56,6
+WR-00067,2026-01-08,09:03,Sta. Lucia,Household,3,25,Rider Jun,10:03,09:58,3
+WR-00068,2026-01-08,12:59,San Roque,Household,2,25,Rider Boyet,13:59,13:49,1
+WR-00069,2026-01-08,18:10,Sta. Lucia,Sari-sari Store,3,22,Rider Jun,19:10,19:09,1
+WR-00070,2026-01-08,09:32,San Roque,Sari-sari Store,8,22,Rider Jun,10:32,10:22,7
+WR-00071,2026-01-08,18:15,Brgy. San Roque,Household,,25,Rider Jun,19:15,19:37,1
+WR-00072,2026-01-08,09:56,Sta. Lucia,Office,7,22,Rider Jun,10:56,10:49,7
+WR-00073,2026-01-08,16:39,Sta. Lucia,Household,1,25,Rider Jun,17:39,17:30,0
+WR-00074,2026-01-08,12:08,Mayamot,Sari-sari Store,4,22,Rider Jun,13:08,13:28,4
+WR-00075,2026-01-08,19:01,Inarawan,Office,5,22,Rider Boyet,20:01,19:36,5
+WR-00076,2026-01-08,16:15,Dela Paz,Household,1,25,Rider Jun,17:15,16:59,1
+WR-00077,2026-01-08,18:11,San Roque,Household,2,25,Rider Boyet,19:11,19:20,2
+WR-00078,2026-01-09,10:01,Sta. Lucia,Household,3,25,Rider Boyet,11:01,10:41,3
+WR-00079,2026-01-09,18:05,Dela Paz,Household,3,25,Rider Boyet,19:05,19:08,3
+WR-00080,2026-01-09,14:05,San Roque,Household,,25,Rider Jun,15:05,14:34,3
+WR-00081,2026-01-09,07:37,Dela Paz,Household,3,25,Rider Jun,08:37,08:32,3
+WR-00082,2026-01-09,15:55,Inarawan,Sari-sari Store,5,22,Rider Boyet,16:55,16:52,5
+WR-00083,2026-01-09,18:20,Sta. Lucia,Household,3,25,Rider Boyet,19:20,19:19,3
+WR-00084,2026-01-09,18:31,Dela Paz,Household,2,25,Rider Jun,19:31,19:47,2
+WR-00085,2026-01-09,11:15,Mayamot,Office,5,22,Rider Jun,12:15,12:49,5
+WR-00086,2026-01-09,15:49,Sta. Lucia,Household,3,25,Rider Boyet,16:49,16:24,3
+WR-00087,2026-01-09,17:02,San Roque,Household,1,25,Rider Jun,18:02,18:15,1
+WR-00088,2026-01-09,14:20,Bagong Silang,Household,2,25,Rider Jun,15:20,14:49,2
+WR-00089,2026-01-09,15:24,San Roque,Household,2,25,Rider Jun,16:24,15:57,2
+WR-00090,2026-01-09,17:33,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,18:33,18:26,5
+WR-00091,2026-01-09,12:05,Mayamot,Household,3,25,Rider Boyet,13:05,13:22,3
+WR-00092,2026-01-09,12:21,Dela Paz,Household,3,25,Rider Boyet,13:21,13:05,3
+WR-00093,09-Jan-2026,08:26,Sta. Lucia,Household,1,25,Rider Boyet,09:26,08:41,1
+WR-00094,2026-01-09,11:42,Sta. Lucia,Sari-sari Store,4,22,Rider Boyet,12:42,12:54,4
+WR-00095,2026-01-09,12:19,San Roque,Office,9,22,Rider Jun,13:19,13:26,9
+WR-00096,2026-01-10,16:04,Mayamot,Household,3,25,Rider Jun,17:04,16:48,3
+WR-00097,2026-01-10,17:19,San Roque,Household,2,25,Rider Jun,18:19,18:23,2
+WR-00098,2026-01-10,08:33,San Roque,Household,2,25,Rider Jun,09:33,09:17,2
+WR-00099,2026-01-10,18:42,San Roque,Sari-sari Store,8,22,Rider Boyet,19:42,19:44,8
+WR-00100,2026-01-10,12:02,Mayamot,Household,3,25,Rider Boyet,13:02,13:06,3
+WR-00101,2026-01-10,08:10,Sta Lucia,Household,3,25,Rider Boyet,09:10,08:36,3
+WR-00102,2026-01-10,09:37,Mayamot,Office,4,22,Rider Boyet,10:37,10:05,4
+WR-00103,01/10/2026,16:39,Mayamot,Sari-sari Store,5,22,Rider Boyet,17:39,05:20 PM,5
+WR-00104,2026-01-10,12:59,Bagong Silang,Household,2,25,Rider Boyet,13:59,13:51,2
+WR-00105,2026-01-10,12:04,Mayamot,Sari-sari Store,7,22,Rider Jun,13:04,13:42,7
+WR-00106,2026-01-10,08:51,Sta. Lucia,Household,3,25,Rider Jun,09:51,09:47,3
+WR-00107,2026-01-10,10:45,Bagong Silang,Sari-sari Store,5,22,Rider Jun,11:45,11:30,5
+WR-00108,2026-01-10,17:20,Inarawan,Office,9,22,Rider Jun,18:20,19:06,9
+WR-00109,2026-01-10,11:40,San Roque,Office,8,22,Rider Jun,12:40,12:51,8
+WR-00110,2026-01-10,12:51,Inarawan,Household,2,25,Rider Boyet,13:51,14:00,2
+WR-00111,2026-01-10,10:37,Bagong Silang,Household,3,25,Rider Boyet,11:37,10:54,2
+WR-00112,10-Jan-2026,13:48,Bagong Silang,Office,5,22,Rider Jun,14:48,14:46,5
+WR-00113,2026-01-10,17:09,DELA PAZ,Sari-sari Store,3,22,Rider Boyet,18:09,18:14,3
+WR-00114,2026-01-10,09:27,San Roque,Household,1,25,Rider Jun,10:27,10:08,1
+WR-00115,2026-01-10,18:58,Dela Paz,Sari-sari Store,7,22,Rider Boyet,19:58,20:12,7
+WR-00116,2026-01-10,12:05,Mayamot,Sari-sari Store,5,22,Rider Jun,13:05,13:20,5
+WR-00117,2026-01-10,17:52,Dela Paz,Household,3,25,Rider Boyet,18:52,18:48,3
+WR-00118,2026-01-10,13:18,Dela Paz,Sari-sari Store,3,22,Rider Jun,14:18,01:58 PM,2
+WR-00119,2026-01-10,15:12,Bagong Silang,Sari-sari Store,8,22,Rider Boyet,16:12,15:41,8
+WR-00120,2026-01-11,16:28,Inarawan,Office,6,22,Rider Boyet,17:28,17:01,6
+WR-00121,2026-01-11,13:56,MAYAMOT,Sari-sari Store,8,22,Rider Jun,14:56,14:40,2
+WR-00122,2026-01-11,08:16,Inarawan,Sari-sari Store,7,22,Rider Jun,09:16,09:31,7
+WR-00123,2026-01-11,10:17,Dela Paz,Household,1,25,Rider Jun,11:17,11:08,1
+WR-00124,2026-01-11,18:58,Mayamot,Household,1,25,Rider Jun,19:58,20:17,1
+WR-00125,2026-01-11,17:55,Bagong Silang,Household,1,25,Rider Jun,18:55,18:54,0
+WR-00126,2026-01-11,10:35,San Roque,Household,2,25,Rider Boyet,11:35,11:06,2
+WR-00127,2026-01-11,16:25,Mayamot,Sari-sari Store,7,22,Rider Jun,17:25,17:34,5
+WR-00128,2026-01-11,10:27,Dela Paz,Sari-sari Store,7,22,Rider Boyet,11:27,10:42,7
+WR-00129,2026-01-11,18:17,Inarawan,Sari-sari Store,3,22,Rider Jun,19:17,19:53,2
+WR-00130,2026-01-11,19:17,Sta. Lucia,Household,1,25,Rider Jun,20:17,20:14,1
+WR-00131,2026-01-12,18:41,Sta. Lucia,Household,2,25,Rider Jun,19:41,20:06,2
+WR-00132,2026-01-12,13:13,San Roque,Sari-sari Store,7,22,Rider Jun,14:13,13:40,7
+WR-00133,2026-01-12,09:36,Inarawan,Office,4,22,Rider Jun,10:36,10:40,4
+WR-00134,2026-01-12,19:45,Mayamot,Household,2,25,Rider Jun,20:45,20:47,2
+WR-00135,2026-01-12,12:06,Mayamot,Sari-sari Store,5,22,Rider Jun,13:06,13:40,3
+WR-00136,2026-01-12,17:18,Dela Paz,Office,7,22,Rider Jun,18:18,18:20,7
+WR-00137,2026-01-12,16:47,Mayamot,Household,2,25,Rider Jun,17:47,17:43,2
+WR-00138,12-Jan-2026,16:30,Inarawan,Office,7,22,Rider Jun,17:30,17:19,7
+WR-00328,2026-01-22,12:30,San Roque,Office,9,22,Rider Boyet,13:30,13:27,9
+WR-00139,2026-01-12,12:12,Dela Paz,Household,1,25,Rider Jun,13:12,13:10,1
+WR-00140,2026-01-12,12:10,Sta. Lucia,Office,9,22,Rider Jun,13:10,13:24,9
+WR-00141,2026-01-12,18:12,Mayamot,Sari-sari Store,6,22,Rider Boyet,19:12,19:13,5
+WR-00142,2026-01-12,09:06,Dela Paz,Household,1,25,Rider Jun,10:06,09:51,0
+WR-00143,2026-01-12,13:28,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,14:28,13:58,8
+WR-00144,2026-01-12,17:21,San Roque,Household,3,25,Rider Boyet,18:21,18:24,3
+WR-00145,2026-01-12,17:47,Dela Paz,Household,3,25,Rider Jun,18:47,18:48,3
+WR-00146,2026-01-12,10:18,San Roque,Household,2,25,Rider Boyet,11:18,10:58,2
+WR-00147,2026-01-12,17:57,San Roque,Sari-sari Store,3,22,Rider Boyet,18:57,19:07,3
+WR-00148,2026-01-12,09:04,San Roque,Sari-sari Store,4,22,Rider Boyet,10:04,09:23,4
+WR-00149,2026-01-12,08:02,Mayamot,Sari-sari Store,4,22,Rider Jun,09:02,08:57 AM,4
+WR-00150,2026-01-13,17:02,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,18:02,18:22,5
+WR-00151,2026-01-13,10:41,Bagong Silang,Household,1,25,Rider Jun,11:41,11:37,1
+WR-00152,2026-01-13,10:29,Inarawan,Household,2,25,Rider Jun,11:29,11:36,2
+WR-00153,2026-01-13,14:08,Inarawan,Sari-sari Store,5,22,Rider Jun,15:08,15:12,0
+WR-00154,2026-01-13,12:34,Bagong Silang,Household,3,25,Rider Jun,13:34,13:31,3
+WR-00155,2026-01-13,18:03,Bagong Silang,Sari-sari Store,4,22,Rider Boyet,19:03,06:43 PM,1
+WR-00502,2026-02-01,10:38,Bagong Silang,Household,3,25,Rider Boyet,11:38,10:54,3
+WR-00156,2026-01-13,11:39,San Roque,Office,7,22,Rider Jun,12:39,13:02,7
+WR-00157,2026-01-13,14:21,San Roque,Sari-sari Store,7,22,Rider Boyet,15:21,14:35,7
+WR-00158,2026-01-13,14:55,Bagong Silang,Household,1,25,Rider Jun,15:55,15:49,1
+WR-00159,2026-01-13,09:58,San Roque,Household,1,25,Rider Jun,10:58,10:27 AM,1
+WR-00160,2026-01-13,18:40,Mayamot,Household,3,25,Rider Jun,19:40,20:05,3
+WR-00161,2026-01-13,17:51,Bagong Silang,Household,2,25,Rider Boyet,18:51,18:52,2
+WR-00162,2026-01-13,12:07,Sta. Lucia,Household,2,25,Rider Boyet,13:07,13:02,2
+WR-00163,2026-01-13,15:44,Inarawan,Household,1,25,Rider Jun,16:44,16:59,1
+WR-00164,2026-01-13,18:03,Bagong Silang,Household,1,25,Rider Jun,19:03,19:29,1
+WR-00165,2026-01-13,11:58,Bagong Silang,Sari-sari Store,8,22,Rider Jun,12:58,01:00 PM,8
+WR-00166,2026-01-13,17:30,Inarawan,Household,3,25,Rider Boyet,18:30,18:38,3
+WR-00167,2026-01-13,17:41,Inarawan,Household,2,25,Rider Jun,18:41,19:16,2
+WR-00168,2026-01-14,13:24,Inarawan,Household,2,25,Rider Jun,14:24,14:44,2
+WR-00169,2026-01-14,15:24,Mayamot,Sari-sari Store,5,22,Rider Jun,16:24,16:17,0
+WR-00170,2026-01-14,09:24,Bagong Silang,Household,2,25,Rider Boyet,10:24,09:59,2
+WR-00171,2026-01-14,10:58,Inarawan,Household,1,25,Rider Jun,11:58,11:56 AM,1
+WR-00172,2026-01-14,12:20,Bagong Silang,Sari-sari Store,8,22,Rider Jun,13:20,13:35,8
+WR-00173,2026-01-14,10:39,Sta. Lucia,Household,3,25,Rider Jun,11:39,11:31,3
+WR-00174,2026-01-14,08:22,San Roque,Household,3,25,Rider Jun,09:22,09:06,3
+WR-00175,2026-01-14,09:06,Brgy. Dela Paz,Sari-sari Store,3,22,Rider Jun,10:06,09:34,3
+WR-00176,2026-01-14,11:55,Mayamot,Household,1,25,Rider Boyet,12:55,13:17,1
+WR-00177,2026-01-14,13:21,Dela Paz,Household,2,25,Rider Jun,14:21,14:16,2
+WR-00178,2026-01-14,11:33,San Roque,Household,2,25,Rider Jun,12:33,12:47,2
+WR-00179,2026-01-14,17:59,San Roque,Sari-sari Store,5,22,Rider Jun,18:59,18:58,5
+WR-00180,2026-01-14,11:57,San Roque,Office,6,22,Rider Boyet,12:57,13:05,6
+WR-00181,2026-01-14,16:45,Dela Paz,Household,3,25,Rider Jun,17:45,17:16,3
+WR-00182,01/14/2026,12:55,Mayamot,Office,7,22,Rider Jun,13:55,14:24,7
+WR-00183,2026-01-14,14:30,Sta. Lucia,Office,5,22,Rider Boyet,15:30,14:47,5
+WR-00184,2026-01-14,13:55,Dela Paz,Household,1,25,Rider Jun,14:55,14:53,1
+WR-00185,2026-01-14,10:04,Sta. Lucia,Household,3,25,Rider Boyet,11:04,10:15,3
+WR-00186,2026-01-15,07:37,Sta. Lucia,Sari-sari Store,3,22,Rider Jun,08:37,08:13,1
+WR-00187,2026-01-15,18:07,Sta. Lucia,Household,2,25,Rider Jun,19:07,19:01,2
+WR-00188,2026-01-15,07:09,Mayamot,Household,2,25,Rider Jun,08:09,07:50,2
+WR-00189,2026-01-15,15:51,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,16:51,16:29,7
+WR-00190,2026-01-15,09:59,Inarawan,Household,2,25,Rider Jun,10:59,11:15,2
+WR-00191,2026-01-15,13:36,Bagong Silang,Household,3,25,Rider Boyet,14:36,13:58,3
+WR-00192,2026-01-15,12:39,Dela Paz,Office,7,22,Rider Jun,13:39,13:48,7
+WR-00193,2026-01-15,18:23,Inarawan,Sari-sari Store,8,22,Rider Jun,19:23,20:03,8
+WR-00194,2026-01-15,13:20,Mayamot,Household,1,25,Rider Jun,14:20,14:16,1
+WR-00195,2026-01-15,12:29,Mayamot,Household,1,25,Rider Boyet,13:29,13:42,1
+WR-00196,2026-01-15,17:30,Sta. Lucia,Household,3,25,Rider Jun,18:30,18:56,3
+WR-00197,2026-01-15,11:17,Sta. Lucia,Household,2,25,Rider Jun,12:17,12:18,2
+WR-00198,2026-01-15,09:07,San Roque,Household,3,25,Rider Jun,10:07,09:50,3
+WR-00199,2026-01-15,11:53,Bagong Silang,Household,2,25,Rider Jun,12:53,13:12,2
+WR-00200,2026-01-15,17:51,Mayamot,Household,3,25,Rider Jun,18:51,19:31,3
+WR-00201,2026-01-15,18:44,Mayamot,Sari-sari Store,7,22,Rider Boyet,19:44,19:37,7
+WR-00202,2026-01-15,11:18,Mayamot,Sari-sari Store,3,22,Rider Jun,12:18,12:33,1
+WR-00203,2026-01-15,16:51,Bagong Silang,Household,1,25,Rider Jun,17:51,17:17,0
+WR-00204,2026-01-16,18:31,San Roque,Sari-sari Store,7,22,Rider Jun,19:31,19:52,7
+WR-00205,2026-01-16,15:20,Dela Paz,Household,1,25,Rider Boyet,16:20,16:04,1
+WR-00206,2026-01-16,17:52,Bagong Silang,Household,2,25,Rider Jun,18:52,18:58,2
+WR-00207,2026-01-16,07:28,Dela Paz,Office,7,22,Rider Jun,08:28,08:21,7
+WR-00208,2026-01-16,16:35,Bagong Silang,Household,3,25,Rider Jun,17:35,17:34,3
+WR-00209,2026-01-16,17:50,San Roque,Household,2,25,Rider Jun,18:50,18:55,2
+WR-00210,2026-01-16,12:57,Mayamot,Household,1,25,Rider Boyet,13:57,14:01,1
+WR-00211,2026-01-16,11:50,Mayamot,Household,1,25,Rider Boyet,12:50,13:15,1
+WR-00212,2026-01-16,12:46,Bagong Silang,Household,2,25,Rider Boyet,13:46,01:59 PM,1
+WR-00213,2026-01-16,13:39,San Roque,Household,2,25,Rider Jun,14:39,14:06,2
+WR-00214,2026-01-16,11:20,Bagong Silang,Household,2,25,Rider Jun,12:20,12:26,2
+WR-00215,2026-01-16,17:47,Dela Paz,Office,8,22,Rider Jun,18:47,18:42,8
+WR-00216,2026-01-16,14:52,Dela Paz,Office,10,22,Rider Boyet,15:52,15:03,10
+WR-00217,2026-01-16,12:41,Dela Paz,Household,2,25,Rider Boyet,13:41,13:39,0
+WR-00218,2026-01-16,13:46,Sta. Lucia,Household,2,25,Rider Boyet,14:46,14:27,2
+WR-00219,2026-01-16,15:10,Bagong Silang,Household,2,25,Rider Jun,16:10,16:00,0
+WR-00220,16-Jan-2026,12:33,San Roque,Household,3,25,Rider Jun,13:33,13:26,3
+WR-00221,2026-01-16,11:39,San Roque,Household,2,25,Rider Jun,12:39,12:50,2
+WR-00222,2026-01-16,11:16,Mayamot,Sari-sari Store,3,22,Rider Boyet,12:16,12:33 PM,3
+WR-00223,2026-01-17,11:22,Sta. Lucia,Household,2,25,Rider Jun,12:22,12:34,2
+WR-00224,2026-01-17,07:25,Dela Paz,Household,3,25,Rider Jun,08:25,08:24,3
+WR-00225,2026-01-17,10:28,Dela Paz,Household,2,25,Rider Jun,11:28,10:52,2
+WR-00226,2026-01-17,09:39,San Roque,Sari-sari Store,3,22,Rider Boyet,10:39,09:50,1
+WR-00227,2026-01-17,13:23,Bagong Silang,Office,10,22,Rider Boyet,14:23,14:07,10
+WR-00228,2026-01-17,11:59,Bagong Silang,Sari-sari Store,3,22,Rider Boyet,12:59,13:08,3
+WR-00229,2026-01-17,12:19,Bagong Silang,Office,10,22,Rider Boyet,13:19,13:31,10
+WR-00230,17-Jan-2026,18:17,Bagong Silang,Sari-sari Store,3,22,Rider Jun,19:17,19:43,3
+WR-00231,2026-01-17,12:39,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,13:39,13:39,7
+WR-00232,2026-01-17,16:58,Dela Paz,Sari-sari Store,3,22,Rider Jun,17:58,17:27,3
+WR-00233,2026-01-17,11:56,Dela Paz,Office,7,22,Rider Boyet,12:56,12:36,7
+WR-00234,2026-01-17,18:54,Inarawan,Household,1,25,Rider Jun,19:54,08:16 PM,1
+WR-00235,2026-01-17,10:13,Dela Paz,Office,10,22,Rider Jun,11:13,10:42,10
+WR-00236,2026-01-17,12:27,MAYAMOT,Office,9,22,Rider Boyet,13:27,13:21,9
+WR-00237,2026-01-17,12:16,Mayamot,Household,3,25,Rider Jun,13:16,13:28,3
+WR-00238,2026-01-17,15:33,Mayamot,Household,3,25,Rider Boyet,16:33,16:17,3
+WR-00239,2026-01-17,16:22,Dela Paz,Sari-sari Store,8,22,Rider Boyet,17:22,16:43,8
+WR-00240,2026-01-17,13:44,Mayamot,Household,1,25,Rider Jun,14:44,14:44,1
+WR-00241,2026-01-17,12:22,Mayamot,Household,3,25,Rider Boyet,13:22,13:25,3
+WR-00242,2026-01-17,17:55,San Roque,Office,5,22,Rider Boyet,18:55,18:55,5
+WR-00243,2026-01-17,19:52,San Roque,Household,2,25,Rider Jun,20:52,20:45,2
+WR-00244,2026-01-17,17:01,San Roque,Household,3,25,Rider Jun,18:01,18:10,3
+WR-00245,2026-01-17,09:46,San Roque,Office,4,22,Rider Jun,10:46,10:33,4
+WR-00246,2026-01-18,18:45,Bagong Silang,Sari-sari Store,6,22,Rider Jun,19:45,20:00,3
+WR-00247,2026-01-18,09:05,Mayamot,Household,2,25,Rider Jun,10:05,09:50,2
+WR-00248,2026-01-18,18:05,San Roque,Household,2,25,Rider Jun,19:05,19:19,2
+WR-00249,2026-01-18,12:12,SAN ROQUE,Household,3,25,Rider Jun,13:12,13:31,3
+WR-00250,2026-01-18,11:30,San Roque,Household,2,25,Rider Boyet,12:30,12:06,2
+WR-00251,2026-01-18,08:22,San Roque,Household,2,25,Rider Jun,09:22,08:51,2
+WR-00252,2026-01-18,15:24,Mayamot,Household,2,25,Rider Jun,16:24,16:32,2
+WR-00253,2026-01-18,12:41,San Roque,Household,2,25,Rider Jun,13:41,14:06,1
+WR-00254,2026-01-18,11:56,SAN ROQUE,Household,2,25,Rider Jun,12:56,12:49,2
+WR-00255,2026-01-18,11:07,Bagong Silang,Sari-sari Store,6,22,Rider Jun,12:07,12:15,6
+WR-00256,2026-01-18,10:07,Bagong Silang,Household,2,25,Rider Boyet,11:07,10:18,2
+WR-00257,2026-01-18,08:37,Sta. Lucia,Sari-sari Store,4,22,Rider Jun,09:37,09:23,4
+WR-00258,2026-01-19,12:34,Dela Paz,Sari-sari Store,3,22,Rider Jun,13:34,13:28,0
+WR-00259,2026-01-19,10:26,Dela Paz,Sari-sari Store,6,22,Rider Jun,11:26,11:18,0
+WR-00260,19-Jan-2026,13:31,Sta. Lucia,Household,3,25,Rider Jun,14:31,13:58,1
+WR-00261,2026-01-19,12:27,Sta. Lucia,Household,2,25,Rider Jun,13:27,13:36,2
+WR-00262,2026-01-19,09:10,Inarawan,Household,1,25,Rider Jun,10:10,10:04 AM,1
+WR-00263,2026-01-19,19:45,Bagong Silang,Household,2,25,Rider Boyet,20:45,19:58,2
+WR-00264,2026-01-19,09:06,Bagong Silang,Household,1,25,Rider Jun,10:06,09:37,1
+WR-00265,2026-01-19,17:22,Sta. Lucia,Household,2,25,Rider Jun,18:22,18:36,2
+WR-00266,2026-01-19,08:30,Bagong Silang,Sari-sari Store,6,22,Rider Boyet,09:30,08:47,6
+WR-00267,2026-01-19,08:47,Dela Paz,Household,1,25,Rider Jun,09:47,09:33 AM,1
+WR-00268,2026-01-19,15:42,Sta. Lucia,Sari-sari Store,3,22,Rider Jun,16:42,16:11,3
+WR-00269,2026-01-19,12:51,Sta. Lucia,Office,7,22,Rider Boyet,13:51,13:32,7
+WR-00270,2026-01-19,09:10,San Roque,Sari-sari Store,7,22,Rider Boyet,10:10,09:39 AM,6
+WR-00271,2026-01-19,17:16,Inarawan,Sari-sari Store,7,22,Rider Jun,18:16,18:58,1
+WR-00272,2026-01-19,18:47,Sta. Lucia,Household,2,25,Rider Jun,19:47,19:50,2
+WR-00273,2026-01-19,14:52,Sta. Lucia,Office,8,22,Rider Jun,15:52,15:38,8
+WR-00274,2026-01-19,17:00,Dela Paz,Household,3,25,Rider Boyet,18:00,17:47,2
+WR-00275,2026-01-19,09:55,San Roque,Household,2,25,Rider Jun,10:55,10:16,2
+WR-00276,2026-01-19,09:03,Mayamot,Sari-sari Store,6,22,Rider Jun,10:03,09:50,6
+WR-00277,2026-01-20,17:10,San Roque,Household,2,25,Rider Boyet,18:10,17:45,2
+WR-00278,2026-01-20,18:49,San Roque,Household,3,25,Rider Jun,19:49,19:56,3
+WR-00279,2026-01-20,18:25,Dela Paz,Sari-sari Store,6,22,Rider Jun,19:25,19:43,5
+WR-00280,2026-01-20,12:32,Mayamot,Household,3,25,Rider Jun,13:32,13:56,3
+WR-00281,2026-01-20,10:55,Mayamot,Office,6,22,Rider Jun,11:55,12:00,6
+WR-00282,2026-01-20,16:54,Brgy. Sta. Lucia,Household,3,25,Rider Jun,17:54,17:26,3
+WR-00283,2026-01-20,17:34,San Roque,Sari-sari Store,3,22,Rider Jun,18:34,18:57,3
+WR-00284,2026-01-20,17:20,Sta. Lucia,Office,7,22,Rider Jun,18:20,18:19,7
+WR-00285,2026-01-20,13:53,Bagong Silang,Household,2,25,Rider Jun,14:53,14:39,2
+WR-00286,2026-01-20,11:32,San Roque,Sari-sari Store,6,22,Rider Boyet,12:32,12:15,6
+WR-00287,2026-01-20,10:45,Mayamot,Household,3,25,Rider Boyet,11:45,11:21,3
+WR-00288,2026-01-20,16:53,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,17:53,17:37,4
+WR-00289,2026-01-20,19:47,Sta. Lucia,Household,3,25,Rider Jun,20:47,20:10,1
+WR-00290,2026-01-20,12:19,Bagong Silang,Office,6,22,Rider Boyet,13:19,13:21,6
+WR-00291,2026-01-20,09:28,Mayamot,Sari-sari Store,6,22,Rider Jun,10:28,10:10,6
+WR-00292,2026-01-21,16:57,Sta. Lucia,Sari-sari Store,7,22,Rider Boyet,17:57,17:09,0
+WR-00293,2026-01-21,17:12,San Roque,Sari-sari Store,6,22,Rider Jun,18:12,18:26,2
+WR-00294,2026-01-21,11:35,San Roque,Sari-sari Store,3,22,Rider Jun,12:35,12:25,3
+WR-00295,2026-01-21,11:58,Sta. Lucia,Household,2,25,Rider Jun,12:58,13:03,2
+WR-00296,2026-01-21,18:55,Bagong Silang,Office,5,22,Rider Jun,19:55,20:16,5
+WR-00297,2026-01-21,16:29,San Roque,Sari-sari Store,7,22,Rider Boyet,17:29,16:38,4
+WR-00298,2026-01-21,18:17,Dela Paz,Household,2,25,Rider Boyet,19:17,19:10,2
+WR-00299,2026-01-21,18:07,Dela Paz,Sari-sari Store,6,22,Rider Jun,19:07,19:24,5
+WR-00300,2026-01-21,09:22,San Roque,Household,1,25,Rider Jun,10:22,09:56 AM,1
+WR-00301,2026-01-21,13:40,Dela Paz,Household,1,25,Rider Boyet,14:40,13:59,1
+WR-00302,2026-01-21,17:25,San Roque,Household,2,25,Rider Jun,18:25,18:21,2
+WR-00303,2026-01-21,13:17,Mayamot,Household,1,25,Rider Boyet,14:17,13:59,1
+WR-00304,2026-01-21,13:05,San Roque,Household,3,25,Rider Jun,14:05,13:54,3
+WR-00305,2026-01-21,17:19,Dela Paz,Household,3,25,Rider Boyet,18:19,18:11,3
+WR-00306,2026-01-21,11:13,Sta. Lucia,Household,3,25,Rider Jun,12:13,12:20,3
+WR-00307,2026-01-21,10:16,Sta. Lucia,Office,6,22,Rider Boyet,11:16,10:28,6
+WR-00308,2026-01-21,17:16,Mayamot,Office,8,22,Rider Jun,18:16,18:35,5
+WR-00309,2026-01-21,12:22,San Roque,Office,7,22,Rider Jun,13:22,13:42,7
+WR-00310,2026-01-22,17:46,Bagong Silang,Office,5,22,Rider Jun,18:46,19:10,5
+WR-00311,2026-01-22,12:27,Inarawan,Household,2,25,Rider Jun,13:27,13:57,2
+WR-00312,2026-01-22,09:54,Mayamot,Sari-sari Store,6,22,Rider Boyet,10:54,10:47,6
+WR-00313,2026-01-22,13:26,Inarawan,Household,3,25,Rider Jun,14:26,14:46,3
+WR-00314,2026-01-22,11:50,Inarawan,Household,1,25,Rider Jun,12:50,13:24,1
+WR-00315,2026-01-22,19:31,Dela Paz,Sari-sari Store,7,22,Rider Jun,20:31,20:13,7
+WR-00316,2026-01-22,17:50,Dela Paz,Sari-sari Store,7,22,Rider Jun,18:50,18:57,7
+WR-00317,2026-01-22,11:30,Sta. Lucia,Household,2,25,Rider Jun,12:30,12:51,2
+WR-00318,2026-01-22,11:11,San Roque,Sari-sari Store,5,22,Rider Boyet,12:11,12:01,5
+WR-00319,2026-01-22,09:28,Dela Paz,Sari-sari Store,4,22,Rider Jun,10:28,09:55,4
+WR-00320,2026-01-22,12:42,Bagong Silang,Sari-sari Store,4,22,Rider Jun,13:42,13:57,4
+WR-00321,2026-01-22,15:56,Sta. Lucia,Household,2,25,Rider Jun,16:56,16:41,2
+WR-00322,2026-01-22,08:28,Inarawan,Office,4,22,Rider Jun,09:28,09:32,4
+WR-00323,2026-01-22,17:42,Sta. Lucia,Household,1,25,Rider Boyet,18:42,18:53,1
+WR-00324,2026-01-22,08:48,Bagong Silang,Office,4,22,Rider Boyet,09:48,09:10,4
+WR-00325,2026-01-22,18:55,San Roque,Sari-sari Store,5,22,Rider Jun,19:55,08:09 PM,4
+WR-00326,2026-01-22,18:35,San Roque,Household,2,25,Rider Boyet,19:35,19:12,2
+WR-00327,2026-01-22,12:38,Inarawan,Household,2,25,Rider Boyet,13:38,13:38,2
+WR-00328,2026-01-22,12:30,San Roque,Office,9,22,Rider Boyet,13:30,13:27,9
+WR-00329,2026-01-22,10:09,Sta. Lucia,Household,2,25,Rider Boyet,11:09,10:46,2
+WR-00330,2026-01-23,17:15,Inarawan,Household,3,25,Rider Jun,18:15,18:55,3
+WR-00331,2026-01-23,13:41,Mayamot,Household,1,25,Rider Jun,14:41,02:22 PM,0
+WR-00332,2026-01-23,07:12,Bagong Silang,Sari-sari Store,4,22,Rider Boyet,08:12,07:38,4
+WR-00333,2026-01-23,18:22,Sta. Lucia,Household,2,25,Rider Boyet,19:22,19:06,2
+WR-00334,2026-01-23,10:10,San Roque,Sari-sari Store,7,22,Rider Boyet,11:10,10:21,7
+WR-00335,2026-01-23,17:51,Inarawan,Household,2,25,Rider Jun,18:51,19:40,2
+WR-00336,2026-01-23,08:27,Sta. Lucia,Household,2,25,Rider Boyet,09:27,09:07,2
+WR-00337,2026-01-23,16:06,Mayamot,Sari-sari Store,5,22,Rider Jun,17:06,17:04,5
+WR-00338,01/23/2026,15:56,Mayamot,Household,1,25,Rider Jun,16:56,16:42,0
+WR-00339,2026-01-23,08:11,Sta. Lucia,Office,7,22,Rider Jun,09:11,08:38,7
+WR-00340,2026-01-23,19:50,Brgy. Sta. Lucia,Sari-sari Store,5,22,Rider Jun,20:50,20:44,5
+WR-00341,2026-01-23,14:02,Inarawan,Household,2,25,Rider Jun,15:02,14:53,2
+WR-00342,2026-01-23,12:26,Bagong Silang,Sari-sari Store,7,22,Rider Boyet,13:26,13:41,7
+WR-00343,2026-01-23,16:21,San Roque,Sari-sari Store,5,22,Rider Jun,17:21,16:50,4
+WR-00344,2026-01-23,19:10,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,20:10,19:43,8
+WR-00345,2026-01-23,15:13,San Roque,Household,2,25,Rider Jun,16:13,15:51,2
+WR-00346,2026-01-23,12:12,San Roque,Household,1,25,Rider Jun,13:12,13:08,1
+WR-00347,2026-01-23,17:08,Dela Paz,Sari-sari Store,3,22,Rider Jun,18:08,18:05,3
+WR-00348,23-Jan-2026,11:40,Sta. Lucia,Household,2,25,Rider Boyet,12:40,12:19,2
+WR-00349,2026-01-24,09:34,Mayamot,Household,3,25,Rider Jun,10:34,10:22,1
+WR-00350,2026-01-24,13:09,San Roque,Household,1,25,Rider Jun,14:09,14:02,1
+WR-00351,2026-01-24,12:18,San Roque,Sari-sari Store,5,22,Rider Jun,13:18,13:39,5
+WR-00352,2026-01-24,17:57,Bagong Silang,Sari-sari Store,3,22,Rider Jun,18:57,19:10,3
+WR-00353,2026-01-24,14:55,Dela Paz,Household,3,25,Rider Boyet,15:55,15:06,0
+WR-00354,2026-01-24,17:44,Bagong Silang,Household,1,25,Rider Boyet,18:44,06:56 PM,1
+WR-00355,2026-01-24,08:49,Bagong Silang,Household,2,25,Rider Jun,09:49,09:44,2
+WR-00356,2026-01-24,13:30,Sta. Lucia,Office,6,22,Rider Jun,14:30,14:09,6
+WR-00357,2026-01-24,09:16,Dela Paz,Household,1,25,Rider Jun,10:16,09:57,1
+WR-00358,2026-01-24,18:24,Mayamot,Household,3,25,Rider Boyet,19:24,19:34,3
+WR-00359,2026-01-24,11:24,Bagong Silang,Office,7,22,Rider Jun,12:24,12:46,7
+WR-00360,2026-01-24,11:00,Mayamot,Household,3,25,Rider Boyet,12:00,12:04,3
+WR-00361,2026-01-24,17:22,Sta. Lucia,Household,1,25,Rider Jun,18:22,18:41,0
+WR-00362,2026-01-24,12:32,Bagong Silang,Sari-sari Store,6,22,Rider Jun,13:32,13:35,6
+WR-00363,2026-01-24,15:44,Bagong Silang,Household,2,25,Rider Jun,16:44,16:19,2
+WR-00364,2026-01-24,13:30,Inarawan,Sari-sari Store,8,22,Rider Boyet,14:30,14:03,8
+WR-00365,2026-01-24,12:55,Bagong Silang,Household,1,25,Rider Jun,13:55,14:17,1
+WR-00366,2026-01-24,07:54,Sta. Lucia,Household,3,25,Rider Boyet,08:54,08:21,3
+WR-00367,24-Jan-2026,11:31,Brgy. Inarawan,Household,3,25,Rider Jun,12:31,13:11,3
+WR-00368,2026-01-24,16:21,Mayamot,Household,2,25,Rider Jun,17:21,17:14,0
+WR-00369,2026-01-24,18:18,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,19:18,19:12,6
+WR-00370,2026-01-24,08:27,Mayamot,Household,1,25,Rider Jun,09:27,09:05,1
+WR-00371,2026-01-25,07:26,Bagong Silang,Household,3,25,Rider Boyet,08:26,07:47,3
+WR-00372,2026-01-25,12:05,Mayamot,Office,5,22,Rider Jun,13:05,13:13,2
+WR-00373,2026-01-25,10:02,San Roque,Sari-sari Store,7,22,Rider Jun,11:02,10:29,7
+WR-00906,2026-02-25,17:42,Bagong Silang,Household,1,25,Rider Jun,18:42,19:12,1
+WR-00374,2026-01-25,12:34,Mayamot,Household,2,25,Rider Jun,13:34,13:50,1
+WR-00375,2026-01-25,11:35,Bagong Silang,Office,5,22,Rider Jun,12:35,12:41,5
+WR-00376,2026-01-25,11:15,Dela Paz,Household,1,25,Rider Jun,12:15,12:32,1
+WR-00377,2026-01-25,14:11,Dela Paz,Household,1,25,Rider Jun,15:11,14:45,1
+WR-00378,2026-01-25,18:31,San Roque,Sari-sari Store,8,22,Rider Jun,19:31,07:52 PM,8
+WR-00379,2026-01-25,19:28,Sta. Lucia,Household,2,25,Rider Jun,20:28,20:19,2
+WR-00380,2026-01-25,17:42,Sta. Lucia,Sari-sari Store,3,22,Rider Boyet,18:42,18:35,2
+WR-00381,2026-01-25,17:35,Brgy. Mayamot,Sari-sari Store,5,22,Rider Jun,18:35,07:11 PM,5
+WR-00382,2026-01-26,12:28,San Roque,Household,2,25,Rider Jun,13:28,01:21 PM,2
+WR-00383,2026-01-26,16:27,Dela Paz,Sari-sari Store,4,22,Rider Boyet,17:27,16:54,0
+WR-00384,2026-01-26,17:23,Bagong Silang,Office,5,22,Rider Boyet,18:23,18:24,5
+WR-00385,2026-01-26,11:00,Dela Paz,Household,3,25,Rider Jun,12:00,12:10,3
+WR-00386,2026-01-26,16:13,San Roque,Household,2,25,Rider Boyet,17:13,16:49,2
+WR-00387,2026-01-26,14:26,Inarawan,Household,3,25,Rider Jun,15:26,15:14,3
+WR-00388,2026-01-26,18:31,Bagong Silang,Office,10,22,Rider Jun,19:31,19:41,10
+WR-00389,2026-01-26,13:03,San Roque,Office,8,22,Rider Jun,14:03,13:47,8
+WR-00390,2026-01-26,17:56,Bagong Silang,Office,10,22,Rider Jun,18:56,18:55,10
+WR-00391,2026-01-26,10:28,Dela Paz,Sari-sari Store,5,22,Rider Jun,11:28,11:08,5
+WR-00392,2026-01-26,17:14,San Roque,Sari-sari Store,7,22,Rider Boyet,18:14,17:59,5
+WR-00393,2026-01-26,08:08,Dela Paz,Household,2,25,Rider Jun,09:08,09:04,2
+WR-00394,2026-01-26,13:21,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,14:21,13:54,7
+WR-00395,2026-01-26,19:40,Sta. Lucia,Household,3,25,Rider Boyet,20:40,20:22,3
+WR-00396,2026-01-26,13:48,San Roque,Household,1,25,Rider Boyet,14:48,14:00,1
+WR-00397,26-Jan-2026,12:23,Mayamot,Office,5,22,Rider Jun,13:23,13:57,5
+WR-00398,2026-01-26,15:27,San Roque,Household,2,25,Rider Jun,16:27,16:13,2
+WR-00399,2026-01-26,13:46,San Roque,Sari-sari Store,6,22,Rider Boyet,14:46,14:19,2
+WR-00400,2026-01-26,13:33,San Roque,Household,3,25,Rider Boyet,14:33,13:46,3
+WR-00401,2026-01-26,09:32,Mayamot,Sari-sari Store,4,22,Rider Jun,10:32,10:14,4
+WR-00402,2026-01-27,12:44,Bagong Silang,Office,9,22,Rider Jun,13:44,13:53,4
+WR-00403,2026-01-27,09:27,Mayamot,Office,,22,Rider Boyet,10:27,09:51,5
+WR-00404,2026-01-27,11:21,San Roque,Household,2,25,Rider Jun,12:21,12:43,2
+WR-00405,2026-01-27,17:30,Dela Paz,Office,10,22,Rider Jun,18:30,18:42,10
+WR-00406,2026-01-27,07:27,Dela Paz,Sari-sari Store,5,22,Rider Jun,08:27,08:06,4
+WR-00407,2026-01-27,15:26,Bagong Silang,Household,3,25,Rider Boyet,16:26,15:59,3
+WR-00408,2026-01-27,18:41,Inarawan,Household,3,25,Rider Boyet,19:41,20:01,3
+WR-00409,2026-01-27,12:29,San Roque,Sari-sari Store,8,22,Rider Boyet,13:29,13:28,3
+WR-00410,2026-01-27,17:09,Inarawan,Household,2,25,Rider Jun,18:09,18:40,2
+WR-00411,2026-01-27,15:08,San Roque,Household,3,25,Rider Boyet,16:08,15:36,3
+WR-00412,2026-01-27,12:10,Inarawan,Sari-sari Store,8,22,Rider Boyet,13:10,13:32,8
+WR-00413,2026-01-27,12:24,Sta. Lucia,Household,2,25,Rider Jun,13:24,13:26,1
+WR-00414,2026-01-27,18:07,Dela Paz,Office,4,22,Rider Jun,19:07,19:29,4
+WR-00415,2026-01-27,15:53,San Roque,Household,2,25,Rider Jun,16:53,16:29,2
+WR-00416,2026-01-27,12:51,Dela Paz,Household,1,25,Rider Jun,13:51,13:48,1
+WR-00417,2026-01-27,10:25,Inarawan,Office,7,22,Rider Jun,11:25,11:19,7
+WR-00418,2026-01-27,10:09,Mayamot,Household,2,25,Rider Jun,11:09,11:03,2
+WR-00419,2026-01-27,15:34,Mayamot,Household,3,25,Rider Jun,16:34,16:33,3
+WR-00420,2026-01-28,07:18,Inarawan,Household,1,25,Rider Boyet,08:18,08:00,1
+WR-00421,2026-01-28,08:13,Inarawan,Office,4,22,Rider Boyet,09:13,08:44,4
+WR-00422,2026-01-28,18:29,San Roque,Sari-sari Store,,22,Rider Boyet,19:29,19:22,6
+WR-00423,2026-01-28,19:00,Bagong Silang,Household,1,25,Rider Boyet,20:00,19:37,1
+WR-00424,2026-01-28,18:05,Sta. Lucia,Household,3,25,Rider Jun,19:05,19:21,3
+WR-00425,2026-01-28,12:42,San Roque,Office,5,22,Rider Jun,13:42,13:42,5
+WR-00426,2026-01-28,16:59,Sta. Lucia,Household,1,25,Rider Jun,17:59,17:45,1
+WR-00427,2026-01-28,13:03,MAYAMOT,Household,1,25,Rider Jun,14:03,13:42,1
+WR-00428,2026-01-28,17:58,San Roque,Sari-sari Store,6,22,Rider Jun,18:58,19:22,6
+WR-00429,2026-01-28,11:46,San Roque,Household,2,25,Rider Jun,12:46,13:07,0
+WR-00430,2026-01-28,12:25,San Roque,Household,2,25,Rider Jun,13:25,13:30,2
+WR-00431,2026-01-28,14:21,Bagong Silang,Household,2,25,Rider Jun,15:21,14:51,2
+WR-00432,2026-01-28,11:05,San Roque,Household,1,25,Rider Jun,12:05,12:10,1
+WR-00433,2026-01-28,12:52,Sta. Lucia,Household,3,25,Rider Boyet,13:52,13:53,3
+WR-00434,2026-01-28,16:02,Mayamot,Household,1,25,Rider Jun,17:02,16:52,1
+WR-00435,2026-01-28,07:20,San Roque,Household,3,25,Rider Jun,08:20,07:42,3
+WR-00436,2026-01-28,16:13,Mayamot,Household,2,25,Rider Jun,17:13,17:13,2
+WR-00437,2026-01-28,15:26,San Roque,Household,3,25,Rider Jun,16:26,04:06 PM,3
+WR-00438,2026-01-29,11:00,San Roque,Sari-sari Store,3,22,Rider Jun,12:00,12:21,0
+WR-00439,2026-01-29,17:30,Mayamot,Office,9,22,Rider Jun,18:30,18:53,9
+WR-00440,2026-01-29,17:01,Sta. Lucia,Sari-sari Store,8,22,Rider Boyet,18:01,18:04,8
+WR-00441,2026-01-29,16:23,Bagong Silang,Household,3,25,Rider Jun,17:23,17:04,3
+WR-00442,2026-01-29,11:12,Dela Paz,Sari-sari Store,4,22,Rider Jun,12:12,12:38,4
+WR-00443,2026-01-29,16:38,Sta. Lucia,Household,2,25,Rider Boyet,17:38,17:10,2
+WR-00444,2026-01-29,09:33,Bagong Silang,Office,7,22,Rider Jun,10:33,10:06,7
+WR-00445,2026-01-29,12:34,Dela Paz,Office,5,22,Rider Boyet,13:34,13:45,5
+WR-00446,2026-01-29,14:26,San Roque,Household,2,25,Rider Jun,15:26,15:12,2
+WR-00447,2026-01-29,18:04,Inarawan,Sari-sari Store,7,22,Rider Jun,19:04,19:47,7
+WR-00448,2026-01-29,19:01,San Roque,Household,1,25,Rider Jun,20:01,19:21,1
+WR-00449,2026-01-29,12:30,Inarawan,Household,1,25,Rider Jun,13:30,14:12,1
+WR-00450,2026-01-29,12:08,Bagong Silang,Household,1,25,Rider Boyet,13:08,13:23,1
+WR-00451,2026-01-29,16:13,Mayamot,Household,2,25,Rider Jun,17:13,17:01,2
+WR-00452,2026-01-29,17:05,Inarawan,Sari-sari Store,4,22,Rider Boyet,18:05,18:18,4
+WR-00453,2026-01-29,13:23,Bagong Silang,Household,1,25,Rider Jun,14:23,14:19,1
+WR-00454,2026-01-29,18:05,Bagong Silang,Household,3,25,Rider Boyet,19:05,19:01,3
+WR-00455,2026-01-29,08:20,Sta. Lucia,Household,3,25,Rider Jun,09:20,09:02,3
+WR-00456,2026-01-29,07:36,Mayamot,Office,8,22,Rider Jun,08:36,08:44,8
+WR-00457,2026-01-29,16:57,Mayamot,Office,5,22,Rider Jun,17:57,17:52,5
+WR-00458,2026-01-30,13:21,Sta. Lucia,Household,2,25,Rider Jun,14:21,14:18,2
+WR-00459,2026-01-30,11:07,Sta. Lucia,Household,1,25,Rider Jun,12:07,12:02,1
+WR-00460,2026-01-30,17:19,Mayamot,Household,2,25,Rider Boyet,18:19,18:31,2
+WR-00461,2026-01-30,11:02,Mayamot,Sari-sari Store,8,22,Rider Jun,12:02,12:27,1
+WR-00462,2026-01-30,17:20,Inarawan,Sari-sari Store,8,22,Rider Jun,18:20,18:51,8
+WR-00463,2026-01-30,08:12,Dela Paz,Sari-sari Store,5,22,Rider Jun,09:12,08:39,2
+WR-00464,2026-01-30,14:30,San Roque,Sari-sari Store,4,22,Rider Jun,15:30,15:15,4
+WR-00465,2026-01-30,10:33,Sta. Lucia,Household,1,25,Rider Jun,11:33,10:55,1
+WR-00466,2026-01-30,17:24,San Roque,Household,3,25,Rider Boyet,18:24,18:27,3
+WR-00467,2026-01-30,11:57,San Roque,Household,2,25,Rider Jun,12:57,13:02,2
+WR-00468,01/30/2026,16:49,Mayamot,Sari-sari Store,4,22,Rider Jun,17:49,05:28 PM,2
+WR-00469,2026-01-30,16:12,Bagong Silang,Household,1,25,Rider Jun,17:12,16:49,1
+WR-00470,2026-01-30,11:37,SAN ROQUE,Office,8,22,Rider Jun,12:37,12:59,8
+WR-00471,2026-01-30,17:52,Bagong Silang,Household,3,25,Rider Jun,18:52,18:54,2
+WR-00472,2026-01-30,10:20,Dela Paz,Sari-sari Store,3,22,Rider Jun,11:20,10:53,3
+WR-00473,2026-01-30,18:26,San Roque,Household,3,25,Rider Jun,19:26,19:23,3
+WR-00474,2026-01-31,17:51,Dela Paz,Household,1,25,Rider Jun,18:51,18:51,0
+WR-00475,2026-01-31,11:58,Inarawan,Sari-sari Store,4,22,Rider Jun,12:58,01:45 PM,1
+WR-00476,2026-01-31,11:27,Dela Paz,Household,2,25,Rider Jun,12:27,12:26,2
+WR-00477,2026-01-31,10:59,San Roque,Household,3,25,Rider Boyet,11:59,11:31,3
+WR-00478,2026-01-31,14:02,Dela Paz,Sari-sari Store,5,22,Rider Jun,15:02,14:53,0
+WR-00479,2026-01-31,17:38,San Roque,Office,8,22,Rider Jun,18:38,18:33,1
+WR-00480,2026-01-31,12:42,Bagong Silang,Sari-sari Store,4,22,Rider Boyet,13:42,13:46,1
+WR-00481,2026-01-31,16:04,San Roque,Sari-sari Store,8,22,Rider Boyet,17:04,16:36,8
+WR-00482,2026-01-31,12:42,San Roque,Household,3,25,Rider Boyet,13:42,13:35,3
+WR-00483,2026-01-31,11:07,San Roque,Household,1,25,Rider Boyet,12:07,12:08,1
+WR-00484,31-Jan-2026,16:02,Sta. Lucia,Household,3,25,Rider Boyet,17:02,16:11,3
+WR-00485,2026-01-31,18:26,Inarawan,Household,3,25,Rider Jun,19:26,19:46,3
+WR-00486,2026-01-31,13:28,Dela Paz,Household,1,25,Rider Jun,14:28,13:57,0
+WR-00487,2026-01-31,11:26,Sta. Lucia,Household,2,25,Rider Jun,12:26,12:21,2
+WR-00488,2026-01-31,17:41,Mayamot,Household,1,25,Rider Jun,18:41,19:15,1
+WR-00489,2026-01-31,18:09,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,19:09,19:13,6
+WR-00490,31-Jan-2026,13:11,MAYAMOT,Household,1,25,Rider Boyet,14:11,13:49,1
+WR-00491,2026-01-31,09:15,Bagong Silang,Sari-sari Store,6,22,Rider Boyet,10:15,09:43,4
+WR-00492,2026-01-31,13:14,Inarawan,Sari-sari Store,7,22,Rider Boyet,14:14,13:57,3
+WR-00493,2026-01-31,12:16,Dela Paz,Sari-sari Store,8,22,Rider Jun,13:16,13:30,5
+WR-00494,2026-01-31,09:40,San Roque,Sari-sari Store,5,22,Rider Jun,10:40,10:06,5
+WR-00495,01/31/2026,08:41,Sta. Lucia,Household,1,25,Rider Boyet,09:41,08:55,1
+WR-00496,2026-02-01,18:01,Dela Paz,Sari-sari Store,6,22,Rider Boyet,19:01,19:06,6
+WR-00497,2026-02-01,10:51,Mayamot,Household,2,25,Rider Jun,11:51,11:44,2
+WR-00498,2026-02-01,16:22,Inarawan,Household,3,25,Rider Boyet,17:22,17:18,3
+WR-00499,2026-02-01,17:08,Dela Paz,Household,1,25,Rider Boyet,18:08,17:56,1
+WR-00500,2026-02-01,16:56,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,17:56,17:22,5
+WR-00501,2026-02-01,11:18,Inarawan,Sari-sari Store,4,22,Rider Jun,12:18,12:57,4
+WR-00502,2026-02-01,10:38,Bagong Silang,Household,3,25,Rider Boyet,11:38,10:54,3
+WR-00503,2026-02-01,11:15,Mayamot,Household,1,25,Rider Boyet,12:15,12:13,1
+WR-00504,2026-02-01,17:09,INARAWAN,Sari-sari Store,8,22,Rider Jun,18:09,18:30,5
+WR-00505,2026-02-01,11:02,San Roque,Household,1,25,Rider Jun,12:02,12:19,1
+WR-00506,2026-02-01,17:32,Mayamot,Sari-sari Store,5,22,Rider Boyet,18:32,06:56 PM,4
+WR-00507,2026-02-02,11:16,Dela Paz,Sari-sari Store,5,22,Rider Jun,12:16,12:16,2
+WR-00508,2026-02-02,16:09,San Roque,Sari-sari Store,3,22,Rider Jun,17:09,16:53,3
+WR-00509,2026-02-02,11:09,Sta. Lucia,Household,1,25,Rider Jun,12:09,12:12,1
+WR-00510,2026-02-02,12:24,Sta. Lucia,Household,1,25,Rider Boyet,13:24,13:33,1
+WR-00511,2026-02-02,18:27,Inarawan,Sari-sari Store,5,22,Rider Boyet,19:27,19:41,5
+WR-00512,2026-02-02,12:31,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,13:31,13:55,8
+WR-00513,2026-02-02,10:17,Dela Paz,Household,3,25,Rider Jun,11:17,11:09,3
+WR-00514,2026-02-02,18:47,Bagong Silang,Sari-sari Store,3,22,Rider Boyet,19:47,07:54 PM,3
+WR-00515,2026-02-02,08:30,Inarawan,Household,2,25,Rider Jun,09:30,09:39,2
+WR-00516,2026-02-02,17:28,Bagong Silang,Household,3,25,Rider Boyet,18:28,18:34,3
+WR-00517,02/02/2026,12:23,Bagong Silang,Sari-sari Store,5,22,Rider Jun,13:23,13:35,5
+WR-00518,2026-02-02,10:38,Dela Paz,Sari-sari Store,6,22,Rider Boyet,11:38,11:20,6
+WR-00519,2026-02-02,14:26,Inarawan,Sari-sari Store,3,22,Rider Jun,15:26,15:36,1
+WR-00520,2026-02-02,16:48,Bagong Silang,Household,1,25,Rider Jun,17:48,17:34,0
+WR-00521,2026-02-02,09:21,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,10:21,10:04,0
+WR-00522,2026-02-02,13:59,San Roque,Sari-sari Store,3,22,Rider Jun,14:59,14:54,3
+WR-00523,2026-02-02,16:31,Inarawan,Sari-sari Store,3,22,Rider Boyet,17:31,17:10,3
+WR-00524,2026-02-02,18:25,San Roque,Household,3,25,Rider Jun,19:25,19:46,3
+WR-00525,2026-02-03,11:45,San Roque,Sari-sari Store,4,22,Rider Jun,12:45,12:47,4
+WR-00526,2026-02-03,18:26,Dela Paz,Household,2,25,Rider Boyet,19:26,19:11,2
+WR-00527,2026-02-03,18:43,San Roque,Household,1,25,Rider Jun,19:43,19:59,1
+WR-00528,2026-02-03,16:01,Inarawan,Household,3,25,Rider Boyet,17:01,16:57,3
+WR-00529,2026-02-03,17:56,Mayamot,Household,1,25,Rider Boyet,18:56,18:51,1
+WR-00530,2026-02-03,11:37,Dela Paz,Household,1,25,Rider Jun,12:37,12:59,1
+WR-00531,2026-02-03,13:20,Inarawan,Household,2,25,Rider Jun,14:20,14:13,2
+WR-00532,2026-02-03,11:09,San Roque,Household,3,25,Rider Boyet,12:09,12:08 PM,3
+WR-00533,03-Feb-2026,10:31,Mayamot,Household,3,25,Rider Boyet,11:31,10:56,3
+WR-00534,2026-02-03,10:05,San Roque,Household,2,25,Rider Jun,11:05,10:44,2
+WR-00535,2026-02-03,18:18,San Roque,Sari-sari Store,5,22,Rider Boyet,19:18,18:59,3
+WR-00536,2026-02-03,17:38,Inarawan,Sari-sari Store,7,22,Rider Jun,18:38,18:56,7
+WR-00537,2026-02-03,17:50,San Roque,Household,2,25,Rider Jun,18:50,18:45,2
+WR-00538,2026-02-03,11:17,Mayamot,Office,9,22,Rider Boyet,12:17,12:24,9
+WR-00539,2026-02-03,12:28,San Roque,Household,3,25,Rider Jun,13:28,13:37,3
+WR-00540,2026-02-03,18:20,San Roque,Household,1,25,Rider Jun,19:20,19:36,1
+WR-00541,2026-02-03,18:37,Brgy. Dela Paz,Household,2,25,Rider Jun,19:37,19:33,2
+WR-00542,2026-02-03,17:43,Brgy. Sta. Lucia,Household,2,25,Rider Jun,18:43,18:37,1
+WR-00543,02/04/2026,16:04,San Roque,Household,1,25,Rider Jun,17:04,16:50,1
+WR-00544,2026-02-04,16:11,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,17:11,17:07,6
+WR-00545,02/04/2026,16:05,Bagong Silang,Sari-sari Store,3,22,Rider Boyet,17:05,16:46,3
+WR-00546,2026-02-04,16:40,Bagong Silang,Household,3,25,Rider Jun,17:40,17:06,3
+WR-00547,2026-02-04,09:52,Sta. Lucia,Sari-sari Store,4,22,Rider Jun,10:52,10:18,4
+WR-00548,2026-02-04,16:53,San Roque,Household,3,25,Rider Jun,17:53,17:18,3
+WR-00549,2026-02-04,11:15,Sta. Lucia,Household,1,25,Rider Jun,12:15,12:32,1
+WR-00550,2026-02-04,10:19,Dela Paz,Office,8,22,Rider Boyet,11:19,10:45,8
+WR-00551,2026-02-04,10:29,Dela Paz,Household,1,25,Rider Boyet,11:29,10:44,1
+WR-00552,2026-02-04,11:02,Dela Paz,Household,1,25,Rider Jun,12:02,12:26,1
+WR-00553,2026-02-04,10:46,Dela Paz,Household,3,25,Rider Boyet,11:46,11:12,3
+WR-00554,2026-02-04,17:15,Dela Paz,Sari-sari Store,5,22,Rider Jun,18:15,18:22,5
+WR-00555,2026-02-04,18:04,San Roque,Household,3,25,Rider Boyet,19:04,19:13,3
+WR-00556,2026-02-04,17:31,Bagong Silang,Household,,25,Rider Jun,18:31,06:33 PM,2
+WR-00557,2026-02-04,12:32,Dela Paz,Household,1,25,Rider Boyet,13:32,13:28,1
+WR-00558,2026-02-05,18:27,Sta. Lucia,Office,9,22,Rider Jun,19:27,19:49,9
+WR-00559,2026-02-05,14:20,Dela Paz,Sari-sari Store,5,22,Rider Jun,15:20,15:16,5
+WR-00560,2026-02-05,08:17,Sta. Lucia,Household,2,25,Rider Jun,09:17,09:05,2
+WR-00561,2026-02-05,12:55,Bagong Silang,Sari-sari Store,7,22,Rider Jun,13:55,14:02,7
+WR-00562,2026-02-05,13:32,San Roque,Office,8,22,Rider Jun,14:32,14:25,8
+WR-00563,2026-02-05,11:39,Bagong Silang,Household,2,25,Rider Boyet,12:39,12:45,0
+WR-00564,02/05/2026,17:24,San Roque,Office,5,22,Rider Jun,18:24,18:35,5
+WR-00565,2026-02-05,11:14,Dela Paz,Sari-sari Store,7,22,Rider Boyet,12:14,12:27,7
+WR-00566,2026-02-05,17:15,Inarawan,Office,9,22,Rider Boyet,18:15,18:44,9
+WR-00567,2026-02-05,16:52,Sta. Lucia,Household,2,25,Rider Jun,17:52,17:19,2
+WR-00568,2026-02-05,11:00,Bagong Silang,Household,3,25,Rider Jun,12:00,12:30,3
+WR-00569,2026-02-05,09:21,Bagong Silang,Household,3,25,Rider Boyet,10:21,09:49 AM,3
+WR-00570,2026-02-05,11:28,Mayamot,Sari-sari Store,3,22,Rider Boyet,12:28,12:43,3
+WR-00571,2026-02-05,12:20,Sta. Lucia,Household,3,25,Rider Jun,13:20,13:12,3
+WR-00572,2026-02-05,18:49,Inarawan,Household,2,25,Rider Jun,19:49,20:39,2
+WR-00573,2026-02-06,08:33,Sta. Lucia,Household,2,25,Rider Jun,09:33,08:57,0
+WR-00574,2026-02-06,12:43,Bagong Silang,Sari-sari Store,7,22,Rider Jun,13:43,13:38,7
+WR-00575,2026-02-06,11:02,Bagong Silang,Household,3,25,Rider Boyet,12:02,12:14,3
+WR-00576,2026-02-06,18:04,San Roque,Household,2,25,Rider Jun,19:04,19:09,2
+WR-00577,2026-02-06,16:34,San Roque,Sari-sari Store,6,22,Rider Jun,17:34,17:28,6
+WR-00578,2026-02-06,13:40,Sta. Lucia,Household,1,25,Rider Jun,14:40,14:34,1
+WR-00579,2026-02-06,07:08,Mayamot,Household,1,25,Rider Jun,08:08,08:02,1
+WR-00580,2026-02-06,12:28,San Roque,Household,2,25,Rider Boyet,13:28,01:13 PM,2
+WR-00581,2026-02-06,18:09,Bagong Silang,Household,2,25,Rider Jun,19:09,19:29,2
+WR-00582,2026-02-06,16:02,San Roque,Sari-sari Store,7,22,Rider Jun,17:02,04:40 PM,4
+WR-00583,2026-02-06,17:24,Dela Paz,Sari-sari Store,4,22,Rider Jun,18:24,18:27,4
+WR-00584,2026-02-06,12:52,Bagong Silang,Sari-sari Store,6,22,Rider Jun,13:52,14:00,4
+WR-00585,2026-02-06,11:34,Bagong Silang,Household,2,25,Rider Jun,12:34,12:56,2
+WR-00586,2026-02-06,18:44,San Roque,Household,2,25,Rider Boyet,19:44,19:34,1
+WR-00587,2026-02-06,11:46,San Roque,Household,2,25,Rider Jun,12:46,12:56,2
+WR-00588,2026-02-06,13:18,Inarawan,Sari-sari Store,6,22,Rider Jun,14:18,14:31,6
+WR-00589,2026-02-07,18:16,Dela Paz,Household,2,25,Rider Jun,19:16,19:19,2
+WR-00590,2026-02-07,17:40,Mayamot,Office,5,22,Rider Boyet,18:40,18:47,5
+WR-00591,2026-02-07,11:43,Dela Paz,Office,7,22,Rider Boyet,12:43,12:23,7
+WR-00592,2026-02-07,14:33,Mayamot,Household,1,25,Rider Boyet,15:33,14:59,1
+WR-00593,2026-02-07,11:34,Inarawan,Household,3,25,Rider Boyet,12:34,13:09,1
+WR-00594,2026-02-07,16:55,San Roque,Household,,25,Rider Jun,17:55,17:23,2
+WR-00595,2026-02-07,12:43,Sta. Lucia,Household,1,25,Rider Jun,13:43,13:39,1
+WR-00596,2026-02-07,11:05,Inarawan,Sari-sari Store,4,22,Rider Jun,12:05,12:38,3
+WR-00597,07-Feb-2026,18:28,Bagong Silang,Household,3,25,Rider Jun,19:28,19:35,3
+WR-00598,2026-02-07,13:53,Sta. Lucia,Office,8,22,Rider Boyet,14:53,14:33,8
+WR-00599,2026-02-07,18:15,Dela Paz,Household,1,25,Rider Jun,19:15,19:24,1
+WR-00600,2026-02-07,08:09,San Roque,Office,10,22,Rider Jun,09:09,08:55,4
+WR-00601,2026-02-07,10:03,Dela Paz,Household,2,25,Rider Boyet,11:03,10:38,2
+WR-00602,2026-02-07,16:09,San Roque,Sari-sari Store,3,22,Rider Jun,17:09,16:34,3
+WR-00603,2026-02-07,18:56,Mayamot,Household,1,25,Rider Jun,19:56,20:06,0
+WR-00604,2026-02-07,12:53,San Roque,Household,1,25,Rider Jun,13:53,13:49,1
+WR-00605,2026-02-07,15:57,Sta. Lucia,Sari-sari Store,5,22,Rider Boyet,16:57,16:34,5
+WR-00606,02/07/2026,12:48,Bagong Silang,Sari-sari Store,3,22,Rider Jun,13:48,14:10,3
+WR-00607,2026-02-07,17:24,Inarawan,Sari-sari Store,5,22,Rider Jun,18:24,19:11,1
+WR-00608,2026-02-07,19:22,Dela Paz,Household,3,25,Rider Boyet,20:22,07:32 PM,3
+WR-00609,02/07/2026,18:48,San Roque,Household,1,25,Rider Jun,19:48,20:07,1
+WR-00610,2026-02-07,18:16,Mayamot,Office,7,22,Rider Jun,19:16,19:51,7
+WR-00611,2026-02-07,15:25,Sta. Lucia,Household,1,25,Rider Jun,16:25,16:16,1
+WR-00612,2026-02-07,17:26,Brgy. Dela Paz,Office,7,22,Rider Jun,18:26,18:52,7
+WR-00613,2026-02-07,18:10,Sta. Lucia,Sari-sari Store,4,22,Rider Jun,19:10,19:24,3
+WR-00614,2026-02-07,11:17,Inarawan,Office,7,22,Rider Jun,12:17,12:50,7
+WR-00615,2026-02-07,18:00,Dela Paz,Household,1,25,Rider Jun,19:00,19:10,1
+WR-00616,2026-02-08,18:57,San Roque,Household,1,25,Rider Jun,19:57,20:05,0
+WR-00617,2026-02-08,10:40,Dela Paz,Household,2,25,Rider Jun,11:40,11:27,2
+WR-00618,2026-02-08,19:30,Dela Paz,Household,3,25,Rider Jun,20:30,20:26,3
+WR-00619,2026-02-08,18:21,Bagong Silang,Office,10,22,Rider Boyet,19:21,19:24,10
+WR-00620,2026-02-08,10:48,Mayamot,Household,2,25,Rider Boyet,11:48,11:25,2
+WR-00621,2026-02-08,16:03,Bagong Silang,Household,1,25,Rider Jun,17:03,16:31,1
+WR-00622,2026-02-08,17:45,Dela Paz,Household,2,25,Rider Jun,18:45,18:48,2
+WR-00623,2026-02-08,16:04,Dela Paz,Household,3,25,Rider Boyet,17:04,16:40,3
+WR-00624,2026-02-08,14:15,SAN ROQUE,Office,6,22,Rider Jun,15:15,14:38,6
+WR-00625,2026-02-08,13:51,Inarawan,Sari-sari Store,8,22,Rider Jun,14:51,14:41,7
+WR-00626,2026-02-08,11:42,Inarawan,Household,1,25,Rider Boyet,12:42,13:11,1
+WR-00627,2026-02-08,18:23,Dela Paz,Sari-sari Store,4,22,Rider Boyet,19:23,19:17,1
+WR-00628,2026-02-08,13:00,San Roque,Sari-sari Store,4,22,Rider Boyet,14:00,01:33 PM,2
+WR-00629,2026-02-09,15:39,BAGONG SILANG,Sari-sari Store,3,22,Rider Jun,16:39,16:07,1
+WR-00630,2026-02-09,18:52,San Roque,Sari-sari Store,3,22,Rider Jun,19:52,19:55,2
+WR-00631,2026-02-09,09:17,Bagong Silang,Household,1,25,Rider Jun,10:17,10:00,1
+WR-00632,09-Feb-2026,14:49,Dela Paz,Household,3,25,Rider Jun,15:49,15:18,2
+WR-00633,2026-02-09,14:55,Bagong Silang,Household,2,25,Rider Jun,15:55,15:53,2
+WR-00634,2026-02-09,17:36,Dela Paz,Household,1,25,Rider Boyet,18:36,18:50,1
+WR-00635,2026-02-09,11:36,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,12:36,13:00,8
+WR-00636,2026-02-09,12:18,Inarawan,Sari-sari Store,4,22,Rider Jun,13:18,13:43,4
+WR-00637,2026-02-09,19:07,Dela Paz,Sari-sari Store,5,22,Rider Jun,20:07,19:34,2
+WR-00638,2026-02-09,16:19,Dela Paz,Household,3,25,Rider Jun,17:19,17:16,3
+WR-00639,2026-02-09,14:46,Mayamot,Sari-sari Store,3,22,Rider Boyet,15:46,15:25,3
+WR-00640,2026-02-09,09:45,Sta. Lucia,Household,1,25,Rider Jun,10:45,10:36,1
+WR-00641,2026-02-09,11:42,Mayamot,Sari-sari Store,8,22,Rider Jun,12:42,12:51,8
+WR-00642,2026-02-09,18:38,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,19:38,19:52,5
+WR-00643,2026-02-09,15:44,San Roque,Sari-sari Store,4,22,Rider Boyet,16:44,15:49,4
+WR-00644,2026-02-09,08:28,Mayamot,Office,7,22,Rider Jun,09:28,09:07,7
+WR-00645,2026-02-09,18:09,Mayamot,Household,2,25,Rider Boyet,19:09,19:09,2
+WR-00646,02/09/2026,13:56,San Roque,Office,7,22,Rider Boyet,14:56,14:35,6
+WR-00647,2026-02-09,13:14,Sta. Lucia,Household,3,25,Rider Jun,14:14,13:59,3
+WR-00648,2026-02-09,11:09,Sta. Lucia,Household,3,25,Rider Jun,12:09,12:30,3
+WR-00649,2026-02-10,17:51,Sta. Lucia,Household,3,25,Rider Jun,18:51,19:16,3
+WR-00650,2026-02-10,18:54,Sta. Lucia,Household,2,25,Rider Boyet,19:54,20:03,2
+WR-00651,2026-02-10,17:10,San Roque,Sari-sari Store,7,22,Rider Jun,18:10,18:10,6
+WR-00652,2026-02-10,12:06,Sta. Lucia,Household,3,25,Rider Jun,13:06,13:31,3
+WR-00653,2026-02-10,15:19,Dela Paz,Office,4,22,Rider Jun,16:19,15:52,4
+WR-00654,2026-02-10,17:04,Sta. Lucia,Household,2,25,Rider Jun,18:04,17:56,2
+WR-00655,10-Feb-2026,08:02,Bagong Silang,Sari-sari Store,7,22,Rider Jun,09:02,08:41,7
+WR-00656,2026-02-10,10:13,Inarawan,Household,2,25,Rider Boyet,11:13,10:49,2
+WR-00657,2026-02-10,14:14,San Roque,Household,2,25,Rider Jun,15:14,14:43,0
+WR-00658,2026-02-10,18:54,Sta. Lucia,Office,4,22,Rider Jun,19:54,20:08,4
+WR-00659,2026-02-10,18:26,Inarawan,Household,2,25,Rider Boyet,19:26,19:54,2
+WR-00660,2026-02-10,17:07,Dela Paz,Household,2,25,Rider Boyet,18:07,18:12,2
+WR-00661,2026-02-10,11:43,Mayamot,Household,2,25,Rider Boyet,12:43,13:05,2
+WR-00662,2026-02-10,17:37,San Roque,Office,9,22,Rider Jun,18:37,18:34,9
+WR-00663,2026-02-11,16:15,Sta. Lucia,Sari-sari Store,6,22,Rider Boyet,17:15,16:37,0
+WR-00664,2026-02-11,08:54,Dela Paz,Household,2,25,Rider Jun,09:54,09:35,2
+WR-00665,2026-02-11,09:19,Sta. Lucia,Household,1,25,Rider Boyet,10:19,09:30,1
+WR-00666,11-Feb-2026,14:44,Dela Paz,Sari-sari Store,6,22,Rider Jun,15:44,15:10,6
+WR-00667,2026-02-11,16:36,BAGONG SILANG,Sari-sari Store,6,22,Rider Jun,17:36,05:36 PM,6
+WR-00668,2026-02-11,18:47,Mayamot,Household,2,25,Rider Jun,19:47,20:17,2
+WR-00669,2026-02-11,16:29,San Roque,Office,4,22,Rider Jun,17:29,16:53,4
+WR-00670,2026-02-11,07:57,Brgy. San Roque,Household,3,25,Rider Boyet,08:57,08:12 AM,3
+WR-00671,2026-02-11,11:03,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,12:03,11:59,7
+WR-00672,2026-02-11,17:51,Dela Paz,Household,2,25,Rider Boyet,18:51,18:49,1
+WR-00673,2026-02-11,12:17,Bagong Silang,Household,2,25,Rider Jun,13:17,13:24,2
+WR-00674,2026-02-11,15:22,Mayamot,Household,1,25,Rider Boyet,16:22,15:46,1
+WR-00675,2026-02-11,12:12,Dela Paz,Sari-sari Store,5,22,Rider Boyet,13:12,12:54,5
+WR-00676,11-Feb-2026,13:28,Inarawan,Household,3,25,Rider Jun,14:28,14:40,3
+WR-00677,2026-02-11,11:46,Sta. Lucia,Sari-sari Store,7,22,Rider Boyet,12:46,12:25,4
+WR-00678,2026-02-11,17:11,San Roque,Sari-sari Store,7,22,Rider Jun,18:11,18:29,7
+WR-00679,2026-02-12,11:21,Sta. Lucia,Household,2,25,Rider Jun,12:21,12:39,2
+WR-00680,2026-02-12,12:20,San Roque,Sari-sari Store,8,22,Rider Boyet,13:20,13:04,1
+WR-00681,2026-02-12,13:59,Bagong Silang,Sari-sari Store,8,22,Rider Jun,14:59,14:44,8
+WR-00682,2026-02-12,11:18,Dela Paz,Household,1,25,Rider Jun,12:18,12:16,1
+WR-00683,2026-02-12,13:24,San Roque,Office,6,22,Rider Boyet,14:24,13:41,6
+WR-00684,2026-02-12,11:09,Dela Paz,Household,3,25,Rider Jun,12:09,12:26,3
+WR-00685,2026-02-12,08:38,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,09:38,09:31,2
+WR-00686,02/12/2026,17:12,Dela Paz,Household,3,25,Rider Jun,18:12,18:21,3
+WR-00687,2026-02-12,09:09,Mayamot,Household,3,25,Rider Jun,10:09,09:56,3
+WR-00688,02/12/2026,09:47,San Roque,Sari-sari Store,8,22,Rider Jun,10:47,10:19,8
+WR-00689,02/12/2026,10:22,Mayamot,Household,2,25,Rider Jun,11:22,10:59,2
+WR-00690,12-Feb-2026,17:48,Mayamot,Household,3,25,Rider Jun,18:48,19:13,3
+WR-00691,2026-02-12,09:00,Mayamot,Household,3,25,Rider Jun,10:00,09:49,3
+WR-00692,2026-02-12,11:52,Bagong Silang,Sari-sari Store,6,22,Rider Boyet,12:52,12:58,3
+WR-00693,2026-02-12,07:31,Dela Paz,Household,2,25,Rider Jun,08:31,08:29,2
+WR-00694,2026-02-12,17:26,Sta. Lucia,Sari-sari Store,5,22,Rider Boyet,18:26,18:32,5
+WR-00695,2026-02-13,10:00,Inarawan,Household,2,25,Rider Boyet,11:00,10:45,2
+WR-00696,2026-02-13,09:50,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,10:50,10:13,8
+WR-00697,2026-02-13,10:14,Dela Paz,Household,3,25,Rider Boyet,11:14,10:37,3
+WR-00698,2026-02-13,13:57,Bagong Silang,Household,3,25,Rider Boyet,14:57,14:20,3
+WR-00699,2026-02-13,18:41,San Roque,Household,3,25,Rider Boyet,19:41,19:34,3
+WR-00700,2026-02-13,12:17,Bagong Silang,Household,2,25,Rider Jun,13:17,13:25,2
+WR-00701,2026-02-13,10:41,Dela Paz,Household,3,25,Rider Jun,11:41,11:10,3
+WR-00702,2026-02-13,18:42,Bagong Silang,Household,1,25,Rider Boyet,19:42,19:49,1
+WR-00703,2026-02-13,12:58,Dela Paz,Household,3,25,Rider Jun,13:58,13:59,3
+WR-00704,2026-02-13,17:22,Inarawan,Office,4,22,Rider Jun,18:22,19:04,4
+WR-00705,2026-02-13,18:12,Inarawan,Sari-sari Store,3,22,Rider Boyet,19:12,19:40,1
+WR-00706,2026-02-13,11:23,Dela Paz,Sari-sari Store,8,22,Rider Jun,12:23,12:37 PM,8
+WR-00707,2026-02-13,11:53,San Roque,Household,2,25,Rider Boyet,12:53,13:02,2
+WR-00708,2026-02-13,11:52,San Roque,Office,5,22,Rider Jun,12:52,12:53,5
+WR-00709,2026-02-13,09:15,Brgy. Mayamot,Household,1,25,Rider Jun,10:15,10:12,1
+WR-00710,2026-02-13,16:09,Dela Paz,Sari-sari Store,5,22,Rider Jun,17:09,16:45,5
+WR-00711,2026-02-13,10:39,Bagong Silang,Sari-sari Store,8,22,Rider Boyet,11:39,11:21,8
+WR-00712,2026-02-13,11:41,San Roque,Sari-sari Store,6,22,Rider Jun,12:41,13:05,6
+WR-00713,2026-02-13,11:54,San Roque,Sari-sari Store,7,22,Rider Boyet,12:54,12:36,7
+WR-00714,2026-02-14,12:04,San Roque,Household,3,25,Rider Boyet,13:04,12:45,3
+WR-00715,2026-02-14,10:44,Bagong Silang,Household,2,25,Rider Jun,11:44,11:25,2
+WR-00716,2026-02-14,11:40,Bagong Silang,Sari-sari Store,6,22,Rider Jun,12:40,13:08,5
+WR-00717,2026-02-14,12:12,Inarawan,Office,10,22,Rider Jun,13:12,13:30,10
+WR-00718,14-Feb-2026,18:13,Dela Paz,Sari-sari Store,8,22,Rider Boyet,19:13,19:18,8
+WR-00719,2026-02-14,16:15,Inarawan,Sari-sari Store,8,22,Rider Jun,17:15,17:16,8
+WR-00720,2026-02-14,10:24,San Roque,Household,2,25,Rider Boyet,11:24,11:00,2
+WR-00721,2026-02-14,16:44,San Roque,Household,2,25,Rider Boyet,17:44,17:00,2
+WR-00722,2026-02-14,17:16,Sta. Lucia,Household,2,25,Rider Jun,18:16,18:18,2
+WR-00723,2026-02-14,13:49,San Roque,Sari-sari Store,5,22,Rider Boyet,14:49,14:18,5
+WR-00724,2026-02-14,17:11,Bagong Silang,Household,3,25,Rider Boyet,18:11,17:57,3
+WR-00725,2026-02-14,10:33,Sta. Lucia,Household,3,25,Rider Jun,11:33,11:20,3
+WR-00726,2026-02-14,16:52,Dela Paz,Sari-sari Store,7,22,Rider Boyet,17:52,17:35,7
+WR-00727,2026-02-14,16:56,Sta. Lucia,Household,2,25,Rider Jun,17:56,17:28,2
+WR-00728,2026-02-14,16:05,Bagong Silang,Sari-sari Store,5,22,Rider Jun,17:05,16:58,5
+WR-00729,2026-02-14,09:10,Mayamot,Household,1,25,Rider Boyet,10:10,09:35,1
+WR-00730,2026-02-14,16:37,DELA PAZ,Sari-sari Store,3,22,Rider Jun,17:37,17:27,2
+WR-00731,2026-02-14,17:26,Brgy. Sta. Lucia,Office,6,22,Rider Jun,18:26,18:52,6
+WR-00732,2026-02-14,09:36,San Roque,Sari-sari Store,4,22,Rider Boyet,10:36,10:13,1
+WR-00733,2026-02-14,16:22,Sta. Lucia,Household,2,25,Rider Jun,17:22,16:49,2
+WR-00734,2026-02-14,16:13,Dela Paz,Household,1,25,Rider Jun,17:13,17:01,1
+WR-00735,2026-02-14,15:31,Brgy. Dela Paz,Sari-sari Store,6,22,Rider Jun,16:31,16:11,6
+WR-00736,2026-02-14,10:40,San Roque,Household,3,25,Rider Jun,11:40,11:01,3
+WR-00737,2026-02-14,13:46,Mayamot,Household,3,25,Rider Jun,14:46,14:36,3
+WR-00738,2026-02-14,16:45,Bagong Silang,Office,8,22,Rider Jun,17:45,17:34,8
+WR-00739,2026-02-15,08:27,Mayamot,Household,3,25,Rider Jun,09:27,09:11,3
+WR-00740,2026-02-15,17:11,Bagong Silang,Office,7,22,Rider Jun,18:11,18:36,7
+WR-00741,2026-02-15,16:58,Dela Paz,Household,2,25,Rider Jun,17:58,17:56,2
+WR-00742,2026-02-15,12:32,Mayamot,Sari-sari Store,5,22,Rider Jun,13:32,13:58,4
+WR-00743,2026-02-15,10:39,Dela Paz,Household,2,25,Rider Jun,11:39,11:17,2
+WR-00744,2026-02-15,18:36,San Roque,Sari-sari Store,7,22,Rider Boyet,19:36,19:36,7
+WR-00745,2026-02-15,12:08,Bagong Silang,Household,2,25,Rider Boyet,13:08,01:01 PM,2
+WR-00746,2026-02-15,13:05,San Roque,Household,1,25,Rider Jun,14:05,14:00,1
+WR-00747,2026-02-15,12:00,Sta. Lucia,Household,1,25,Rider Boyet,13:00,01:02 PM,1
+WR-00748,2026-02-15,15:55,San Roque,Household,3,25,Rider Jun,16:55,16:35,3
+WR-00749,2026-02-15,12:01,Sta. Lucia,Household,3,25,Rider Jun,13:01,13:23,3
+WR-00750,2026-02-15,17:14,San Roque,Household,2,25,Rider Jun,18:14,18:09,0
+WR-00751,2026-02-16,12:44,Dela Paz,Household,2,25,Rider Jun,13:44,14:03,2
+WR-00752,2026-02-16,09:16,Inarawan,Sari-sari Store,8,22,Rider Jun,10:16,10:16,7
+WR-00753,2026-02-16,13:11,Sta. Lucia,Household,3,25,Rider Boyet,14:11,13:24,3
+WR-00754,2026-02-16,08:03,Dela Paz,Household,3,25,Rider Boyet,09:03,08:35 AM,3
+WR-00755,2026-02-16,17:44,Bagong Silang,Household,1,25,Rider Jun,18:44,18:56,1
+WR-00756,2026-02-16,17:18,San Roque,Household,3,25,Rider Jun,18:18,18:26,3
+WR-00757,2026-02-16,11:03,Mayamot,Household,3,25,Rider Jun,12:03,12:39,3
+WR-00758,2026-02-16,11:40,Mayamot,Household,2,25,Rider Boyet,12:40,12:42,2
+WR-00759,2026-02-16,11:49,Mayamot,Office,4,22,Rider Jun,12:49,13:07,4
+WR-00760,2026-02-16,12:22,Sta. Lucia,Household,2,25,Rider Jun,13:22,13:49,2
+WR-00761,2026-02-16,16:51,Sta. Lucia,Sari-sari Store,4,22,Rider Jun,17:51,17:39,1
+WR-00762,2026-02-16,17:56,Mayamot,Sari-sari Store,7,22,Rider Jun,18:56,19:27,7
+WR-00763,2026-02-16,19:37,Dela Paz,Household,3,25,Rider Jun,20:37,20:36,3
+WR-00764,2026-02-16,15:52,Mayamot,Sari-sari Store,7,22,Rider Jun,16:52,16:59,7
+WR-00765,2026-02-16,13:50,Inarawan,Household,3,25,Rider Boyet,14:50,14:31,3
+WR-00766,2026-02-17,15:55,San Roque,Office,6,22,Rider Jun,16:55,16:22,6
+WR-00767,2026-02-17,16:32,Mayamot,Household,3,25,Rider Jun,17:32,17:21,3
+WR-00768,2026-02-17,13:46,Dela Paz,Sari-sari Store,7,22,Rider Jun,14:46,14:15,7
+WR-00769,2026-02-17,19:41,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,20:41,20:11,8
+WR-00770,2026-02-17,18:41,San Roque,Household,2,25,Rider Jun,19:41,19:57,2
+WR-00771,2026-02-17,18:52,Bagong Silang,Household,2,25,Rider Jun,19:52,20:10,2
+WR-00772,02/17/2026,15:32,Dela Paz,Office,6,22,Rider Jun,16:32,15:56,6
+WR-00773,17-Feb-2026,16:08,San Roque,Household,3,25,Rider Jun,17:08,16:59,3
+WR-00774,2026-02-17,15:48,San Roque,Household,1,25,Rider Boyet,16:48,15:55,1
+WR-00775,2026-02-17,08:28,San Roque,Sari-sari Store,4,22,Rider Boyet,09:28,08:53,2
+WR-00776,2026-02-17,18:21,Inarawan,Household,3,25,Rider Jun,19:21,19:57,3
+WR-00777,2026-02-17,17:22,Mayamot,Household,1,25,Rider Boyet,18:22,06:17 PM,1
+WR-00778,2026-02-17,12:51,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,13:51,14:13,0
+WR-00779,2026-02-17,18:14,San Roque,Household,1,25,Rider Jun,19:14,19:17,1
+WR-00780,2026-02-17,18:18,Bagong Silang,Household,3,25,Rider Jun,19:18,19:47,3
+WR-00781,2026-02-17,17:24,San Roque,Sari-sari Store,4,22,Rider Jun,18:24,18:44,4
+WR-00782,2026-02-17,17:15,San Roque,Household,2,25,Rider Jun,18:15,18:05,2
+WR-00783,2026-02-17,09:49,Mayamot,Household,1,25,Rider Jun,10:49,10:44,1
+WR-00784,2026-02-18,12:24,SAN ROQUE,Sari-sari Store,3,22,Rider Jun,13:24,13:40,3
+WR-00785,2026-02-18,14:34,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,15:34,15:31,6
+WR-00786,2026-02-18,19:01,Bagong Silang,Sari-sari Store,3,22,Rider Jun,20:01,19:45,3
+WR-00787,2026-02-18,18:05,Mayamot,Household,1,25,Rider Jun,19:05,19:22,1
+WR-00788,2026-02-18,17:13,Mayamot,Household,3,25,Rider Jun,18:13,18:48,3
+WR-00789,2026-02-18,09:27,Mayamot,Household,1,25,Rider Jun,10:27,10:02,1
+WR-00790,2026-02-18,15:17,San Roque,Household,3,25,Rider Jun,16:17,15:57,3
+WR-00791,2026-02-18,18:11,Bagong Silang,Sari-sari Store,8,22,Rider Jun,19:11,19:21,8
+WR-00792,2026-02-18,11:12,Sta. Lucia,Household,3,25,Rider Jun,12:12,12:24,3
+WR-00793,2026-02-18,12:45,Inarawan,Household,2,25,Rider Jun,13:45,14:15,2
+WR-00794,2026-02-18,09:11,Dela Paz,Household,2,25,Rider Boyet,10:11,09:43,2
+WR-00795,2026-02-18,18:14,Inarawan,Household,2,25,Rider Jun,19:14,19:36,2
+WR-00796,2026-02-18,12:17,Inarawan,Sari-sari Store,3,22,Rider Jun,13:17,01:44 PM,3
+WR-00797,18-Feb-2026,19:41,Sta. Lucia,Household,3,25,Rider Boyet,20:41,20:19,3
+WR-00798,2026-02-18,10:39,Sta. Lucia,Household,2,25,Rider Jun,11:39,11:19,2
+WR-00799,2026-02-18,07:01,San Roque,Household,2,25,Rider Jun,08:01,07:41,2
+WR-00800,2026-02-18,12:55,San Roque,Sari-sari Store,6,22,Rider Jun,13:55,13:47,6
+WR-00801,2026-02-18,18:52,Bagong Silang,Office,7,22,Rider Boyet,19:52,20:05,6
+WR-00802,2026-02-19,07:23,Inarawan,Household,2,25,Rider Jun,08:23,08:25,2
+WR-00803,2026-02-19,18:47,Sta. Lucia,Household,3,25,Rider Boyet,19:47,19:41,3
+WR-00804,2026-02-19,11:54,Mayamot,Household,2,25,Rider Boyet,12:54,12:56,2
+WR-00805,2026-02-19,07:11,Bagong Silang,Sari-sari Store,4,22,Rider Jun,08:11,08:02,4
+WR-00806,2026-02-19,19:55,Mayamot,Household,1,25,Rider Jun,20:55,20:34,1
+WR-00807,2026-02-19,19:20,San Roque,Household,1,25,Rider Jun,20:20,20:12,1
+WR-00808,2026-02-19,16:25,Bagong Silang,Household,1,25,Rider Jun,17:25,17:04,1
+WR-00809,19-Feb-2026,09:41,Bagong Silang,Household,3,25,Rider Jun,10:41,10:37,3
+WR-00810,2026-02-19,16:50,Dela Paz,Household,2,25,Rider Boyet,17:50,17:30,2
+WR-00811,2026-02-19,11:18,Dela Paz,Household,2,25,Rider Jun,12:18,12:45,2
+WR-00812,2026-02-19,11:47,Dela Paz,Household,2,25,Rider Jun,12:47,13:01,2
+WR-00813,2026-02-19,13:17,Bagong Silang,Household,3,25,Rider Jun,14:17,14:00,3
+WR-00814,2026-02-19,12:43,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,13:43,14:02,5
+WR-00815,2026-02-19,17:21,Bagong Silang,Household,3,25,Rider Jun,18:21,18:21,3
+WR-00816,2026-02-19,09:44,Inarawan,Household,2,25,Rider Jun,10:44,10:57,2
+WR-00817,2026-02-19,18:17,Dela Paz,Household,1,25,Rider Jun,19:17,07:45 PM,1
+WR-00818,2026-02-19,16:21,Bagong Silang,Office,9,22,Rider Boyet,17:21,17:06,9
+WR-00819,2026-02-19,16:25,Dela Paz,Sari-sari Store,4,22,Rider Boyet,17:25,17:02,2
+WR-00820,2026-02-19,10:23,Dela Paz,Sari-sari Store,8,22,Rider Boyet,11:23,11:04,8
+WR-00821,2026-02-20,17:52,San Roque,Office,10,22,Rider Jun,18:52,19:16,3
+WR-00822,2026-02-20,19:32,Bagong Silang,Household,1,25,Rider Jun,20:32,20:14,0
+WR-00823,2026-02-20,12:42,Dela Paz,Household,1,25,Rider Jun,13:42,14:03,1
+WR-00824,2026-02-20,14:56,San Roque,Household,2,25,Rider Jun,15:56,15:38,2
+WR-00825,02/20/2026,13:57,Dela Paz,Household,2,25,Rider Boyet,14:57,14:07,2
+WR-00826,2026-02-20,17:52,STA. LUCIA,Household,1,25,Rider Jun,18:52,19:00,1
+WR-00827,02/20/2026,13:50,San Roque,Household,2,25,Rider Boyet,14:50,14:29,2
+WR-00828,2026-02-20,16:25,Dela Paz,Sari-sari Store,6,22,Rider Boyet,17:25,16:38,6
+WR-00829,2026-02-20,07:22,San Roque,Household,2,25,Rider Jun,08:22,07:52,2
+WR-00830,2026-02-20,11:37,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,12:37,12:30,6
+WR-00831,2026-02-20,15:46,Mayamot,Office,4,22,Rider Jun,16:46,16:25,4
+WR-00832,2026-02-20,10:06,San Roque,Household,2,25,Rider Boyet,11:06,10:43,2
+WR-00833,2026-02-20,17:01,Sta. Lucia,Sari-sari Store,6,22,Rider Boyet,18:01,18:05,2
+WR-00834,2026-02-20,09:53,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,10:53,10:21,0
+WR-00835,2026-02-20,19:34,Bagong Silang,Sari-sari Store,6,22,Rider Jun,20:34,20:18,2
+WR-00836,02/20/2026,19:28,Mayamot,Household,1,25,Rider Jun,20:28,20:03,1
+WR-00837,2026-02-21,11:44,Sta. Lucia,Household,3,25,Rider Jun,12:44,12:40,3
+WR-00838,2026-02-21,15:36,Mayamot,Household,1,25,Rider Jun,16:36,16:42,1
+WR-00839,2026-02-21,16:31,San Roque,Household,3,25,Rider Jun,17:31,17:09,3
+WR-00840,2026-02-21,14:53,Sta. Lucia,Household,3,25,Rider Jun,15:53,15:44,3
+WR-00841,2026-02-21,11:13,Dela Paz,Household,2,25,Rider Jun,12:13,12:19,2
+WR-00842,2026-02-21,07:43,San Roque,Sari-sari Store,4,22,Rider Jun,08:43,08:30,4
+WR-00843,2026-02-21,11:46,Dela Paz,Household,3,25,Rider Boyet,12:46,12:54 PM,3
+WR-00844,2026-02-21,11:53,Dela Paz,Office,4,22,Rider Boyet,12:53,12:48,4
+WR-00845,2026-02-21,09:04,San Roque,Household,3,25,Rider Jun,10:04,09:50,3
+WR-00846,2026-02-21,17:04,Dela Paz,Office,10,22,Rider Jun,18:04,18:01,4
+WR-00847,2026-02-21,17:21,Sta Lucia,Household,3,25,Rider Boyet,18:21,17:58,3
+WR-00848,2026-02-21,16:39,San Roque,Office,5,22,Rider Jun,17:39,17:29,2
+WR-00849,2026-02-21,17:19,Dela Paz,Household,3,25,Rider Jun,18:19,18:48,3
+WR-00850,2026-02-21,09:02,Bagong Silang,Household,2,25,Rider Jun,10:02,09:35,2
+WR-00851,2026-02-21,08:20,Mayamot,Sari-sari Store,5,22,Rider Boyet,09:20,09:06,5
+WR-00852,2026-02-21,12:10,Sta. Lucia,Household,2,25,Rider Jun,13:10,13:11,0
+WR-00853,2026-02-21,11:12,Bagong Silang,Household,2,25,Rider Jun,12:12,12:33,2
+WR-00854,2026-02-21,13:47,San Roque,Household,1,25,Rider Boyet,14:47,02:02 PM,1
+WR-00855,2026-02-21,18:50,Mayamot,Sari-sari Store,5,22,Rider Jun,19:50,20:24,5
+WR-00856,2026-02-21,18:07,Dela Paz,Household,3,25,Rider Jun,19:07,19:24,3
+WR-00857,2026-02-22,16:38,Dela Paz,Sari-sari Store,8,22,Rider Jun,17:38,17:02,3
+WR-00858,2026-02-22,12:46,Mayamot,Household,2,25,Rider Boyet,13:46,14:02,2
+WR-00859,2026-02-22,11:19,Bagong Silang,Household,3,25,Rider Jun,12:19,12:44,3
+WR-00860,2026-02-22,12:17,Sta. Lucia,Sari-sari Store,4,22,Rider Jun,13:17,01:32 PM,4
+WR-00861,2026-02-22,18:58,Mayamot,Household,3,25,Rider Jun,19:58,20:10,3
+WR-00862,2026-02-22,15:34,Dela Paz,Household,2,25,Rider Boyet,16:34,16:18,2
+WR-00863,2026-02-22,13:33,Bagong Silang,Sari-sari Store,4,22,Rider Boyet,14:33,14:10,0
+WR-00864,2026-02-22,11:38,Inarawan,Sari-sari Store,7,22,Rider Jun,12:38,13:20,7
+WR-00865,2026-02-22,09:29,Brgy. Inarawan,Office,4,22,Rider Jun,10:29,10:15,4
+WR-00866,2026-02-22,17:02,Bagong Silang,Household,2,25,Rider Boyet,18:02,18:06,2
+WR-00867,2026-02-23,10:10,Sta. Lucia,Sari-sari Store,3,22,Rider Jun,11:10,10:36,3
+WR-00868,2026-02-23,15:28,Mayamot,Sari-sari Store,6,22,Rider Jun,16:28,04:05 PM,6
+WR-00869,2026-02-23,11:40,Mayamot,Sari-sari Store,6,22,Rider Jun,12:40,13:05,6
+WR-00870,2026-02-23,11:22,San Roque,Sari-sari Store,5,22,Rider Jun,12:22,12:39,5
+WR-00675,2026-02-11,12:12,Dela Paz,Sari-sari Store,5,22,Rider Boyet,13:12,12:54,5
+WR-00871,2026-02-23,13:18,San Roque,Office,10,22,Rider Boyet,14:18,13:50,10
+WR-00872,2026-02-23,12:08,Sta. Lucia,Household,3,25,Rider Jun,13:08,13:27,3
+WR-00873,2026-02-23,19:39,Dela Paz,Household,1,25,Rider Jun,20:39,20:36,1
+WR-00874,2026-02-23,12:30,Sta. Lucia,Sari-sari Store,3,22,Rider Jun,13:30,13:51,3
+WR-00875,2026-02-23,13:20,San Roque,Sari-sari Store,6,22,Rider Jun,14:20,13:47,6
+WR-00876,2026-02-23,13:30,Dela Paz,Household,2,25,Rider Jun,14:30,13:57,2
+WR-00877,2026-02-23,12:07,Dela Paz,Office,10,22,Rider Boyet,13:07,12:56,6
+WR-00878,2026-02-23,16:32,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,17:32,17:03,7
+WR-00879,2026-02-23,08:20,Bagong Silang,Sari-sari Store,5,22,Rider Jun,09:20,09:02,5
+WR-00880,23-Feb-2026,15:01,Dela Paz,Household,2,25,Rider Boyet,16:01,15:24,2
+WR-00881,2026-02-23,11:18,San Roque,Sari-sari Store,7,22,Rider Jun,12:18,12:30 PM,7
+WR-00882,2026-02-23,18:58,Sta. Lucia,Household,2,25,Rider Jun,19:58,20:01,2
+WR-00883,2026-02-24,14:32,San Roque,Household,3,25,Rider Jun,15:32,15:22,3
+WR-00884,2026-02-24,17:47,San Roque,Household,3,25,Rider Boyet,18:47,18:51,3
+WR-00885,2026-02-24,13:12,Bagong Silang,Household,3,25,Rider Boyet,14:12,01:46 PM,3
+WR-00886,2026-02-24,10:43,Mayamot,Sari-sari Store,3,22,Rider Boyet,11:43,11:21,3
+WR-00887,2026-02-24,08:04,San Roque,Household,3,25,Rider Jun,09:04,08:34,3
+WR-00888,2026-02-24,10:54,Bagong Silang,Sari-sari Store,8,22,Rider Boyet,11:54,11:25,8
+WR-00889,2026-02-24,11:11,Dela Paz,Household,3,25,Rider Boyet,12:11,12:16,3
+WR-00890,02/24/2026,16:53,Dela Paz,Household,3,25,Rider Jun,17:53,17:41,3
+WR-00891,2026-02-24,16:25,San Roque,Office,10,22,Rider Boyet,17:25,16:36,10
+WR-00892,2026-02-24,18:27,Mayamot,Sari-sari Store,8,22,Rider Jun,19:27,19:37,8
+WR-00893,2026-02-24,10:50,San Roque,Household,1,25,Rider Jun,11:50,11:35,0
+WR-00894,2026-02-24,12:21,Sta. Lucia,Household,1,25,Rider Boyet,13:21,13:28,1
+WR-00895,2026-02-24,15:21,Sta. Lucia,Office,6,22,Rider Boyet,16:21,15:32,3
+WR-00896,2026-02-24,08:21,San Roque,Household,1,25,Rider Jun,09:21,08:41,1
+WR-00897,2026-02-24,18:46,Sta. Lucia,Household,3,25,Rider Boyet,19:46,19:49,2
+WR-00898,2026-02-24,10:13,Dela Paz,Sari-sari Store,5,22,Rider Jun,11:13,11:03,0
+WR-00899,2026-02-25,17:47,Sta. Lucia,Household,3,25,Rider Boyet,18:47,18:58,3
+WR-00900,2026-02-25,12:23,Dela Paz,Household,1,25,Rider Jun,13:23,13:26,1
+WR-00901,2026-02-25,18:47,Sta. Lucia,Household,2,25,Rider Boyet,19:47,19:39,2
+WR-00902,2026-02-25,11:35,San Roque,Household,3,25,Rider Jun,12:35,12:27,3
+WR-00903,2026-02-25,17:21,Bagong Silang,Household,2,25,Rider Boyet,18:21,18:33,2
+WR-00904,2026-02-25,13:15,Sta. Lucia,Household,3,25,Rider Jun,14:15,14:05,1
+WR-00905,2026-02-25,10:26,Sta. Lucia,Household,1,25,Rider Jun,11:26,10:54,1
+WR-00475,2026-01-31,11:58,Inarawan,Sari-sari Store,4,22,Rider Jun,12:58,01:45 PM,1
+WR-00906,2026-02-25,17:42,Bagong Silang,Household,1,25,Rider Jun,18:42,19:12,1
+WR-00907,2026-02-25,11:34,San Roque,Household,2,25,Rider Jun,12:34,12:55,2
+WR-00908,2026-02-25,17:57,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,18:57,18:49,0
+WR-00909,2026-02-25,19:23,San Roque,Sari-sari Store,7,22,Rider Jun,20:23,20:03,7
+WR-00910,2026-02-25,10:20,San Roque,Office,6,22,Rider Jun,11:20,10:42,6
+WR-00911,2026-02-25,18:26,DELA PAZ,Sari-sari Store,8,22,Rider Jun,19:26,19:30,8
+WR-00912,2026-02-25,18:02,Bagong Silang,Household,1,25,Rider Boyet,19:02,19:10,1
+WR-00913,2026-02-25,12:47,Dela Paz,Household,1,25,Rider Jun,13:47,14:06,0
+WR-00914,2026-02-25,18:19,Dela Paz,Household,2,25,Rider Jun,19:19,19:29,2
+WR-00915,2026-02-25,11:57,Inarawan,Household,2,25,Rider Jun,12:57,13:45,2
+WR-00916,2026-02-25,13:36,San Roque,Household,3,25,Rider Boyet,14:36,14:06,3
+WR-00917,2026-02-26,15:18,Mayamot,Household,3,25,Rider Jun,16:18,16:22,3
+WR-00918,2026-02-26,17:31,San Roque,Household,1,25,Rider Boyet,18:31,18:20,1
+WR-00919,2026-02-26,17:23,Dela Paz,Household,1,25,Rider Jun,18:23,18:22,1
+WR-00920,2026-02-26,11:58,Bagong Silang,Household,3,25,Rider Boyet,12:58,13:05,3
+WR-00921,2026-02-26,11:32,Mayamot,Household,1,25,Rider Jun,12:32,12:47,0
+WR-00922,2026-02-26,19:33,Dela Paz,Sari-sari Store,7,22,Rider Boyet,20:33,19:57,0
+WR-00923,2026-02-26,11:45,Mayamot,Household,3,25,Rider Jun,12:45,13:17,3
+WR-00924,2026-02-26,14:51,Brgy. Inarawan,Household,1,25,Rider Jun,15:51,15:49,1
+WR-00925,2026-02-26,11:27,Dela Paz,Office,8,22,Rider Jun,12:27,12:34,6
+WR-00926,2026-02-26,07:00,Inarawan,Sari-sari Store,8,22,Rider Jun,08:00,08:01,8
+WR-00927,2026-02-26,08:55,Dela Paz,Sari-sari Store,3,22,Rider Jun,09:55,09:47,3
+WR-00928,2026-02-26,07:09,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,08:09,07:57,4
+WR-00929,2026-02-26,19:03,Bagong Silang,Household,1,25,Rider Jun,20:03,19:48,1
+WR-00930,2026-02-26,11:04,Mayamot,Sari-sari Store,4,22,Rider Boyet,12:04,12:13,4
+WR-00931,2026-02-26,14:11,Bagong Silang,Household,1,25,Rider Jun,15:11,14:40,1
+WR-00932,2026-02-26,17:51,DELA PAZ,Sari-sari Store,7,22,Rider Jun,18:51,18:45,3
+WR-00933,2026-02-26,13:28,San Roque,Office,6,22,Rider Jun,14:28,14:14,6
+WR-00934,2026-02-26,11:29,Sta. Lucia,Household,2,25,Rider Jun,12:29,12:42,0
+WR-00935,2026-02-26,11:20,Dela Paz,Office,6,22,Rider Jun,12:20,12:25,6
+WR-00936,2026-02-27,16:24,San Roque,Household,1,25,Rider Boyet,17:24,16:59,1
+WR-00937,2026-02-27,13:30,Mayamot,Sari-sari Store,3,22,Rider Boyet,14:30,14:17,3
+WR-00938,2026-02-27,17:40,Inarawan,Sari-sari Store,3,22,Rider Jun,18:40,19:21,0
+WR-00939,2026-02-27,07:25,San Roque,Sari-sari Store,6,22,Rider Jun,08:25,08:15,3
+WR-00940,2026-02-27,08:59,Bagong Silang,Household,2,25,Rider Jun,09:59,09:36,2
+WR-00941,2026-02-27,16:37,Mayamot,Sari-sari Store,4,22,Rider Jun,17:37,17:16,4
+WR-00942,2026-02-27,12:48,Bagong Silang,Household,2,25,Rider Jun,13:48,14:13,2
+WR-00943,2026-02-27,19:59,Mayamot,Household,2,25,Rider Jun,20:59,21:02,2
+WR-00944,2026-02-27,17:49,Mayamot,Household,2,25,Rider Boyet,18:49,19:01,2
+WR-00945,2026-02-27,18:31,Dela Paz,Office,8,22,Rider Boyet,19:31,19:37,8
+WR-00946,2026-02-27,12:09,Bagong Silang,Household,3,25,Rider Jun,13:09,13:30,3
+WR-00947,2026-02-27,16:42,Sta. Lucia,Sari-sari Store,7,22,Rider Jun,17:42,17:35,7
+WR-00948,2026-02-27,17:09,Dela Paz,Sari-sari Store,3,22,Rider Jun,18:09,18:06,3
+WR-00949,2026-02-27,17:09,Sta. Lucia,Household,1,25,Rider Jun,18:09,18:10,1
+WR-00950,2026-02-27,16:08,Bagong Silang,Office,7,22,Rider Boyet,17:08,16:49,6
+WR-00951,2026-02-27,18:36,Dela Paz,Sari-sari Store,5,22,Rider Jun,19:36,19:48,4
+WR-00952,2026-02-27,11:36,Sta. Lucia,Household,1,25,Rider Jun,12:36,13:03,1
+WR-00953,02/27/2026,19:05,Brgy. Dela Paz,Sari-sari Store,7,22,Rider Jun,20:05,19:53,7
+WR-00954,2026-02-27,18:45,San Roque,Household,1,25,Rider Jun,19:45,20:08,1
+WR-00955,2026-02-28,12:36,Sta. Lucia,Household,2,25,Rider Boyet,13:36,13:47,2
+WR-00956,2026-02-28,17:29,San Roque,Household,,25,Rider Jun,18:29,18:44,1
+WR-00957,2026-02-28,11:38,San Roque,Household,1,25,Rider Jun,12:38,12:49,1
+WR-00958,2026-02-28,07:12,Dela Paz,Household,1,25,Rider Boyet,08:12,07:46,1
+WR-00959,2026-02-28,10:30,San Roque,Household,3,25,Rider Jun,11:30,11:17,3
+WR-00960,2026-02-28,10:28,Sta. Lucia,Household,1,25,Rider Jun,11:28,11:18,1
+WR-00961,2026-02-28,10:53,Bagong Silang,Household,1,25,Rider Jun,11:53,11:46,1
+WR-00962,2026-02-28,18:38,Inarawan,Household,2,25,Rider Jun,19:38,19:53,2
+WR-00963,2026-02-28,16:38,Dela Paz,Office,4,22,Rider Jun,17:38,17:33,3
+WR-00964,2026-02-28,18:41,Bagong Silang,Household,3,25,Rider Jun,19:41,19:38,3
+WR-00965,2026-02-28,18:25,Dela Paz,Household,1,25,Rider Boyet,19:25,19:23,1
+WR-00966,2026-02-28,14:23,Mayamot,Household,3,25,Rider Jun,15:23,15:28,3
+WR-00967,02/28/2026,12:19,Inarawan,Sari-sari Store,3,22,Rider Jun,13:19,13:43,3
+WR-00968,2026-02-28,09:37,Dela Paz,Sari-sari Store,7,22,Rider Boyet,10:37,10:03,0
+WR-00969,2026-02-28,08:49,San Roque,Household,2,25,Rider Boyet,09:49,09:24,1
+WR-00970,2026-02-28,11:28,Inarawan,Household,1,25,Rider Boyet,12:28,12:59,1
+WR-00971,2026-02-28,19:44,San Roque,Household,2,25,Rider Boyet,20:44,20:17,2
+WR-00972,2026-02-28,10:33,San Roque,Household,2,25,Rider Boyet,11:33,10:56,2
+WR-00973,2026-02-28,19:17,Sta. Lucia,Household,3,25,Rider Jun,20:17,20:09,3
+WR-00974,2026-02-28,16:01,Inarawan,Sari-sari Store,6,22,Rider Boyet,17:01,17:01,2
+WR-00975,2026-02-28,16:38,Mayamot,Household,2,25,Rider Jun,17:38,17:47,2
+WR-00976,2026-02-28,17:01,Sta. Lucia,Household,2,25,Rider Boyet,18:01,17:59,2
+WR-00977,2026-02-28,09:23,San Roque,Household,1,25,Rider Jun,10:23,09:55,1
+WR-00978,2026-02-28,17:54,Dela Paz,Household,1,25,Rider Jun,18:54,18:53,1
+WR-00979,2026-02-28,09:46,Sta. Lucia,Household,1,25,Rider Jun,10:46,10:41,1
+WR-00980,2026-02-28,14:20,Bagong Silang,Sari-sari Store,7,22,Rider Jun,15:20,14:52,2
+WR-00981,2026-03-01,13:59,Mayamot,Household,3,25,Rider Jun,14:59,02:46 PM,3
+WR-00982,2026-03-01,09:55,Mayamot,Office,5,22,Rider Jun,10:55,10:35,5
+WR-00983,2026-03-01,15:27,Inarawan,Household,2,25,Rider Boyet,16:27,16:21,2
+WR-00984,2026-03-01,13:10,Sta. Lucia,Household,3,25,Rider Jun,14:10,13:47,2
+WR-00985,2026-03-01,09:46,Bagong Silang,Household,2,25,Rider Jun,10:46,10:36,2
+WR-00986,2026-03-01,16:12,San Roque,Household,1,25,Rider Boyet,17:12,16:35,1
+WR-00987,2026-03-01,15:10,Dela Paz,Sari-sari Store,7,22,Rider Jun,16:10,15:48,7
+WR-00988,2026-03-01,16:08,Sta. Lucia,Household,2,25,Rider Jun,17:08,16:34,2
+WR-00989,2026-03-01,08:33,Mayamot,Household,3,25,Rider Jun,09:33,09:23,3
+WR-00990,2026-03-01,12:03,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,13:03,13:11,5
+WR-00991,2026-03-01,16:10,San Roque,Household,1,25,Rider Jun,17:10,16:50,1
+WR-00992,2026-03-01,11:05,Mayamot,Sari-sari Store,8,22,Rider Jun,12:05,12:41,7
+WR-00993,2026-03-01,16:50,San Roque,Household,3,25,Rider Jun,17:50,17:28,3
+WR-00994,2026-03-02,13:28,Mayamot,Household,3,25,Rider Jun,14:28,14:22,3
+WR-00995,2026-03-02,18:48,Mayamot,Household,3,25,Rider Boyet,19:48,19:44,3
+WR-00996,2026-03-02,08:50,Bagong Silang,Sari-sari Store,4,22,Rider Jun,09:50,09:17,4
+WR-00997,2026-03-02,19:07,Sta. Lucia,Office,10,22,Rider Jun,20:07,19:55,10
+WR-00329,2026-01-22,10:09,Sta. Lucia,Household,2,25,Rider Boyet,11:09,10:46,2
+WR-00998,2026-03-02,11:39,Sta. Lucia,Household,2,25,Rider Jun,12:39,12:58,2
+WR-00999,02-Mar-2026,10:15,San Roque,Office,7,22,Rider Boyet,11:15,10:22,7
+WR-01000,2026-03-02,09:44,Bagong Silang,Household,3,25,Rider Jun,10:44,10:39,3
+WR-01001,2026-03-02,13:00,San Roque,Office,7,22,Rider Jun,14:00,01:40 PM,7
+WR-01002,2026-03-02,13:15,San Roque,Sari-sari Store,5,22,Rider Jun,14:15,13:46,5
+WR-01003,2026-03-02,17:08,Bagong Silang,Sari-sari Store,6,22,Rider Boyet,18:08,17:50,6
+WR-01004,2026-03-02,16:56,Brgy. Sta. Lucia,Household,2,25,Rider Jun,17:56,17:18,2
+WR-01005,2026-03-02,09:56,BAGONG SILANG,Household,1,25,Rider Boyet,10:56,10:33,0
+WR-01006,2026-03-02,13:33,Bagong Silang,Household,1,25,Rider Boyet,14:33,13:52,1
+WR-01007,2026-03-02,07:04,Sta. Lucia,Household,2,25,Rider Boyet,08:04,07:12,0
+WR-01008,2026-03-02,16:45,Dela Paz,Household,1,25,Rider Jun,17:45,17:18,1
+WR-01009,2026-03-02,18:49,Inarawan,Household,1,25,Rider Jun,19:49,20:25,1
+WR-01010,2026-03-02,13:47,Mayamot,Household,2,25,Rider Boyet,14:47,14:21,2
+WR-01011,2026-03-02,13:27,Dela Paz,Sari-sari Store,6,22,Rider Jun,14:27,14:22,0
+WR-01012,2026-03-03,18:38,Bagong Silang,Household,1,25,Rider Jun,19:38,20:01,0
+WR-01013,2026-03-03,11:04,Sta. Lucia,Household,3,25,Rider Jun,12:04,12:01,3
+WR-01014,2026-03-03,17:41,Inarawan,Household,1,25,Rider Jun,18:41,18:59,1
+WR-01015,03/03/2026,16:51,Dela Paz,Household,1,25,Rider Jun,17:51,17:45,1
+WR-01016,2026-03-03,17:50,San Roque,Household,2,25,Rider Jun,18:50,19:07,2
+WR-01017,2026-03-03,09:18,Dela Paz,Sari-sari Store,4,22,Rider Jun,10:18,10:02,1
+WR-01018,2026-03-03,14:50,Mayamot,Sari-sari Store,6,22,Rider Jun,15:50,15:41,6
+WR-01019,2026-03-03,13:57,Brgy. Sta. Lucia,Office,4,22,Rider Jun,14:57,14:50,4
+WR-01020,2026-03-03,17:35,San Roque,Sari-sari Store,5,22,Rider Boyet,18:35,18:44,0
+WR-01021,2026-03-03,08:05,Mayamot,Household,2,25,Rider Boyet,09:05,08:37,2
+WR-01022,2026-03-03,10:47,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,11:47,11:41,6
+WR-01023,2026-03-03,12:39,San Roque,Sari-sari Store,7,22,Rider Jun,13:39,13:47,4
+WR-01024,2026-03-03,15:53,Mayamot,Household,3,25,Rider Boyet,16:53,16:19,3
+WR-01025,2026-03-03,13:45,Bagong Silang,Sari-sari Store,7,22,Rider Jun,14:45,14:10,7
+WR-01026,2026-03-03,08:39,Sta. Lucia,Household,2,25,Rider Boyet,09:39,08:55,1
+WR-01027,2026-03-03,11:57,Mayamot,Household,2,25,Rider Boyet,12:57,13:13,2
+WR-01028,03-Mar-2026,18:18,Inarawan,Household,2,25,Rider Jun,19:18,19:38,2
+WR-01029,2026-03-04,15:14,San Roque,Household,1,25,Rider Jun,16:14,16:09,1
+WR-01030,2026-03-04,15:45,Sta. Lucia,Sari-sari Store,4,22,Rider Jun,16:45,16:20,4
+WR-01031,2026-03-04,16:36,San Roque,Sari-sari Store,4,22,Rider Boyet,17:36,16:56,2
+WR-01032,2026-03-04,15:32,DELA PAZ,Household,1,25,Rider Boyet,16:32,15:45,1
+WR-01033,2026-03-04,16:07,Dela Paz,Household,3,25,Rider Boyet,17:07,04:40 PM,3
+WR-01034,2026-03-04,17:33,Mayamot,Household,2,25,Rider Jun,18:33,18:49,2
+WR-01035,2026-03-04,15:24,Mayamot,Household,2,25,Rider Jun,16:24,16:32,2
+WR-01036,2026-03-04,07:48,Dela Paz,Sari-sari Store,6,22,Rider Jun,08:48,08:43,4
+WR-01037,2026-03-04,17:16,Dela Paz,Household,3,25,Rider Boyet,18:16,18:23,3
+WR-01038,2026-03-04,12:23,Sta. Lucia,Household,3,25,Rider Jun,13:23,13:25,3
+WR-01039,2026-03-04,15:05,Sta. Lucia,Household,1,25,Rider Boyet,16:05,15:18,1
+WR-01040,2026-03-04,17:35,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,18:35,19:01,2
+WR-01041,2026-03-04,16:25,San Roque,Household,2,25,Rider Jun,17:25,17:10,2
+WR-01042,2026-03-04,18:04,Sta. Lucia,Household,1,25,Rider Jun,19:04,19:02,1
+WR-01043,2026-03-04,18:48,Dela Paz,Office,10,22,Rider Boyet,19:48,19:36,10
+WR-01044,2026-03-04,10:49,San Roque,Household,3,25,Rider Jun,11:49,11:09,3
+WR-01045,03/04/2026,11:05,Bagong Silang,Household,3,25,Rider Boyet,12:05,12:02,3
+WR-01046,2026-03-04,18:57,Mayamot,Household,1,25,Rider Jun,19:57,20:37,0
+WR-01047,2026-03-04,17:19,Inarawan,Sari-sari Store,8,22,Rider Jun,18:19,19:00,8
+WR-01048,2026-03-05,11:28,Sta. Lucia,Household,1,25,Rider Boyet,12:28,12:22,1
+WR-01049,2026-03-05,17:52,Dela Paz,Household,1,25,Rider Jun,18:52,18:58,1
+WR-01050,2026-03-05,17:48,Inarawan,Sari-sari Store,6,22,Rider Jun,18:48,19:08,5
+WR-01051,2026-03-05,13:10,San Roque,Sari-sari Store,6,22,Rider Jun,14:10,01:47 PM,6
+WR-01052,2026-03-05,08:37,Bagong Silang,Household,1,25,Rider Boyet,09:37,08:52 AM,0
+WR-01053,2026-03-05,07:01,Dela Paz,Household,1,25,Rider Boyet,08:01,07:43,1
+WR-01054,2026-03-05,09:28,Bagong Silang,Office,6,22,Rider Jun,10:28,10:15,6
+WR-01055,2026-03-05,09:27,Dela Paz,Household,2,25,Rider Jun,10:27,10:16,2
+WR-01056,2026-03-05,15:43,Bagong Silang,Household,2,25,Rider Jun,16:43,16:28,2
+WR-01057,2026-03-05,12:01,Sta. Lucia,Household,2,25,Rider Jun,13:01,13:04,2
+WR-01058,2026-03-05,11:07,Bagong Silang,Household,2,25,Rider Jun,12:07,12:12,2
+WR-01059,2026-03-05,18:17,San Roque,Sari-sari Store,5,22,Rider Jun,19:17,19:14,2
+WR-01060,2026-03-05,11:12,Mayamot,Household,3,25,Rider Boyet,12:12,12:34,3
+WR-01061,2026-03-05,17:03,Dela Paz,Household,3,25,Rider Jun,18:03,18:20,3
+WR-01062,2026-03-05,12:46,Bagong Silang,Sari-sari Store,8,22,Rider Jun,13:46,13:51,8
+WR-01063,2026-03-05,12:10,San Roque,Household,1,25,Rider Jun,13:10,13:31,1
+WR-01064,03/06/2026,17:59,Mayamot,Household,1,25,Rider Jun,18:59,19:16,1
+WR-01065,2026-03-06,12:49,Sta. Lucia,Household,3,25,Rider Jun,13:49,14:09,3
+WR-01066,2026-03-06,09:32,Bagong Silang,Household,2,25,Rider Jun,10:32,10:09,2
+WR-01067,2026-03-06,09:29,Bagong Silang,Sari-sari Store,5,22,Rider Jun,10:29,10:22,4
+WR-01068,2026-03-06,12:38,Bagong Silang,Office,7,22,Rider Boyet,13:38,13:26,7
+WR-01069,2026-03-06,12:02,Mayamot,Sari-sari Store,8,22,Rider Boyet,13:02,13:17,1
+WR-01070,2026-03-06,13:04,San Roque,Household,3,25,Rider Jun,14:04,13:43,3
+WR-01071,2026-03-06,11:56,Dela Paz,Household,2,25,Rider Jun,12:56,12:53,2
+WR-01072,2026-03-06,17:03,Dela Paz,Household,2,25,Rider Jun,18:03,18:17,2
+WR-01073,2026-03-06,12:26,Dela Paz,Household,3,25,Rider Jun,13:26,13:32,3
+WR-01074,2026-03-06,13:53,Inarawan,Household,3,25,Rider Boyet,14:53,14:58,3
+WR-01075,2026-03-06,17:37,Sta. Lucia,Household,3,25,Rider Jun,18:37,18:46,3
+WR-01076,2026-03-06,16:53,Dela Paz,Household,1,25,Rider Jun,17:53,17:32,1
+WR-01077,2026-03-06,12:10,Bagong Silang,Household,2,25,Rider Jun,13:10,13:35,2
+WR-01078,2026-03-06,16:29,San Roque,Office,7,22,Rider Jun,17:29,16:58,7
+WR-01079,2026-03-06,17:17,Sta. Lucia,Household,2,25,Rider Jun,18:17,18:15,2
+WR-01080,2026-03-06,11:47,Dela Paz,Household,2,25,Rider Jun,12:47,12:49,2
+WR-01081,2026-03-07,15:03,Bagong Silang,Office,10,22,Rider Boyet,16:03,15:40,10
+WR-01082,2026-03-07,12:49,SAN ROQUE,Sari-sari Store,4,22,Rider Jun,13:49,02:10 PM,4
+WR-01083,2026-03-07,12:47,Dela Paz,Office,4,22,Rider Jun,13:47,13:42,4
+WR-01084,2026-03-07,18:44,Brgy. Bagong Silang,Sari-sari Store,4,22,Rider Jun,19:44,19:44,2
+WR-01085,2026-03-07,09:46,San Roque,Household,3,25,Rider Jun,10:46,10:23,0
+WR-01086,2026-03-07,17:42,Dela Paz,Office,9,22,Rider Jun,18:42,06:41 PM,9
+WR-01087,2026-03-07,18:47,Inarawan,Household,1,25,Rider Boyet,19:47,20:11,0
+WR-01088,2026-03-07,14:58,Bagong Silang,Sari-sari Store,5,22,Rider Jun,15:58,15:36,5
+WR-01089,2026-03-07,11:14,Bagong Silang,Office,9,22,Rider Boyet,12:14,12:26,9
+WR-01090,2026-03-07,08:44,San Roque,Sari-sari Store,5,22,Rider Jun,09:44,09:25,5
+WR-01091,2026-03-07,17:38,Mayamot,Sari-sari Store,6,22,Rider Jun,18:38,19:00,0
+WR-01092,2026-03-07,14:13,Dela Paz,Sari-sari Store,3,22,Rider Boyet,15:13,14:31,3
+WR-01093,2026-03-07,10:42,Mayamot,Household,1,25,Rider Jun,11:42,11:22,1
+WR-01094,2026-03-07,13:08,Brgy. Mayamot,Sari-sari Store,3,22,Rider Boyet,14:08,13:50,0
+WR-01095,03/07/2026,10:36,San Roque,Household,1,25,Rider Jun,11:36,11:12,0
+WR-01096,2026-03-07,15:53,San Roque,Household,1,25,Rider Jun,16:53,16:42,1
+WR-01097,2026-03-07,16:02,Dela Paz,Household,3,25,Rider Jun,17:02,16:49,3
+WR-01098,2026-03-07,10:44,Bagong Silang,Sari-sari Store,5,22,Rider Jun,11:44,11:13,5
+WR-01099,2026-03-07,15:55,Dela Paz,Household,2,25,Rider Boyet,16:55,04:32 PM,2
+WR-01100,2026-03-07,11:03,Mayamot,Household,2,25,Rider Jun,12:03,12:13,0
+WR-01101,2026-03-07,09:01,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,10:01,09:25 AM,5
+WR-01102,2026-03-07,11:06,Sta Lucia,Household,3,25,Rider Jun,12:06,12:30,3
+WR-01103,2026-03-07,11:55,Bagong Silang,Household,3,25,Rider Boyet,12:55,12:46,3
+WR-01104,2026-03-07,16:27,Mayamot,Sari-sari Store,7,22,Rider Jun,17:27,17:13,7
+WR-01105,2026-03-08,15:54,San Roque,Household,2,25,Rider Jun,16:54,16:37,2
+WR-01106,2026-03-08,11:38,Dela Paz,Sari-sari Store,4,22,Rider Boyet,12:38,12:48,4
+WR-01107,2026-03-08,12:04,Dela Paz,Household,2,25,Rider Boyet,13:04,12:47,2
+WR-01108,2026-03-08,15:47,Sta. Lucia,Household,3,25,Rider Boyet,16:47,16:24,0
+WR-01109,2026-03-08,17:48,Dela Paz,Household,1,25,Rider Jun,18:48,19:09,1
+WR-01110,2026-03-08,18:41,Dela Paz,Household,3,25,Rider Boyet,19:41,19:51,3
+WR-01111,2026-03-08,17:54,Sta. Lucia,Household,1,25,Rider Boyet,18:54,18:37,1
+WR-01112,2026-03-08,13:05,Mayamot,Household,1,25,Rider Boyet,14:05,13:37,1
+WR-01113,2026-03-08,19:54,San Roque,Household,3,25,Rider Jun,20:54,20:18,3
+WR-01114,2026-03-08,16:09,Sta. Lucia,Office,6,22,Rider Jun,17:09,16:57,3
+WR-01115,2026-03-08,12:11,San Roque,Household,1,25,Rider Jun,13:11,13:33,1
+WR-01116,2026-03-09,11:09,Dela Paz,Household,2,25,Rider Jun,12:09,12:19,2
+WR-01117,09-Mar-2026,11:07,Dela Paz,Household,3,25,Rider Boyet,12:07,11:51,3
+WR-01118,2026-03-09,10:18,Mayamot,Sari-sari Store,5,22,Rider Jun,11:18,11:25 AM,1
+WR-01119,2026-03-09,13:23,SAN ROQUE,Sari-sari Store,8,22,Rider Boyet,14:23,13:34,8
+WR-01120,2026-03-09,18:37,Dela Paz,Household,1,25,Rider Jun,19:37,20:06,1
+WR-01121,2026-03-09,18:53,Dela Paz,Office,6,22,Rider Jun,19:53,19:54,6
+WR-01122,2026-03-09,08:30,Sta. Lucia,Household,1,25,Rider Jun,09:30,08:54,1
+WR-01123,2026-03-09,18:23,Bagong Silang,Sari-sari Store,8,22,Rider Jun,19:23,19:18,8
+WR-01124,2026-03-09,16:51,Sta. Lucia,Sari-sari Store,5,22,Rider Boyet,17:51,17:16,5
+WR-01125,2026-03-09,08:49,San Roque,Sari-sari Store,8,22,Rider Boyet,09:49,09:12,6
+WR-01126,2026-03-09,17:39,Dela Paz,Household,1,25,Rider Boyet,18:39,18:44,1
+WR-01127,2026-03-09,11:17,San Roque,Household,1,25,Rider Jun,12:17,12:34,0
+WR-01128,2026-03-09,18:51,Inarawan,Household,3,25,Rider Jun,19:51,20:26,3
+WR-01129,2026-03-09,11:53,San Roque,Sari-sari Store,4,22,Rider Jun,12:53,12:51,3
+WR-01130,2026-03-09,08:25,Mayamot,Sari-sari Store,6,22,Rider Jun,09:25,09:24,2
+WR-01131,2026-03-09,17:33,San Roque,Office,9,22,Rider Jun,18:33,18:28,9
+WR-01132,2026-03-09,15:43,Sta. Lucia,Household,2,25,Rider Jun,16:43,16:15,0
+WR-01133,2026-03-09,11:47,San Roque,Office,9,22,Rider Jun,12:47,13:08,9
+WR-01134,2026-03-09,09:15,Dela Paz,Sari-sari Store,7,22,Rider Boyet,10:15,09:46,5
+WR-01135,2026-03-10,14:11,Sta. Lucia,Household,3,25,Rider Jun,15:11,14:38,3
+WR-01136,2026-03-10,16:18,San Roque,Office,6,22,Rider Boyet,17:18,16:58,5
+WR-01137,2026-03-10,11:04,San Roque,Office,8,22,Rider Jun,12:04,12:07,8
+WR-01138,10-Mar-2026,16:39,Bagong Silang,Sari-sari Store,5,22,Rider Jun,17:39,17:04,3
+WR-01139,2026-03-10,11:16,Bagong Silang,Sari-sari Store,6,22,Rider Jun,12:16,12:41,6
+WR-01140,2026-03-10,11:00,San Roque,Office,4,22,Rider Jun,12:00,12:13,4
+WR-01141,2026-03-10,11:24,Bagong Silang,Household,1,25,Rider Jun,12:24,12:48,1
+WR-01142,2026-03-10,15:35,Brgy. Mayamot,Household,2,25,Rider Jun,16:35,16:15,1
+WR-01143,2026-03-10,13:34,San Roque,Household,3,25,Rider Jun,14:34,14:14,3
+WR-01144,2026-03-10,11:28,Dela Paz,Household,1,25,Rider Jun,12:28,12:47,1
+WR-01145,2026-03-10,10:42,Mayamot,Office,10,22,Rider Jun,11:42,11:39,10
+WR-01146,2026-03-10,11:42,Sta. Lucia,Sari-sari Store,8,22,Rider Boyet,12:42,12:19,3
+WR-01147,2026-03-10,11:47,Bagong Silang,Household,3,25,Rider Jun,12:47,12:51,3
+WR-01148,2026-03-10,18:38,Sta. Lucia,Household,2,25,Rider Boyet,19:38,19:31,2
+WR-01149,2026-03-10,11:35,Dela Paz,Household,3,25,Rider Jun,12:35,13:00,0
+WR-01150,2026-03-11,09:37,Sta. Lucia,Household,2,25,Rider Boyet,10:37,09:50,2
+WR-01151,2026-03-11,10:38,Sta Lucia,Household,3,25,Rider Jun,11:38,11:35,3
+WR-01152,2026-03-11,16:39,Bagong Silang,Household,3,25,Rider Boyet,17:39,16:50,3
+WR-01153,2026-03-11,17:45,Inarawan,Office,4,22,Rider Jun,18:45,19:00,4
+WR-01154,2026-03-11,12:19,Dela Paz,Sari-sari Store,5,22,Rider Jun,13:19,13:15,5
+WR-01155,2026-03-11,15:09,San Roque,Sari-sari Store,7,22,Rider Jun,16:09,15:39,7
+WR-01156,2026-03-11,16:59,Dela Paz,Household,3,25,Rider Jun,17:59,17:52,3
+WR-01157,2026-03-11,10:50,San Roque,Office,5,22,Rider Jun,11:50,11:40,5
+WR-01158,2026-03-11,17:13,Brgy. San Roque,Household,2,25,Rider Jun,18:13,18:16,2
+WR-01159,2026-03-11,15:18,Sta. Lucia,Household,3,25,Rider Jun,16:18,16:14,3
+WR-01160,2026-03-11,11:57,Bagong Silang,Household,1,25,Rider Boyet,12:57,12:38,1
+WR-01161,2026-03-11,11:32,Dela Paz,Household,2,25,Rider Boyet,12:32,12:30 PM,2
+WR-01162,2026-03-11,12:59,Mayamot,Office,4,22,Rider Boyet,13:59,14:21,4
+WR-01163,03/11/2026,16:46,Mayamot,Household,2,25,Rider Jun,17:46,17:38,2
+WR-01164,2026-03-11,12:34,San Roque,Household,1,25,Rider Jun,13:34,13:43,1
+WR-01165,2026-03-11,10:49,Inarawan,Sari-sari Store,8,22,Rider Jun,11:49,12:07,8
+WR-01166,2026-03-11,13:17,Bagong Silang,Sari-sari Store,5,22,Rider Jun,14:17,14:15,5
+WR-01167,2026-03-12,16:12,Sta. Lucia,Sari-sari Store,6,22,Rider Boyet,17:12,16:51,6
+WR-01168,2026-03-12,12:51,Sta. Lucia,Household,1,25,Rider Jun,13:51,14:08,1
+WR-01169,2026-03-12,11:00,Bagong Silang,Household,2,25,Rider Jun,12:00,12:24,0
+WR-01170,2026-03-12,13:15,San Roque,Sari-sari Store,7,22,Rider Jun,14:15,13:52,3
+WR-01171,2026-03-12,14:17,Dela Paz,Sari-sari Store,5,22,Rider Jun,15:17,15:08,5
+WR-01172,03/12/2026,12:39,San Roque,Household,1,25,Rider Jun,13:39,13:57,0
+WR-01173,2026-03-12,12:40,Mayamot,Household,2,25,Rider Jun,13:40,14:05,2
+WR-01174,2026-03-12,12:22,San Roque,Office,6,22,Rider Boyet,13:22,12:57,6
+WR-01175,2026-03-12,14:35,Dela Paz,Household,,25,Rider Jun,15:35,15:04,2
+WR-01176,2026-03-12,11:39,Bagong Silang,Sari-sari Store,6,22,Rider Jun,12:39,12:54,6
+WR-01177,2026-03-12,11:37,Mayamot,Sari-sari Store,4,22,Rider Jun,12:37,13:02,3
+WR-01178,2026-03-12,11:08,Dela Paz,Sari-sari Store,,22,Rider Jun,12:08,12:24,4
+WR-01179,2026-03-12,14:49,Bagong Silang,Sari-sari Store,4,22,Rider Jun,15:49,15:20,3
+WR-01180,2026-03-12,09:38,Mayamot,Office,10,22,Rider Boyet,10:38,10:05,10
+WR-01181,2026-03-12,15:29,Dela Paz,Household,3,25,Rider Boyet,16:29,16:05,3
+WR-01182,2026-03-12,11:17,San Roque,Household,1,25,Rider Boyet,12:17,11:54,1
+WR-01183,2026-03-13,16:50,Dela Paz,Household,3,25,Rider Jun,17:50,17:21,3
+WR-01184,13-Mar-2026,17:26,Brgy. Dela Paz,Sari-sari Store,8,22,Rider Jun,18:26,18:20,7
+WR-01185,2026-03-13,12:26,Inarawan,Sari-sari Store,6,22,Rider Jun,13:26,01:42 PM,6
+WR-01186,2026-03-13,14:39,Bagong Silang,Sari-sari Store,3,22,Rider Jun,15:39,15:36,1
+WR-01187,13-Mar-2026,16:37,Mayamot,Sari-sari Store,5,22,Rider Boyet,17:37,17:29,1
+WR-01188,2026-03-13,12:04,STA. LUCIA,Household,1,25,Rider Boyet,13:04,12:47,1
+WR-01189,2026-03-13,08:53,Dela Paz,Sari-sari Store,8,22,Rider Jun,09:53,09:24,8
+WR-01190,03/13/2026,11:59,Sta. Lucia,Sari-sari Store,5,22,Rider Boyet,12:59,13:11,0
+WR-01191,2026-03-13,13:55,Dela Paz,Household,1,25,Rider Boyet,14:55,14:29,1
+WR-01192,2026-03-13,11:34,Dela Paz,Sari-sari Store,4,22,Rider Boyet,12:34,12:33,4
+WR-01193,2026-03-13,07:08,Inarawan,Office,10,22,Rider Jun,08:08,08:22,10
+WR-01194,2026-03-13,09:31,Bagong Silang,Office,4,22,Rider Boyet,10:31,09:55,4
+WR-01195,2026-03-13,12:04,Bagong Silang,Household,3,25,Rider Jun,13:04,13:13,3
+WR-01196,2026-03-13,12:37,Bagong Silang,Household,2,25,Rider Jun,13:37,13:32,2
+WR-01197,2026-03-13,11:01,Brgy. Inarawan,Sari-sari Store,6,22,Rider Jun,12:01,12:35,6
+WR-01198,2026-03-13,19:31,Bagong Silang,Household,3,25,Rider Jun,20:31,20:07,3
+WR-01199,2026-03-13,18:02,Dela Paz,Sari-sari Store,7,22,Rider Jun,19:02,19:21,7
+WR-01200,2026-03-14,08:11,San Roque,Household,3,25,Rider Jun,09:11,09:05,3
+WR-01201,2026-03-14,12:56,San Roque,Sari-sari Store,8,22,Rider Jun,13:56,13:49,7
+WR-01202,2026-03-14,15:41,Bagong Silang,Sari-sari Store,6,22,Rider Jun,16:41,16:41,3
+WR-01203,2026-03-14,10:49,Dela Paz,Household,3,25,Rider Jun,11:49,11:20,3
+WR-01204,2026-03-14,13:07,San Roque,Household,1,25,Rider Jun,14:07,13:37,1
+WR-01205,2026-03-14,14:54,Sta. Lucia,Household,2,25,Rider Jun,15:54,15:44,2
+WR-01206,2026-03-14,17:18,Mayamot,Household,1,25,Rider Boyet,18:18,18:28,1
+WR-01207,2026-03-14,16:35,Dela Paz,Sari-sari Store,8,22,Rider Jun,17:35,17:19,7
+WR-01208,2026-03-14,10:27,Sta. Lucia,Household,1,25,Rider Jun,11:27,11:22,1
+WR-01209,2026-03-14,12:31,SAN ROQUE,Household,1,25,Rider Jun,13:31,13:46,1
+WR-01210,2026-03-14,09:39,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,10:39,10:26,4
+WR-01211,2026-03-14,07:17,Inarawan,Household,3,25,Rider Jun,08:17,08:09,3
+WR-01212,2026-03-14,12:15,Mayamot,Household,3,25,Rider Boyet,13:15,13:30,3
+WR-01213,2026-03-14,16:42,Bagong Silang,Household,1,25,Rider Boyet,17:42,17:24,1
+WR-01214,2026-03-14,16:28,Inarawan,Household,2,25,Rider Boyet,17:28,17:31,2
+WR-01215,2026-03-14,09:56,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,10:56,10:18,5
+WR-01216,2026-03-14,10:47,Mayamot,Household,2,25,Rider Boyet,11:47,11:22,2
+WR-01217,2026-03-14,12:32,San Roque,Household,1,25,Rider Jun,13:32,13:52,1
+WR-01218,2026-03-14,10:25,Mayamot,Office,5,22,Rider Jun,11:25,11:25,5
+WR-01219,2026-03-14,12:28,Inarawan,Household,1,25,Rider Boyet,13:28,13:36,1
+WR-01220,2026-03-14,17:13,Bagong Silang,Household,2,25,Rider Jun,18:13,18:41,2
+WR-01221,2026-03-14,13:07,Inarawan,Household,2,25,Rider Jun,14:07,13:54,2
+WR-01222,2026-03-14,16:12,Sta. Lucia,Household,2,25,Rider Jun,17:12,16:44,2
+WR-01223,2026-03-14,17:11,Sta. Lucia,Household,3,25,Rider Jun,18:11,18:37,3
+WR-01224,2026-03-14,17:48,Bagong Silang,Household,2,25,Rider Jun,18:48,19:11,2
+WR-01225,2026-03-14,12:59,Dela Paz,Sari-sari Store,6,22,Rider Jun,13:59,14:25,5
+WR-01226,2026-03-14,14:01,Sta. Lucia,Household,1,25,Rider Jun,15:01,14:51,1
+WR-01227,2026-03-15,07:03,Dela Paz,Household,3,25,Rider Boyet,08:03,07:43,3
+WR-01228,2026-03-15,17:43,Sta. Lucia,Sari-sari Store,4,22,Rider Jun,18:43,18:55,4
+WR-01229,2026-03-15,14:56,Dela Paz,Household,3,25,Rider Jun,15:56,15:42,3
+WR-01230,2026-03-15,16:31,Sta. Lucia,Household,3,25,Rider Boyet,17:31,17:00,3
+WR-01231,2026-03-15,19:56,Dela Paz,Household,1,25,Rider Jun,20:56,20:44,1
+WR-01232,2026-03-15,16:20,San Roque,Household,1,25,Rider Jun,17:20,17:08,0
+WR-01233,2026-03-15,10:01,Sta. Lucia,Household,3,25,Rider Jun,11:01,10:36,3
+WR-01234,2026-03-15,19:10,Inarawan,Household,1,25,Rider Jun,20:10,20:14,1
+WR-01235,2026-03-15,17:21,Dela Paz,Household,1,25,Rider Jun,18:21,18:28,1
+WR-01236,2026-03-15,11:45,Sta. Lucia,Household,2,25,Rider Jun,12:45,12:53,2
+WR-01237,2026-03-15,12:09,Mayamot,Household,1,25,Rider Boyet,13:09,13:28,1
+WR-01238,2026-03-15,17:52,Bagong Silang,Household,3,25,Rider Jun,18:52,19:17,3
+WR-01239,2026-03-15,17:18,Bagong Silang,Household,2,25,Rider Jun,18:18,18:25,2
+WR-01240,2026-03-15,16:48,Bagong Silang,Household,2,25,Rider Boyet,17:48,05:14 PM,2
+WR-01241,2026-03-16,18:43,Dela Paz,Household,1,25,Rider Jun,19:43,19:48,1
+WR-01242,2026-03-16,13:17,Bagong Silang,Office,5,22,Rider Boyet,14:17,13:35,5
+WR-01243,2026-03-16,10:02,Dela Paz,Household,2,25,Rider Jun,11:02,10:32,2
+WR-01244,2026-03-16,14:32,Mayamot,Household,2,25,Rider Jun,15:32,15:23,2
+WR-01245,2026-03-16,10:13,Sta. Lucia,Household,1,25,Rider Jun,11:13,11:07 AM,1
+WR-01246,2026-03-16,11:43,Inarawan,Household,2,25,Rider Jun,12:43,13:29,1
+WR-01247,2026-03-16,17:47,San Roque,Office,4,22,Rider Jun,18:47,18:56,4
+WR-01248,16-Mar-2026,08:14,San Roque,Household,1,25,Rider Jun,09:14,08:46,1
+WR-01249,2026-03-16,17:17,San Roque,Household,2,25,Rider Jun,18:17,18:36,2
+WR-01250,2026-03-16,11:06,Sta. Lucia,Household,2,25,Rider Boyet,12:06,12:14,2
+WR-01251,2026-03-16,11:30,Sta. Lucia,Household,3,25,Rider Boyet,12:30,12:20,3
+WR-01252,2026-03-16,17:13,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,18:13,18:30,6
+WR-01253,2026-03-16,07:16,San Roque,Household,1,25,Rider Jun,08:16,07:48,1
+WR-01254,2026-03-16,13:10,Dela Paz,Sari-sari Store,8,22,Rider Jun,14:10,13:40,3
+WR-01255,2026-03-16,18:50,Bagong Silang,Household,1,25,Rider Jun,19:50,19:54,1
+WR-01256,2026-03-16,17:50,Inarawan,Household,3,25,Rider Jun,18:50,19:11,3
+WR-01257,2026-03-16,12:04,Bagong Silang,Sari-sari Store,5,22,Rider Jun,13:04,13:21,4
+WR-01258,2026-03-16,19:58,Dela Paz,Household,3,25,Rider Boyet,20:58,20:33,3
+WR-01259,16-Mar-2026,17:19,Dela Paz,Household,1,25,Rider Boyet,18:19,18:23,1
+WR-01260,2026-03-17,18:25,Mayamot,Household,2,25,Rider Boyet,19:25,19:19,2
+WR-01261,2026-03-17,18:42,Inarawan,Household,1,25,Rider Boyet,19:42,19:47,1
+WR-01262,2026-03-17,16:29,Mayamot,Household,1,25,Rider Jun,17:29,17:34,1
+WR-01263,2026-03-17,18:14,Inarawan,Household,2,25,Rider Jun,19:14,19:35,2
+WR-01264,2026-03-17,07:48,Inarawan,Household,2,25,Rider Jun,08:48,09:05,2
+WR-01265,2026-03-17,12:29,Dela Paz,Household,1,25,Rider Jun,13:29,13:56,1
+WR-01266,03/17/2026,16:47,San Roque,Sari-sari Store,5,22,Rider Boyet,17:47,17:12,5
+WR-01267,2026-03-17,13:51,Inarawan,Household,1,25,Rider Jun,14:51,15:11,1
+WR-01268,2026-03-17,17:13,Bagong Silang,Household,1,25,Rider Jun,18:13,18:29,1
+WR-01269,2026-03-17,10:37,Mayamot,Sari-sari Store,4,22,Rider Boyet,11:37,11:15,4
+WR-01270,2026-03-17,11:32,San Roque,Household,3,25,Rider Jun,12:32,12:29,3
+WR-01271,2026-03-17,19:54,San Roque,Household,3,25,Rider Boyet,20:54,20:05,3
+WR-01272,17-Mar-2026,11:53,San Roque,Sari-sari Store,6,22,Rider Jun,12:53,13:02,6
+WR-01273,2026-03-17,14:55,Dela Paz,Household,3,25,Rider Boyet,15:55,15:15,3
+WR-01274,2026-03-17,11:33,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,12:33,12:55,6
+WR-01275,2026-03-18,10:49,Dela Paz,Household,3,25,Rider Boyet,11:49,11:30,3
+WR-01276,2026-03-18,18:05,Brgy. San Roque,Sari-sari Store,4,22,Rider Jun,19:05,19:06,4
+WR-01277,2026-03-18,19:31,San Roque,Household,2,25,Rider Jun,20:31,20:20,2
+WR-01278,2026-03-18,17:19,Sta. Lucia,Household,3,25,Rider Boyet,18:19,18:29,3
+WR-01279,2026-03-18,17:39,Dela Paz,Office,5,22,Rider Boyet,18:39,18:43,4
+WR-01280,2026-03-18,13:12,Brgy. Sta. Lucia,Office,4,22,Rider Jun,14:12,13:58,4
+WR-01281,2026-03-18,18:37,Dela Paz,Household,2,25,Rider Jun,19:37,19:58,2
+WR-01282,2026-03-18,18:25,Sta. Lucia,Household,2,25,Rider Jun,19:25,19:30,2
+WR-01283,2026-03-18,07:48,Sta. Lucia,Sari-sari Store,8,22,Rider Jun,08:48,08:37,6
+WR-01284,2026-03-18,11:06,San Roque,Household,3,25,Rider Boyet,12:06,11:52,3
+WR-01285,18-Mar-2026,07:11,Inarawan,Household,3,25,Rider Jun,08:11,08:21,0
+WR-01286,2026-03-18,11:53,San Roque,Household,2,25,Rider Boyet,12:53,12:32,2
+WR-01287,2026-03-18,12:24,San Roque,Household,2,25,Rider Jun,13:24,13:26,2
+WR-01288,2026-03-18,13:37,San Roque,Household,2,25,Rider Jun,14:37,14:05,2
+WR-01289,03/18/2026,17:30,San Roque,Office,9,22,Rider Jun,18:30,18:45,9
+WR-01290,2026-03-19,19:58,Bagong Silang,Office,10,22,Rider Jun,20:58,20:42,10
+WR-01291,2026-03-19,12:29,San Roque,Sari-sari Store,6,22,Rider Jun,13:29,13:43,6
+WR-01292,2026-03-19,12:42,Bagong Silang,Sari-sari Store,4,22,Rider Boyet,13:42,13:27,4
+WR-01293,2026-03-19,14:07,Sta. Lucia,Household,3,25,Rider Jun,15:07,14:48,3
+WR-01294,2026-03-19,18:47,Inarawan,Household,1,25,Rider Jun,19:47,20:37,1
+WR-01295,2026-03-19,18:04,Bagong Silang,Sari-sari Store,3,22,Rider Jun,19:04,19:13,1
+WR-01296,2026-03-19,12:11,Dela Paz,Household,1,25,Rider Jun,13:11,01:17 PM,1
+WR-01297,2026-03-19,13:36,Dela Paz,Office,6,22,Rider Jun,14:36,14:13,6
+WR-01298,2026-03-19,11:59,Sta. Lucia,Household,2,25,Rider Jun,12:59,13:01,1
+WR-01299,2026-03-19,15:53,Inarawan,Sari-sari Store,7,22,Rider Jun,16:53,16:53,7
+WR-01300,2026-03-19,19:25,Sta Lucia,Household,1,25,Rider Jun,20:25,19:51,1
+WR-01301,2026-03-19,18:38,Mayamot,Sari-sari Store,5,22,Rider Jun,19:38,19:43,5
+WR-01302,2026-03-19,17:19,Dela Paz,Sari-sari Store,4,22,Rider Boyet,18:19,18:05,2
+WR-01303,2026-03-19,09:48,Brgy. Dela Paz,Office,7,22,Rider Jun,10:48,10:29,7
+WR-01304,2026-03-19,14:32,Sta. Lucia,Household,3,25,Rider Jun,15:32,15:22,3
+WR-01305,2026-03-19,16:57,Bagong Silang,Household,2,25,Rider Jun,17:57,17:33,2
+WR-01306,2026-03-20,08:09,Sta. Lucia,Office,9,22,Rider Jun,09:09,08:38,9
+WR-01307,2026-03-20,12:32,Bagong Silang,Sari-sari Store,8,22,Rider Jun,13:32,13:39,7
+WR-01308,2026-03-20,18:41,Inarawan,Household,3,25,Rider Jun,19:41,20:20,3
+WR-01309,2026-03-20,17:42,San Roque,Household,3,25,Rider Jun,18:42,18:55,3
+WR-01310,2026-03-20,09:08,Bagong Silang,Household,1,25,Rider Jun,10:08,09:39,1
+WR-01311,2026-03-20,17:38,Dela Paz,Household,1,25,Rider Jun,18:38,18:58,1
+WR-01312,2026-03-20,08:28,Mayamot,Sari-sari Store,7,22,Rider Boyet,09:28,09:19,7
+WR-01313,2026-03-20,11:33,Bagong Silang,Household,1,25,Rider Boyet,12:33,12:13,0
+WR-01314,2026-03-20,17:12,Mayamot,Household,2,25,Rider Jun,18:12,18:37,2
+WR-01315,2026-03-20,16:15,Bagong Silang,Sari-sari Store,4,22,Rider Boyet,17:15,16:45,4
+WR-01316,2026-03-20,09:43,Mayamot,Household,2,25,Rider Jun,10:43,10:50,0
+WR-01317,2026-03-20,07:14,Dela Paz,Office,6,22,Rider Jun,08:14,08:10,6
+WR-01318,2026-03-20,13:58,Sta. Lucia,Household,3,25,Rider Jun,14:58,14:51,3
+WR-01319,2026-03-20,18:31,Sta. Lucia,Sari-sari Store,8,22,Rider Boyet,19:31,19:43,0
+WR-01320,2026-03-20,18:21,San Roque,Sari-sari Store,5,22,Rider Boyet,19:21,19:03,5
+WR-01321,2026-03-20,12:51,Dela Paz,Sari-sari Store,5,22,Rider Jun,13:51,14:19,5
+WR-01322,2026-03-20,07:16,Sta. Lucia,Household,2,25,Rider Boyet,08:16,07:29,2
+WR-01323,2026-03-20,14:51,Sta. Lucia,Household,3,25,Rider Jun,15:51,15:31,3
+WR-01324,2026-03-20,16:24,Dela Paz,Household,1,25,Rider Boyet,17:24,16:35,1
+WR-01325,2026-03-21,12:13,Inarawan,Sari-sari Store,6,22,Rider Jun,13:13,13:40,6
+WR-01326,2026-03-21,15:49,Mayamot,Household,1,25,Rider Jun,16:49,16:42,1
+WR-01327,2026-03-21,16:24,San Roque,Sari-sari Store,6,22,Rider Jun,17:24,16:54,4
+WR-01328,2026-03-21,10:34,Mayamot,Household,1,25,Rider Boyet,11:34,10:59,1
+WR-01329,2026-03-21,17:43,Inarawan,Household,3,25,Rider Boyet,18:43,19:03,3
+WR-01330,2026-03-21,14:50,San Roque,Household,3,25,Rider Jun,15:50,03:18 PM,1
+WR-01331,2026-03-21,17:56,Dela Paz,Office,8,22,Rider Boyet,18:56,07:03 PM,8
+WR-01332,2026-03-21,15:07,Mayamot,Sari-sari Store,3,22,Rider Jun,16:07,15:52,2
+WR-01333,2026-03-21,13:31,Mayamot,Office,5,22,Rider Boyet,14:31,14:05,5
+WR-01334,2026-03-21,12:06,Bagong Silang,Household,2,25,Rider Jun,13:06,13:35,2
+WR-01335,2026-03-21,16:57,Inarawan,Household,2,25,Rider Jun,17:57,17:52,2
+WR-01336,2026-03-21,12:16,Dela Paz,Household,1,25,Rider Jun,13:16,13:25,1
+WR-01337,2026-03-21,14:55,Inarawan,Household,2,25,Rider Jun,15:55,16:07,2
+WR-01338,2026-03-21,12:41,San Roque,Sari-sari Store,3,22,Rider Boyet,13:41,13:32,3
+WR-01339,2026-03-21,09:25,Sta. Lucia,Sari-sari Store,5,22,Rider Jun,10:25,09:56,5
+WR-01340,2026-03-21,08:23,Inarawan,Household,1,25,Rider Jun,09:23,09:16,1
+WR-01341,2026-03-21,18:29,Bagong Silang,Household,3,25,Rider Boyet,19:29,19:20,3
+WR-01342,2026-03-21,19:19,San Roque,Household,2,25,Rider Jun,20:19,07:41 PM,2
+WR-01343,2026-03-21,09:54,Dela Paz,Household,2,25,Rider Jun,10:54,10:42,0
+WR-01344,2026-03-21,13:02,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,14:02,13:54,6
+WR-01345,2026-03-21,17:35,San Roque,Sari-sari Store,6,22,Rider Jun,18:35,18:37,6
+WR-01346,2026-03-21,16:45,Sta. Lucia,Household,1,25,Rider Jun,17:45,17:26,1
+WR-01347,2026-03-21,11:13,Bagong Silang,Household,1,25,Rider Jun,12:13,12:14,1
+WR-01348,21-Mar-2026,17:02,San Roque,Household,3,25,Rider Jun,18:02,18:11,3
+WR-01349,21-Mar-2026,11:11,Sta. Lucia,Office,9,22,Rider Jun,12:11,12:11,9
+WR-01350,2026-03-21,17:01,San Roque,Sari-sari Store,8,22,Rider Boyet,18:01,17:58,0
+WR-01351,22-Mar-2026,17:29,Dela Paz,Household,2,25,Rider Jun,18:29,18:29,2
+WR-01352,2026-03-22,07:27,Inarawan,Household,1,25,Rider Jun,08:27,08:23,1
+WR-01353,2026-03-22,12:34,Sta. Lucia,Sari-sari Store,5,22,Rider Boyet,13:34,13:13,5
+WR-01354,2026-03-22,16:11,San Roque,Sari-sari Store,5,22,Rider Boyet,17:11,16:32,5
+WR-01355,2026-03-22,10:36,San Roque,Household,1,25,Rider Jun,11:36,11:27,1
+WR-01356,2026-03-22,18:25,INARAWAN,Household,1,25,Rider Boyet,19:25,07:54 PM,0
+WR-01357,2026-03-22,10:44,Dela Paz,Household,3,25,Rider Jun,11:44,11:37,3
+WR-01358,2026-03-22,10:47,Bagong Silang,Household,2,25,Rider Jun,11:47,11:42,2
+WR-01359,2026-03-22,08:06,Mayamot,Household,3,25,Rider Boyet,09:06,08:39,3
+WR-01360,2026-03-22,09:15,Bagong Silang,Sari-sari Store,6,22,Rider Jun,10:15,09:57,4
+WR-01361,2026-03-22,13:49,Dela Paz,Sari-sari Store,7,22,Rider Jun,14:49,14:47,2
+WR-01362,2026-03-22,08:25,San Roque,Household,3,25,Rider Jun,09:25,09:03,3
+WR-01363,2026-03-22,15:29,Sta. Lucia,Office,5,22,Rider Jun,16:29,16:24,5
+WR-01364,2026-03-23,17:23,Sta. Lucia,Household,1,25,Rider Jun,18:23,18:42,1
+WR-01365,2026-03-23,09:59,Bagong Silang,Household,2,25,Rider Jun,10:59,10:47,0
+WR-01366,2026-03-23,09:33,San Roque,Household,2,25,Rider Boyet,10:33,10:07,2
+WR-01367,2026-03-23,17:13,Bagong Silang,Office,6,22,Rider Jun,18:13,18:29,6
+WR-01368,2026-03-23,14:51,Bagong Silang,Household,2,25,Rider Jun,15:51,15:23,2
+WR-01369,2026-03-23,15:54,Dela Paz,Sari-sari Store,5,22,Rider Boyet,16:54,16:25,5
+WR-01370,2026-03-23,10:32,Mayamot,Office,8,22,Rider Jun,11:32,11:12,3
+WR-01371,03/23/2026,11:13,San Roque,Office,7,22,Rider Jun,12:13,12:36,2
+WR-01372,2026-03-23,18:11,Sta. Lucia,Household,1,25,Rider Jun,19:11,19:05,1
+WR-01373,2026-03-23,08:33,Dela Paz,Household,3,25,Rider Jun,09:33,09:27,3
+WR-01374,2026-03-23,14:42,Dela Paz,Office,9,22,Rider Jun,15:42,15:20,9
+WR-01375,2026-03-23,11:01,Sta. Lucia,Sari-sari Store,3,22,Rider Jun,12:01,11:58,3
+WR-01376,2026-03-23,17:17,Brgy. Sta. Lucia,Household,3,25,Rider Boyet,18:17,18:12,3
+WR-01377,2026-03-23,13:05,San Roque,Household,3,25,Rider Jun,14:05,13:43,3
+WR-01378,23-Mar-2026,18:52,San Roque,Household,2,25,Rider Boyet,19:52,19:54,2
+WR-01379,2026-03-23,17:43,Dela Paz,Office,4,22,Rider Jun,18:43,19:12,4
+WR-01380,2026-03-23,12:03,DELA PAZ,Household,3,25,Rider Jun,13:03,13:05,0
+WR-01381,2026-03-23,13:44,Sta. Lucia,Household,2,25,Rider Boyet,14:44,14:05,2
+WR-01382,2026-03-23,12:02,Dela Paz,Household,3,25,Rider Jun,13:02,13:27,3
+WR-01383,2026-03-24,11:59,Mayamot,Household,3,25,Rider Jun,12:59,13:07,3
+WR-00436,2026-01-28,16:13,Mayamot,Household,2,25,Rider Jun,17:13,17:13,2
+WR-01384,2026-03-24,18:27,Bagong Silang,Sari-sari Store,7,22,Rider Jun,19:27,19:22,7
+WR-01385,2026-03-24,13:55,Bagong Silang,Household,2,25,Rider Boyet,14:55,14:21,2
+WR-01386,2026-03-24,12:03,Inarawan,Household,1,25,Rider Jun,13:03,13:42,1
+WR-01387,2026-03-24,11:29,Dela Paz,Household,2,25,Rider Jun,12:29,12:58,2
+WR-01388,2026-03-24,12:18,San Roque,Household,1,25,Rider Jun,13:18,13:18,1
+WR-01389,2026-03-24,10:05,Dela Paz,Sari-sari Store,4,22,Rider Jun,11:05,10:37,4
+WR-01390,2026-03-24,18:47,Mayamot,Household,2,25,Rider Boyet,19:47,19:51,0
+WR-01391,2026-03-24,08:19,Bagong Silang,Office,8,22,Rider Jun,09:19,08:58,5
+WR-01392,2026-03-24,10:41,San Roque,Office,9,22,Rider Jun,11:41,11:19,9
+WR-01393,2026-03-24,17:01,Sta. Lucia,Sari-sari Store,5,22,Rider Boyet,18:01,17:47,2
+WR-01394,2026-03-24,17:57,Mayamot,Sari-sari Store,7,22,Rider Jun,18:57,19:16,7
+WR-01395,2026-03-24,13:20,Inarawan,Sari-sari Store,8,22,Rider Boyet,14:20,02:23 PM,8
+WR-01396,2026-03-24,12:00,Sta. Lucia,Household,1,25,Rider Jun,13:00,13:08,1
+WR-01397,2026-03-24,11:32,Sta. Lucia,Household,1,25,Rider Boyet,12:32,12:13,1
+WR-01398,2026-03-24,15:59,Inarawan,Household,1,25,Rider Jun,16:59,17:15,0
+WR-01399,2026-03-24,15:31,San Roque,Sari-sari Store,7,22,Rider Jun,16:31,16:17,0
+WR-01400,2026-03-25,18:04,San Roque,Office,5,22,Rider Jun,19:04,19:03,0
+WR-01401,2026-03-25,15:00,Sta. Lucia,Office,7,22,Rider Boyet,16:00,15:32,7
+WR-01402,2026-03-25,10:21,Sta. Lucia,Household,2,25,Rider Jun,11:21,11:09,2
+WR-01403,2026-03-25,12:23,Sta. Lucia,Household,3,25,Rider Jun,13:23,13:34,3
+WR-01404,2026-03-25,12:17,Sta. Lucia,Household,3,25,Rider Jun,13:17,13:13,2
+WR-01405,2026-03-25,17:57,Inarawan,Household,1,25,Rider Jun,18:57,19:16,0
+WR-01406,2026-03-25,16:19,Sta. Lucia,Sari-sari Store,6,22,Rider Jun,17:19,17:10,6
+WR-01407,2026-03-25,16:46,Inarawan,Household,2,25,Rider Jun,17:46,18:03,2
+WR-01408,2026-03-25,12:09,Bagong Silang,Sari-sari Store,7,22,Rider Boyet,13:09,13:23,7
+WR-01409,2026-03-25,11:01,Inarawan,Household,3,25,Rider Jun,12:01,12:41,3
+WR-01410,2026-03-25,09:03,Bagong Silang,Sari-sari Store,4,22,Rider Boyet,10:03,09:41,4
+WR-01411,25-Mar-2026,12:50,Mayamot,Household,2,25,Rider Boyet,13:50,14:11,2
+WR-01412,2026-03-25,12:11,Dela Paz,Sari-sari Store,7,22,Rider Jun,13:11,01:40 PM,7
+WR-01413,2026-03-25,11:23,Brgy. San Roque,Household,2,25,Rider Boyet,12:23,12:21,2
+WR-01414,2026-03-25,08:17,Inarawan,Household,3,25,Rider Jun,09:17,09:09,3
+WR-01415,2026-03-25,11:43,Inarawan,Household,1,25,Rider Jun,12:43,13:07,1
+WR-01416,2026-03-26,08:51,Dela Paz,Household,2,25,Rider Jun,09:51,09:34,2
+WR-01417,2026-03-26,19:22,Dela Paz,Office,4,22,Rider Jun,20:22,20:21,4
+WR-01418,2026-03-26,11:14,Inarawan,Household,1,25,Rider Jun,12:14,12:35,1
+WR-01419,2026-03-26,16:26,Sta. Lucia,Household,3,25,Rider Jun,17:26,17:16,3
+WR-01420,2026-03-26,18:07,Dela Paz,Sari-sari Store,7,22,Rider Jun,19:07,19:29,4
+WR-01421,2026-03-26,09:34,Bagong Silang,Sari-sari Store,5,22,Rider Boyet,10:34,09:51,5
+WR-01422,2026-03-26,12:03,Mayamot,Household,1,25,Rider Jun,13:03,13:25,1
+WR-01423,2026-03-26,08:00,Sta. Lucia,Household,1,25,Rider Boyet,09:00,08:34,1
+WR-01424,2026-03-26,12:20,Sta. Lucia,Household,1,25,Rider Jun,13:20,13:45,1
+WR-01425,2026-03-26,14:00,Inarawan,Sari-sari Store,7,22,Rider Jun,15:00,15:09,7
+WR-01426,2026-03-26,10:07,Mayamot,Household,3,25,Rider Boyet,11:07,11:00,3
+WR-01427,2026-03-26,18:26,Dela Paz,Household,2,25,Rider Boyet,19:26,19:37,2
+WR-01428,2026-03-26,18:51,Mayamot,Office,9,22,Rider Boyet,19:51,20:12,9
+WR-01429,2026-03-26,10:44,Mayamot,Household,1,25,Rider Boyet,11:44,11:08,1
+WR-01430,2026-03-26,18:39,Bagong Silang,Household,1,25,Rider Jun,19:39,19:37,1
+WR-01431,2026-03-27,12:37,San Roque,Household,1,25,Rider Jun,13:37,13:44,1
+WR-01432,2026-03-27,18:53,San Roque,Household,2,25,Rider Boyet,19:53,19:38,2
+WR-01433,2026-03-27,09:31,San Roque,Household,2,25,Rider Boyet,10:31,10:06,2
+WR-01434,2026-03-27,16:41,San Roque,Household,1,25,Rider Boyet,17:41,17:07,1
+WR-01435,2026-03-27,13:50,Brgy. Dela Paz,Sari-sari Store,3,22,Rider Boyet,14:50,14:00,2
+WR-01436,2026-03-27,09:04,Mayamot,Household,3,25,Rider Boyet,10:04,09:52,3
+WR-01437,2026-03-27,16:34,Sta. Lucia,Office,4,22,Rider Jun,17:34,17:23,4
+WR-01438,2026-03-27,16:31,Sta. Lucia,Sari-sari Store,3,22,Rider Jun,17:31,17:01,2
+WR-01439,2026-03-27,18:50,Inarawan,Sari-sari Store,8,22,Rider Jun,19:50,20:07,8
+WR-01440,2026-03-27,08:19,San Roque,Sari-sari Store,3,22,Rider Boyet,09:19,08:41,3
+WR-01441,2026-03-27,13:05,Brgy. San Roque,Office,9,22,Rider Jun,14:05,13:37,9
+WR-01442,2026-03-27,15:04,Bagong Silang,Household,1,25,Rider Jun,16:04,16:01,1
+WR-01443,2026-03-27,16:56,San Roque,Household,1,25,Rider Jun,17:56,05:32 PM,1
+WR-01444,2026-03-27,11:33,San Roque,Household,3,25,Rider Jun,12:33,12:38,2
+WR-01445,2026-03-27,13:56,San Roque,Household,1,25,Rider Jun,14:56,14:49,1
+WR-01446,2026-03-27,17:29,San Roque,Sari-sari Store,3,22,Rider Boyet,18:29,18:19,3
+WR-01447,03/27/2026,10:26,Sta. Lucia,Household,1,25,Rider Boyet,11:26,10:33 AM,1
+WR-01448,2026-03-27,11:56,Dela Paz,Household,3,25,Rider Jun,12:56,13:01,3
+WR-01449,2026-03-27,13:53,Sta. Lucia,Household,2,25,Rider Boyet,14:53,14:01,2
+WR-01450,2026-03-28,16:29,Bagong Silang,Sari-sari Store,8,22,Rider Boyet,17:29,16:45,8
+WR-01451,2026-03-28,17:53,Bagong Silang,Household,2,25,Rider Jun,18:53,06:57 PM,2
+WR-01452,2026-03-28,17:59,Inarawan,Household,2,25,Rider Jun,18:59,19:16,2
+WR-01453,2026-03-28,17:23,Inarawan,Household,1,25,Rider Jun,18:23,18:49,1
+WR-01454,2026-03-28,07:51,Bagong Silang,Household,3,25,Rider Boyet,08:51,08:22,3
+WR-01455,2026-03-28,18:31,Bagong Silang,Sari-sari Store,7,22,Rider Jun,19:31,19:55,7
+WR-01456,2026-03-28,12:34,Bagong Silang,Sari-sari Store,6,22,Rider Jun,13:34,13:31,6
+WR-01457,2026-03-28,12:55,Mayamot,Household,2,25,Rider Jun,13:55,14:17,2
+WR-01458,2026-03-28,12:45,San Roque,Sari-sari Store,3,22,Rider Jun,13:45,13:46,3
+WR-01459,2026-03-28,11:36,San Roque,Sari-sari Store,8,22,Rider Jun,12:36,12:55,8
+WR-01460,2026-03-28,10:36,Sta. Lucia,Household,3,25,Rider Boyet,11:36,10:50,3
+WR-01461,2026-03-28,11:27,Dela Paz,Household,2,25,Rider Boyet,12:27,12:38,2
+WR-01462,2026-03-28,15:40,San Roque,Household,1,25,Rider Jun,16:40,16:18,0
+WR-01463,2026-03-28,13:22,San Roque,Household,1,25,Rider Boyet,14:22,13:37,1
+WR-01464,2026-03-28,13:21,Sta. Lucia,Household,3,25,Rider Jun,14:21,13:56,3
+WR-01465,2026-03-28,14:47,Inarawan,Household,1,25,Rider Jun,15:47,15:37,1
+WR-01466,2026-03-28,12:19,Dela Paz,Household,3,25,Rider Boyet,13:19,13:18,3
+WR-01467,03/28/2026,18:22,Dela Paz,Household,2,25,Rider Boyet,19:22,19:02,2
+WR-01468,2026-03-28,12:06,Sta. Lucia,Household,2,25,Rider Jun,13:06,13:24,1
+WR-01469,2026-03-28,12:22,Sta. Lucia,Sari-sari Store,4,22,Rider Boyet,13:22,13:26,1
+WR-01470,2026-03-28,17:23,SAN ROQUE,Household,1,25,Rider Jun,18:23,18:22,1
+WR-01471,2026-03-28,17:11,Brgy. Bagong Silang,Sari-sari Store,3,22,Rider Jun,18:11,18:27,0
+WR-01472,2026-03-28,18:37,MAYAMOT,Sari-sari Store,5,22,Rider Jun,19:37,19:57,5
+WR-01473,2026-03-28,08:57,Mayamot,Sari-sari Store,8,22,Rider Jun,09:57,10:06,8
+WR-01474,2026-03-28,11:23,Dela Paz,Household,1,25,Rider Boyet,12:23,12:10 PM,1

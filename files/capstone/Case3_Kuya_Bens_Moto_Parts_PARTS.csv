@@ -1,0 +1,25 @@
+﻿Part_Code,Part_Name,Category,Unit_Cost,Selling_Price,Stock_On_Hand,Reorder_Level,Last_Restock_Date
+OIL-10W40,Engine Oil 10W-40 1L,Oil & Fluids,210,280,12,40,2025-09-23
+OIL-GEAR,Gear Oil 120ml,Oil & Fluids,55,85,30,25,2025-09-22
+BRK-PAD-F,Brake Pad Front,Brakes,140,220,6,20,2025-12-24
+BRK-PAD-R,Brake Shoe Rear,Brakes,120,190,18,15,2026-03-01
+SPK-PLG,Spark Plug,Engine,75,130,9,30,2025-12-19
+AIR-FLT,Air Filter,Engine,110,180,25,10,2026-03-20
+CHN-KIT,Chain and Sprocket Set,Drive,650,950,14,6,2026-01-03
+DRV-BLT,Drive Belt (scooter),Drive,480,720,3,8,2026-03-20
+TIRE-1480,Tire 80/90-14,Tires,780,1150,10,8,2026-03-18
+TIRE-1790,Tire 90/80-17,Tires,850,1250,11,8,2025-11-04
+TUBE-14,Inner Tube 14,Tires,120,190,20,12,2026-01-23
+BULB-H4,Headlight Bulb H4,Electrical,90,160,28,10,2025-12-06
+BATT-5L,Battery 12V 5Ah,Electrical,950,1350,9,4,2025-11-14
+CBL-CLT,Clutch Cable,Cables,95,160,15,6,2026-01-23
+CBL-THR,Throttle Cable,Cables,90,150,13,6,2025-10-04
+MIR-SET,Side Mirror Set,Accessories,180,320,35,5,2025-10-19
+HLM-HALF,Half-face Helmet,Accessories,650,1100,24,3,2026-01-18
+SEAT-CVR,Seat Cover,Accessories,150,280,40,5,2026-02-01
+LED-STRIP,LED Strip Light,Accessories,120,250,50,5,2026-02-13
+HORN-12V,Horn 12V,Electrical,140,240,18,4,2025-11-20
+FUEL-FLT,Fuel Filter,Engine,45,85,22,8,2025-09-15
+RIM-TAPE,Rim Tape,Tires,25,50,60,10,2025-11-10
+GRIP-SET,Handle Grip Set,Accessories,85,160,30,5,2025-11-02
+CDI-UNIT,CDI Unit,Electrical,420,680,7,3,2026-02-23
