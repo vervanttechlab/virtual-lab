@@ -2474,10 +2474,19 @@ async function viewTeams() {
         `${t.members.length} member${t.members.length === 1 ? "" : "s"}` + (t.lastChatAt ? ` · last message ${timeAgo(t.lastChatAt)}` : "") + (t.shares ? ` · ${t.shares} shared` : ""))),
       (() => { const p = projectFor(projects, t.name); return p
         ? el("div", { class: "tproj", style: `--pc:${p.color}` }, el("b", {}, p.business), el("span", { class: "small muted" }, ` · ${p.track}`),
-          ...p.files.map((f) => el("a", { class: "small", href: f.path, target: "_blank", rel: "noopener", download: f.type === "pdf" ? null : f.name }, f.type === "pdf" ? "Brief" : "Data zip")))
+          ...p.files.map((f) => el("a", { class: "small", href: f.path, target: "_blank", rel: "noopener", download: f.type === "pdf" ? null : f.name }, f.type === "pdf" ? "Brief" : "Data zip")),
+          (() => { const b = el("button", { class: "btn small", type: "button", name: "projpreview" }, "Preview"); b.addEventListener("click", () => previewProject(t, p)); return b; })())
         : el("div", { class: "tproj none small muted" }, "No project linked: name the team like a track in data/projects.json."); })(),
       el("div", { class: "chips" }, ...(chips.length ? chips : [el("span", { class: "small muted" }, "No members yet: tick students on the left, then + Add selected.")])),
       el("div", { class: "btnrow" }, addSel, chat, edit, del));
+  }
+  // what the members of team t see in the "Our project" part of My team (same card, phone width, read-only)
+  function previewProject(t, p) {
+    modal(`Preview: ${t.name}`, el("div", { class: "projpreview" },
+      el("p", { class: "small muted" }, "This is what the members of this team see on their My team page (below the team name). Their chat and shared work come after it."),
+      el("div", { class: "teamhead" }, el("div", { class: "tname" }, icon("users"), t.name),
+        el("div", { class: "members" }, ...t.members.map((m) => el("span", { class: "chip" }, nameOf(m))))),
+      el("div", { class: "label" }, "Our project"), projectCard(p)));
   }
   function render() {
     body.replaceChildren(rosterPanel(),
