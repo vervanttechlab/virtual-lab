@@ -1163,3 +1163,23 @@ table.grid td.s-t { font-weight: 700; background: var(--panel-2, #f3f2f1); box-s
 .pivotform .pvfields { display: flex; flex-wrap: wrap; gap: 6px; margin: 6px 0; }
 .pivotform .pvfields label.chip { display: inline-flex; margin: 0; font-weight: 400; color: var(--ink); }
 .pivotform .pvcrow { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 4px; }
+
+/* Team projects (v49): "Our project" card on My team, project line on the trainer team cards */
+.ftype.ft-zip { background: #5c3d99; }
+.projcard { background: var(--panel); border: 1px solid var(--line); border-left: 4px solid var(--pc, var(--accent)); margin-bottom: 4px; }
+.projcard .phd { padding: 12px 14px 8px; }
+.projcard .ptrack { font: 600 11px var(--mono); text-transform: uppercase; letter-spacing: .04em; color: var(--pc, var(--accent)); }
+.projcard .pname { font-weight: 700; font-size: 18px; margin-top: 2px; }
+.projcard .ptag { margin: 2px 0 4px; }
+.projcard .flist { border: 0; border-top: 1px solid var(--line); }
+.projcard .pfold { border-top: 1px solid var(--line); }
+.projcard .pfold > summary { padding: 8px 14px; cursor: pointer; font-weight: 600; font-size: 13px; }
+.projcard .pfold > ol, .projcard .pfold > ul, .projcard .pfold > p { margin: 0 14px 10px 32px; padding: 0; }
+.projcard .pfold > p { margin-left: 14px; }
+.projcard .pms { list-style: none; margin-left: 14px !important; }
+.projcard .pms b { color: var(--pc, var(--accent)); margin-right: 4px; }
+.projcard .pnote { padding: 8px 14px 10px; margin: 0; border-top: 1px solid var(--line); }
+.tcard .tproj { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; border-left: 3px solid var(--pc, var(--line)); padding: 2px 0 2px 8px; font-size: 13px; }
+.tcard .tproj.none { border-left-color: var(--line); }
+.projcard .fmain { min-width: 0; }
+.projcard .fsub, .projcard .fname { overflow-wrap: anywhere; }

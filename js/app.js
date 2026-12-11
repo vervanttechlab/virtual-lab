@@ -19,6 +19,28 @@ async function getIndex() {
   if (!cache.index) cache.index = await (await fetch("data/index.json", { cache: "no-cache" })).json();
   return cache.index;
 }
+// Team projects (capstone): data/projects.json says which project each team gets, matched by the team's name.
+async function getProjects() {
+  if (!cache.projects) {
+    try { cache.projects = (await (await fetch("data/projects.json", { cache: "no-cache" })).json()).projects || []; }
+    catch (e) { console.warn(e); return []; }
+  }
+  return cache.projects;
+}
+const teamKey = (s) => String(s || "").toUpperCase().replace(/&/g, " AND ").replace(/[^A-Z0-9]+/g, " ").trim();
+const projectFor = (projects, teamName) => projects.find((p) => p.teams.some((t) => teamKey(t) === teamKey(teamName))) || null;
+function projectCard(p) {
+  const fold = (title, ...kids) => el("details", { class: "pfold" }, el("summary", {}, title), ...kids);
+  return el("section", { class: "projcard", style: `--pc:${p.color}` },
+    el("div", { class: "phd" }, el("div", { class: "ptrack" }, `Team project · ${p.track}`), el("div", { class: "pname" }, p.business),
+      el("div", { class: "ptag" }, p.tagline), el("div", { class: "small muted" }, p.place)),
+    el("div", { class: "flist" }, ...p.files.map(fileRow)),
+    fold("What the owner wants to know", el("ol", {}, ...p.questions.map((q) => el("li", {}, q)))),
+    fold("Milestones", el("ul", { class: "pms" }, ...p.milestones.map(([m, t]) => el("li", {}, el("b", {}, m), " ", t))),
+      el("p", { class: "small muted" }, "Your trainer gives the date for each milestone. The project brief explains each one.")),
+    fold(`Your ${p.track} tasks`, el("ul", {}, ...p.tasks.map((t) => el("li", {}, t)))),
+    el("p", { class: "small muted pnote" }, "Read the brief first. The data package is for a Windows PC (VS Code, Excel, Power BI). On a phone you can read the brief and use the team chat."));
+}
 async function getDay(n) {
   const tag = `day${String(n).padStart(2, "0")}`;
   if (!cache.days[tag]) cache.days[tag] = await (await fetch(`data/${tag}.json`, { cache: "no-cache" })).json();
@@ -790,9 +812,12 @@ async function viewTeam() {
   const draw = () => {
     if (!team) return body.replaceChildren(el("div", { class: "note" }, el("b", {}, "You are not in a team yet. "), "Your trainer makes the teams. When you are added, your team's chat and shared work appear here."));
     list.replaceChildren(el("p", { class: "empty small muted" }, "No messages yet. Say hello to your team! Your trainer can read this chat too."));
+    const projBox = el("div", { class: "projbox" });
+    getProjects().then((ps) => { const p = projectFor(ps, team.name); if (p) projBox.replaceChildren(el("div", { class: "label" }, "Our project"), projectCard(p)); });
     body.replaceChildren(
       el("div", { class: "teamhead" }, el("div", { class: "tname" }, icon("users"), team.name),
         el("div", { class: "members" }, ...team.members.map((m) => el("span", { class: "chip" + (m.id.toUpperCase() === me.toUpperCase() ? " me" : "") }, m.id.toUpperCase() === me.toUpperCase() ? `${m.name} (you)` : m.name)))),
+      projBox,
       el("div", { class: "label" }, "Shared with me"), shareBox,
       el("div", { class: "label" }, "Team chat", el("span", { class: "small muted lblnote" }, "your trainer can see this chat")),
       el("div", { class: "chatbox" }, list, form));
@@ -2383,8 +2408,9 @@ async function viewTeams() {
     el("div", { class: "toolrow" }, newBtn, autoBtn, refreshBtn), body, { __cls: "page narrow wide" });
   const teamOf = (id) => data.teams.find((t) => t.members.some((m) => m.toUpperCase() === id.toUpperCase()));
   const nameOf = (id) => (data.roster.find((r) => r.id.toUpperCase() === id.toUpperCase()) || { name: id }).name;
+  let projects = [];
   async function load() {
-    try { data = await trainerCall("teams", {}); render(); }
+    try { [data, projects] = await Promise.all([trainerCall("teams", {}), getProjects()]); render(); }
     catch (e) { body.replaceChildren(el("p", { class: "note" }, /unknown action/i.test(e.message) ? "Teams need the updated lab server: paste the new Code.gs into Apps Script and deploy a new version (SETUP.md: Teams update)." : e.message)); }
   }
   async function save(team, members, name) {
@@ -2446,6 +2472,10 @@ async function viewTeams() {
     return el("article", { class: "tcard", "data-team": t.id },
       el("div", { class: "thead" }, el("b", { class: "tname" }, t.name), el("span", { class: "small muted" },
         `${t.members.length} member${t.members.length === 1 ? "" : "s"}` + (t.lastChatAt ? ` · last message ${timeAgo(t.lastChatAt)}` : "") + (t.shares ? ` · ${t.shares} shared` : ""))),
+      (() => { const p = projectFor(projects, t.name); return p
+        ? el("div", { class: "tproj", style: `--pc:${p.color}` }, el("b", {}, p.business), el("span", { class: "small muted" }, ` · ${p.track}`),
+          ...p.files.map((f) => el("a", { class: "small", href: f.path, target: "_blank", rel: "noopener", download: f.type === "pdf" ? null : f.name }, f.type === "pdf" ? "Brief" : "Data zip")))
+        : el("div", { class: "tproj none small muted" }, "No project linked: name the team like a track in data/projects.json."); })(),
       el("div", { class: "chips" }, ...(chips.length ? chips : [el("span", { class: "small muted" }, "No members yet: tick students on the left, then + Add selected.")])),
       el("div", { class: "btnrow" }, addSel, chat, edit, del));
   }
