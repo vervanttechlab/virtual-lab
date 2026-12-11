@@ -2,6 +2,13 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v50",
+      "student": [],
+      "trainer": [
+        "Teams page: a Preview button on each team's project line shows exactly what that team sees under \"Our project\" on My team."
+      ]
+    },
+    {
       "v": "dal3-lab-v49",
       "student": [
         "Your team project is here: open My team to see your project, read the brief and download the data package (on a PC)."

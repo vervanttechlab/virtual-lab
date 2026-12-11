@@ -1183,3 +1183,6 @@ table.grid td.s-t { font-weight: 700; background: var(--panel-2, #f3f2f1); box-s
 .tcard .tproj.none { border-left-color: var(--line); }
 .projcard .fmain { min-width: 0; }
 .projcard .fsub, .projcard .fname { overflow-wrap: anywhere; }
+.tcard .tproj .btn.small { padding: 1px 8px; margin-left: auto; }
+.projpreview { display: flex; flex-direction: column; gap: 8px; }
+.projpreview .label { margin: 4px 0 0; }
