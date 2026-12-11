@@ -2,6 +2,15 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v49",
+      "student": [
+        "Your team project is here: open My team to see your project, read the brief and download the data package (on a PC)."
+      ],
+      "trainer": [
+        "Team projects: each team card on the Teams page now shows its project (business and track) with links to the brief and the data zip. The project is matched by the team's name, e.g. BUSINESS INTELLIGENCE gets Mika's Online RTW Shop."
+      ]
+    },
+    {
       "v": "dal3-lab-v48",
       "student": [
         "Day 8 lesson now has its demo video: each part plays a short clip (PivotTables, month grouping, % of total, calculated fields, slicers) that stops at the end of that part."

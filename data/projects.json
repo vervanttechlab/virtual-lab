@@ -1,0 +1,335 @@
+{
+ "v": 1,
+ "projects": [
+  {
+   "id": "mika",
+   "track": "Business Intelligence",
+   "teams": [
+    "BUSINESS INTELLIGENCE",
+    "BI"
+   ],
+   "business": "Mika's Online RTW Shop",
+   "place": "online (Shopee, TikTok Shop, Lazada)",
+   "tagline": "Which platform really makes money, and why do so many dresses come back?",
+   "color": "#B4457A",
+   "questions": [
+    "How much did I really earn (after returns, platform fees and cost of goods) from January to June 2026?",
+    "Which platform makes the most profit after fees, not just the most sales?",
+    "Which categories, styles and sizes are returned the most? Is it a size-chart problem?",
+    "Are 15/30 payday sales and the 3.3, 4.4, 5.5, 6.6 sale days worth it?",
+    "What 3 things should I change next quarter?"
+   ],
+   "tasks": [
+    "T1  Star schema",
+    "T2  DAX measures",
+    "T3  Three-page dashboard",
+    "T4  Insights and actions"
+   ],
+   "milestones": [
+    [
+     "M1",
+     "Kick-off and data load"
+    ],
+    [
+     "M2",
+     "Clean with SQL"
+    ],
+    [
+     "M3",
+     "Clean the Excel files in Power Query"
+    ],
+    [
+     "M4",
+     "Model and dashboard"
+    ],
+    [
+     "M5",
+     "Present"
+    ]
+   ],
+   "files": [
+    {
+     "type": "pdf",
+     "label": "Project brief (read this first)",
+     "name": "Project_Brief_Mikas_Online_RTW_Shop.pdf",
+     "path": "files/projects/mika/Project_Brief_Mikas_Online_RTW_Shop.pdf",
+     "size": 127620,
+     "note": "6 pages: story, data, milestones, your track tasks, roles, rubric"
+    },
+    {
+     "type": "zip",
+     "label": "Data package (for the PC)",
+     "name": "Mikas_Online_RTW_Shop.zip",
+     "path": "files/projects/mika/Mikas_Online_RTW_Shop.zip",
+     "size": 2118627,
+     "note": "Raw data, load script, work folders and sqlite3.exe. Extract it on a Windows PC."
+    }
+   ]
+  },
+  {
+   "id": "kuyaben",
+   "track": "Predictive Modeling",
+   "teams": [
+    "PREDICTIVE MODELING",
+    "PREDICTIVE MODELLING",
+    "PREDICTIVE"
+   ],
+   "business": "Kuya Ben's Moto Parts",
+   "place": "a motorcycle parts store in Antipolo",
+   "tagline": "How much will we sell from July to December, and what should we order now?",
+   "color": "#B85C00",
+   "questions": [
+    "What will monthly sales be from July to December 2026?",
+    "Which parts and categories go up in the rainy season, in December and on paydays?",
+    "How good is your forecast? (test it on months you already know)",
+    "For the top 10 parts: how many should I order for July to September, and at what stock level should I re-order?"
+   ],
+   "tasks": [
+    "T1  One clean time series",
+    "T2  Explore the patterns",
+    "T3  Forecast and test it",
+    "T4  Re-order plan"
+   ],
+   "milestones": [
+    [
+     "M1",
+     "Kick-off and data load"
+    ],
+    [
+     "M2",
+     "Clean with SQL"
+    ],
+    [
+     "M3",
+     "Clean the Excel files in Power Query"
+    ],
+    [
+     "M4",
+     "Model and dashboard"
+    ],
+    [
+     "M5",
+     "Present"
+    ]
+   ],
+   "files": [
+    {
+     "type": "pdf",
+     "label": "Project brief (read this first)",
+     "name": "Project_Brief_Kuya_Bens_Moto_Parts.pdf",
+     "path": "files/projects/kuyaben/Project_Brief_Kuya_Bens_Moto_Parts.pdf",
+     "size": 127609,
+     "note": "6 pages: story, data, milestones, your track tasks, roles, rubric"
+    },
+    {
+     "type": "zip",
+     "label": "Data package (for the PC)",
+     "name": "Kuya_Bens_Moto_Parts.zip",
+     "path": "files/projects/kuyaben/Kuya_Bens_Moto_Parts.zip",
+     "size": 2123225,
+     "note": "Raw data, load script, work folders and sqlite3.exe. Extract it on a Windows PC."
+    }
+   ]
+  },
+  {
+   "id": "sanisidro",
+   "track": "Data Engineering",
+   "teams": [
+    "DATA ENGINEERING",
+    "DATA ENGINEER"
+   ],
+   "business": "Barangay San Isidro Health Center",
+   "place": "a barangay health station",
+   "tagline": "Turn three handwritten-style logbooks into one reliable health database.",
+   "color": "#2E7D32",
+   "questions": [
+    "How many consultations and how many different patients did we have each month, by purok and by illness?",
+    "Which medicines did we give the most, and did we give out more than we received?",
+    "How many children aged 12 months and up are Fully Immunized (FIC)?",
+    "Can the whole report be rebuilt with one script next month when new logbooks come in?"
+   ],
+   "tasks": [
+    "T1  Layered pipeline",
+    "T2  Patient master",
+    "T3  Mapping tables",
+    "T4  Tests and documentation",
+    "T5  Monthly health report"
+   ],
+   "milestones": [
+    [
+     "M1",
+     "Kick-off and data load"
+    ],
+    [
+     "M2",
+     "Clean with SQL"
+    ],
+    [
+     "M3",
+     "Clean the Excel files in Power Query"
+    ],
+    [
+     "M4",
+     "Model and dashboard"
+    ],
+    [
+     "M5",
+     "Present"
+    ]
+   ],
+   "files": [
+    {
+     "type": "pdf",
+     "label": "Project brief (read this first)",
+     "name": "Project_Brief_Barangay_San_Isidro_Health_Center.pdf",
+     "path": "files/projects/sanisidro/Project_Brief_Barangay_San_Isidro_Health_Center.pdf",
+     "size": 127596,
+     "note": "6 pages: story, data, milestones, your track tasks, roles, rubric"
+    },
+    {
+     "type": "zip",
+     "label": "Data package (for the PC)",
+     "name": "Barangay_San_Isidro_Health_Center.zip",
+     "path": "files/projects/sanisidro/Barangay_San_Isidro_Health_Center.zip",
+     "size": 2028504,
+     "note": "Raw data, load script, work folders and sqlite3.exe. Extract it on a Windows PC."
+    }
+   ]
+  },
+  {
+   "id": "kusinarosa",
+   "track": "Data Governance",
+   "teams": [
+    "DATA GOVERNANCE",
+    "DATA AND GOVERNANCE",
+    "DATA & GOVERNANCE",
+    "GOVERNANCE"
+   ],
+   "business": "Kusina ni Aling Rosa",
+   "place": "a carinderia in Marikina (dine-in, FoodPanda, GrabFood, Messenger)",
+   "tagline": "Make the data trustworthy and safe before we use it to grow.",
+   "color": "#6A3FB5",
+   "questions": [
+    "What data do we have, who owns it, and which parts are personal data?",
+    "How good is our data? (a score per source that we can track every month)",
+    "What are our real sales per channel and per dish, using one official menu list?",
+    "Can we send promos to everyone on the suki list? (consent)",
+    "What simple rules should my staff follow from now on?"
+   ],
+   "tasks": [
+    "T1  Data inventory",
+    "T2  Dictionary and glossary",
+    "T3  Data quality rules and scorecard",
+    "T4  Master data",
+    "T5  Privacy and policy"
+   ],
+   "milestones": [
+    [
+     "M1",
+     "Kick-off and data load"
+    ],
+    [
+     "M2",
+     "Clean with SQL"
+    ],
+    [
+     "M3",
+     "Clean the Excel files in Power Query"
+    ],
+    [
+     "M4",
+     "Model and dashboard"
+    ],
+    [
+     "M5",
+     "Present"
+    ]
+   ],
+   "files": [
+    {
+     "type": "pdf",
+     "label": "Project brief (read this first)",
+     "name": "Project_Brief_Kusina_ni_Aling_Rosa.pdf",
+     "path": "files/projects/kusinarosa/Project_Brief_Kusina_ni_Aling_Rosa.pdf",
+     "size": 138994,
+     "note": "6 pages: story, data, milestones, your track tasks, roles, rubric"
+    },
+    {
+     "type": "zip",
+     "label": "Data package (for the PC)",
+     "name": "Kusina_ni_Aling_Rosa.zip",
+     "path": "files/projects/kusinarosa/Kusina_ni_Aling_Rosa.zip",
+     "size": 2223996,
+     "note": "Raw data, load script, work folders and sqlite3.exe. Extract it on a Windows PC."
+    }
+   ]
+  },
+  {
+   "id": "malinis",
+   "track": "Marketing and Product Analysis",
+   "teams": [
+    "MARKETING AND PRODUCT ANALYSIS",
+    "MARKETING & PRODUCT ANALYSIS",
+    "MARKETING"
+   ],
+   "business": "Malinis Water Refilling Station",
+   "place": "a water refilling station in Marikina (walk-in and delivery)",
+   "tagline": "Who are our best customers, did our promos work, and where should we grow?",
+   "color": "#0277BD",
+   "questions": [
+    "Who are our best customers, and who has stopped ordering?",
+    "Did the Suki Card and the New Subscriber promo work?",
+    "Which products and months sell the most? How strong is summer?",
+    "Which barangay has the most room to grow?",
+    "What should our next marketing plan be?"
+   ],
+   "tasks": [
+    "T1  RFM segments",
+    "T2  Churn",
+    "T3  Promo effectiveness",
+    "T4  Product and market",
+    "T5  Marketing plan"
+   ],
+   "milestones": [
+    [
+     "M1",
+     "Kick-off and data load"
+    ],
+    [
+     "M2",
+     "Clean with SQL"
+    ],
+    [
+     "M3",
+     "Clean the Excel files in Power Query"
+    ],
+    [
+     "M4",
+     "Model and dashboard"
+    ],
+    [
+     "M5",
+     "Present"
+    ]
+   ],
+   "files": [
+    {
+     "type": "pdf",
+     "label": "Project brief (read this first)",
+     "name": "Project_Brief_Malinis_Water_Refilling_Station.pdf",
+     "path": "files/projects/malinis/Project_Brief_Malinis_Water_Refilling_Station.pdf",
+     "size": 136325,
+     "note": "6 pages: story, data, milestones, your track tasks, roles, rubric"
+    },
+    {
+     "type": "zip",
+     "label": "Data package (for the PC)",
+     "name": "Malinis_Water_Refilling_Station.zip",
+     "path": "files/projects/malinis/Malinis_Water_Refilling_Station.zip",
+     "size": 2429350,
+     "note": "Raw data, load script, work folders and sqlite3.exe. Extract it on a Windows PC."
+    }
+   ]
+  }
+ ]
+}
