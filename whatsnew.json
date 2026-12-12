@@ -2,6 +2,13 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v55",
+      "student": [],
+      "trainer": [
+        "Share links: the Power BI Desktop (free) download link is now in the window and in the group-chat message."
+      ]
+    },
+    {
       "v": "dal3-lab-v54",
       "student": [
         "Project Build Guide: a download link for Power BI Desktop (free, official Microsoft page) is now under Get the files first."
