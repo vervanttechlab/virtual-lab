@@ -2,6 +2,13 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v56",
+      "student": [],
+      "trainer": [
+        "New Grade all button on the trainer board: one click grades every submission of the day that is waiting. The trainer points get the same % as the auto score (12/15 auto = 80% -> 4 of 5). Grades you already gave stay. Work with no auto score (only written answers or a file) stays amber for you."
+      ]
+    },
+    {
       "v": "dal3-lab-v55",
       "student": [],
       "trainer": [
