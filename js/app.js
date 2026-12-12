@@ -990,9 +990,10 @@ function clipBox(first, heading, sub, { list = null, next = null, label = "Watch
 
 // ------------------------------------------------------------------ Days 9–11: Project Build Guide (the three pipeline demos in one place)
 const DEMO_REPO = "https://github.com/vervanttechlab/aling-nena-data-cleaning-demo";
+const POWER_BI_DOWNLOAD = "https://www.microsoft.com/en-us/download/details.aspx?id=58494";
 function viewBuild() {
   const linkRow = (type, href, label, sub, dl) => el("div", { class: "frow" },
-    el("span", { class: "ftype ft-" + (type === "ZIP" ? "zip" : type === "PBIX" ? "pbix" : "pdf") }, type),
+    el("span", { class: "ftype ft-" + (type === "ZIP" ? "zip" : type === "PBIX" || type === "APP" ? "pbix" : "pdf") }, type),
     el("div", { class: "fmain" }, el("div", { class: "fname" }, label), el("div", { class: "fsub" }, sub)),
     el("div", { class: "fact" }, dl ? el("a", { class: "btn small primary", href, download: dl }, icon("download"), el("span", { class: "hide-sm" }, "Download"))
       : el("a", { class: "btn small primary", href, target: "_blank", rel: "noopener" }, type === "ZIP" ? "Download" : "Open")));
@@ -1031,9 +1032,11 @@ function viewBuild() {
       linkRow("PDF", `${DEMO_REPO}/blob/main/Guide_1_Data_Cleaning_SQL_and_Power_Query.pdf`, "Guide 1: Data cleaning with SQL and Power Query",
         "Step by step for Day 9 and Demo A"),
       linkRow("PDF", `${DEMO_REPO}/blob/main/Guide_2_Building_the_Power_BI_Dashboard.pdf`, "Guide 2: Building the Power BI dashboard",
-        "Step by step for Demo B")),
-    el("p", { class: "small bgtools" }, el("b", {}, "Install on the PC: "), "VS Code with the extensions SQLTools and SQLTools SQLite, and Power BI Desktop " +
-      "(free, from the Microsoft Store). sqlite3.exe is already in the tools folder of the ZIP. On a phone you can watch the videos and plan with your team."),
+        "Step by step for Demo B"),
+      linkRow("APP", POWER_BI_DOWNLOAD, "Power BI Desktop (free)", "Official Microsoft download page. Click Download, then run the installer on a Windows PC.")),
+    el("p", { class: "small bgtools" }, el("b", {}, "Install on the PC: "), "VS Code with the extensions SQLTools and SQLTools SQLite, and ",
+      el("a", { href: POWER_BI_DOWNLOAD, target: "_blank", rel: "noopener" }, "Power BI Desktop (free)"),
+      ". sqlite3.exe is already in the tools folder of the ZIP. On a phone you can watch the videos and plan with your team."),
     el("ol", { class: "bgsteps" },
       el("li", {}, el("a", { href: "#b09" }, "Day 9: load, profile and clean with SQL")),
       el("li", {}, el("a", { href: "#b10a" }, "Day 10 · Demo A: validate, export and Power Query")),
