@@ -2,6 +2,16 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v59",
+      "student": [
+        "An activity you sent on Messenger now shows the answer key that your trainer filled in for your record, marked 'Answer key, filled by trainer'."
+      ],
+      "trainer": [
+        "The Grade button now also fills in the work of every activity sent on Messenger: the Workbook cells and the answers become the answer key, marked 'Answer key, filled by trainer'. Work the students submitted in the lab is never changed.",
+        "More › Fill the graded work: one click fills the Messenger work you already graded before this update (all days, all students). Needs the new Code.gs and Answers.gs in Apps Script."
+      ]
+    },
+    {
       "v": "dal3-lab-v58",
       "student": [],
       "trainer": [

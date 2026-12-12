@@ -1296,12 +1296,13 @@ async function viewActivity(n, actId, shareId) {
   // Nothing on this phone for an activity the student already worked on (another phone, cleared browser): bring back the last
   // saved answers and workbook from the class server, so a redo starts from their own work.
   const redo = redoOf(cfg, tag, actId);
-  let restored = false;
+  let restored = false, filledKey = false;
   if (!demoMode() && !Object.keys(ans).some((k) => k !== "partners") && (((cfg.results || {})[tag] || {})[actId] || redo)) {
     try {
       const r = await call("myWork", { day: tag, act: actId }, { quiet: true });
       const pl = r && r.payload;
       if (pl && pl.sub) {
+        filledKey = pl.filled === "key";
         Object.assign(ans, pl.sub.answers || {});
         store.set(K.ans(tag), allAns);
         if (pl.wb) {
@@ -1521,7 +1522,9 @@ async function viewActivity(n, actId, shareId) {
     shareBar.replaceChildren(el("span", { class: "small" }, ans.sharedFrom ? `You used work shared by ${nameIn(team, ans.sharedFrom)}. ` : "Submitted. Help a teammate? "), b);
   };
   drawShareBar();
-  const left = el("div", { class: "pane pane-task" }, redoBox, shareBar, syncNote, steps, el("div", { class: "task-sec" }, el("div", { class: "label" }, "Answers"), form));
+  const keyNote = filledKey ? el("div", { class: "note filledkey" }, el("b", {}, "Answer key, filled by trainer. "),
+    "You sent this activity on Messenger, so your trainer graded it there and filled in the answer key here for your record.") : "";
+  const left = el("div", { class: "pane pane-task" }, redoBox, keyNote, shareBar, syncNote, steps, el("div", { class: "task-sec" }, el("div", { class: "label" }, "Answers"), form));
   const right = needsSheet ? el("div", { class: "pane pane-sheet" }, el("div", { class: "sheethost" })) : null;
 
   // ---- bottom bar
@@ -2106,7 +2109,8 @@ async function viewTrainer() {
   logout.addEventListener("click", trainerLogout);
   const teamsBtn = el("a", { class: "btn small", href: "#/trainer/teams", title: "Make student teams, read their team chats" }, icon("users"), "Teams");
   // the everyday buttons stay in the bar; the rest go under "More" (one row, also on phones)
-  const more = menuButton("More", [videoBtn, linksBtn, exportBtn, gradesBtn, settings, logout]);
+  const fillBtn = el("button", { class: "btn small", type: "button", title: "Put the answer key in the work you graded with the Grade button (sent on Messenger)" }, "Fill the graded work");
+  const more = menuButton("More", [videoBtn, linksBtn, exportBtn, gradesBtn, fillBtn, settings, logout]);
   const gradeAllBtn = el("button", { class: "btn small", type: "button", title: "Grade every submission of this day that is waiting, in one click: same % as the auto score, full points when there is no auto score" }, "Grade all");
   shell("Trainer board", "#/", el("div", { class: "boardbar" }, daySel, live, el("div", { class: "grow" }), queueBtn, gradeAllBtn, teamsBtn, shareLinksBtn(), more),
     toggles, table, legendBox, { __cls: "page work" });
@@ -2117,6 +2121,34 @@ async function viewTrainer() {
   gradesBtn.addEventListener("click", () => data && exportGrades(data));
   queueBtn.addEventListener("click", () => data && openQueue());
   gradeAllBtn.addEventListener("click", () => data && gradeAllDay());
+  fillBtn.addEventListener("click", fillGradedWork);
+  /** One time, for the work graded before the fill existed: every "Sent outside the lab (Messenger)" record that is still
+   *  empty gets the answer key as its work (all days, all students). New Grade-button clicks fill it by themselves. */
+  function fillGradedWork() {
+    const go = el("button", { class: "btn primary", type: "button" }, "Fill the work now");
+    const box = el("div", { class: "form" },
+      el("p", {}, "The activities you graded with a student's ", el("b", {}, "Grade"), " button because the work was sent on Messenger have no work in the lab. " +
+        "This puts the answer key in them: the workbook cells and the answers, so the grade has work behind it."),
+      el("ul", { class: "small" },
+        el("li", {}, "Only those Messenger records are filled. Work the students submitted in the lab is never changed."),
+        el("li", {}, "Each filled activity shows the line ", el("b", {}, "Answer key, filled by trainer (work sent on Messenger)"), ", for you and the student."),
+        el("li", {}, "All days and all students at once. Records already filled are skipped, so it is safe to click again.")),
+      el("p", { class: "small muted" }, "You only need this once: from now on the Grade button fills the work by itself."),
+      el("div", { class: "actions" }, go, el("button", { class: "btn", type: "button", onclick: () => m.close() }, "Cancel")));
+    const m = modal("Fill the graded work", box);
+    go.addEventListener("click", async () => {
+      go.disabled = true; go.textContent = "Filling…";
+      try {
+        const r = await trainerCall("fillOutside", {});
+        m.close();
+        toast(r.filled ? `Filled ${r.filled} activit${r.filled === 1 ? "y" : "ies"} sent on Messenger with the answer key.` : "Nothing to fill: every Messenger record already has its work.", "good");
+        if (data) await refresh(true);
+      } catch (err) {
+        go.disabled = false; go.textContent = "Fill the work now";
+        toast(/unknown action|Answers\.gs/i.test(err.message) ? "The class server needs the new Code.gs and Answers.gs first (Apps Script: paste both, then Deploy › Manage deployments › New version)." : err.message, "bad");
+      }
+    });
+  }
   /** One click for the whole day: every waiting submission gets trainer points at the same % as its auto score
    *  (12/15 auto = 80% -> 4 of 5). Grades already given stay. Activities with no auto part stay for the trainer. */
   async function gradeAllDay() {
@@ -2961,6 +2993,9 @@ async function openDetail(st, day, item, s, l, opts = {}) {
     }).catch(() => cc.replaceChildren(el("span", { class: "small muted" }, "Copy check is not available until the Apps Script server is updated.")));
   }
   if (older) kids.push(el("p", { class: "note" }, `You are looking at an older attempt (#${d.final.attempt}). Grades and feedback go on the latest attempt.`));
+  const outside = !!(d.final && d.final.detail && d.final.detail.outside);
+  if (outside) kids.push(el("p", { class: "note filledkey" }, el("b", {}, payload.filled ? "Answer key, filled by trainer (work sent on Messenger). " : "Work sent on Messenger. "),
+    payload.filled ? "The work below is the answer key, not the student's own typing in the lab." : "Nothing is filled in yet: More › Fill the graded work puts the answer key here."));
   const sharedFrom = String(((payload.sub || {}).answers || {}).sharedFrom || "");
   if (sharedFrom) kids.push(el("p", { class: "note small" }, el("b", {}, "Shared work: "), `${st.name} used the answers that ${nameOf(sharedFrom)} (${sharedFrom}) shared in their team, then submitted them.`));
   const sqlfile = ((payload.sub || {}).answers || {}).sqlfile;
@@ -3000,7 +3035,7 @@ async function openDetail(st, day, item, s, l, opts = {}) {
         row.append(el("pre", { class: "answer" + (p.type === "sql" ? " mono" : "") }, Array.isArray(a) ? a.join(", ") :
           a && typeof a === "object" ? (String(a.sql || "").trim() || "(no query)") + (a.err ? `\n-- error: ${a.err}` : a.n != null ? `\n-- ${a.n} row(s)` : "") :
           (a ?? "(no answer)")));
-      } else row.append(el("p", { class: "small" }, r.frac === 1 ? "Done." : "Not found."));
+      } else row.append(el("p", { class: "small" }, outside ? "Done in Excel, sent on Messenger." : r.frac === 1 ? "Done." : "Not found."));
       kids.push(row);
     }
     // grading form
