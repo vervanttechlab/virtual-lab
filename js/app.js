@@ -2475,7 +2475,29 @@ async function viewTrainer() {
       const nameBtn = el("button", { class: "sbtn", type: "button", title: `${st.name}: unlock activities for this student, sign-in lock` }, st.name,
         el("span", { class: "sid" }, st.id), locked ? el("span", { class: "tag bad" }, "LOCKED") : "");
       nameBtn.addEventListener("click", () => studentTools(st));
-      return el("tr", {}, el("th", { class: "sname" }, nameBtn), ...tds,
+      // one click: grade everything this student submitted on this day that is waiting (same % as the auto score)
+      const mine = pend.filter((x) => x.day === tag && String(x.id).toUpperCase() === st.id.toUpperCase() && Number(x.autoMax) > 0);
+      let gBtn = "";
+      if (mine.length) {
+        gBtn = el("button", { class: "btn small primary sgrade", type: "button",
+          title: `Grade ${st.name}'s ${mine.length} waiting submission${mine.length === 1 ? "" : "s"} on this day: trainer points at the same % as the auto score` },
+          icon("check"), `Grade ${mine.length}`);
+        gBtn.addEventListener("click", async (e) => {
+          e.stopPropagation();
+          gBtn.disabled = true; gBtn.textContent = "Grading…";
+          try {
+            const r = await trainerCall("gradeAll", { day: tag, sid: st.id });
+            mine.forEach((x) => { const k = `${st.id}|${tag}|${x.act}`; justGraded.add(k); arrivals.delete(k); setTimeout(() => justGraded.delete(k), 2500); });
+            toast(`${st.name}: graded ${r.graded} activit${r.graded === 1 ? "y" : "ies"}.` +
+              (r.needsYou && r.needsYou.length ? ` ${r.needsYou.length} still need${r.needsYou.length === 1 ? "s" : ""} your grade (no auto score).` : ""), "good");
+            await refresh(true);
+          } catch (err) {
+            gBtn.disabled = false; gBtn.replaceChildren(icon("check"), `Grade ${mine.length}`);
+            toast(/unknown action/i.test(err.message) ? "The class server needs the new Code.gs first (Apps Script: paste Code.gs, then Deploy › Manage deployments › New version)." : err.message, "bad");
+          }
+        });
+      }
+      return el("tr", {}, el("th", { class: "sname" }, nameBtn, gBtn), ...tds,
         el("td", { class: "total" }, round(total)), el("td", { class: "when" }, last ? timeAgo(last) : "—"));
     });
     table.replaceChildren(el("table", { class: "boardtable" }, el("thead", {}, thead), el("tbody", {}, ...rows)));
