@@ -1214,3 +1214,6 @@ table.grid td.s-t { font-weight: 700; background: var(--panel-2, #f3f2f1); box-s
 .sharelinks .slurl { display: flex; gap: 6px; }
 .sharelinks .slurl input { flex: 1; min-width: 0; font: 13px var(--mono); }
 .sharelinks .slmsg { width: 100%; font: 13px/1.45 var(--ui); resize: vertical; }
+
+.boardtable th.sname .sgrade { margin-left: 8px; padding: 2px 8px; min-height: 22px; font-size: 11px; vertical-align: middle; }
+.boardtable th.sname .sgrade svg { width: 12px; height: 12px; }
