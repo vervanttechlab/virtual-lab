@@ -2,6 +2,14 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v58",
+      "student": [],
+      "trainer": [
+        "The Grade button next to a student's name now grades EVERY activity of the day for that student: work with an auto score gets the same %, work with no auto score gets full points, and activities not submitted in the lab (sent on Messenger) are recorded as 'Sent outside the lab' with full points. The quiz is never filled in.",
+        "Grade all (top) now also gives full points to waiting work with no auto score."
+      ]
+    },
+    {
       "v": "dal3-lab-v57",
       "student": [],
       "trainer": [

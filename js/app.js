@@ -2107,7 +2107,7 @@ async function viewTrainer() {
   const teamsBtn = el("a", { class: "btn small", href: "#/trainer/teams", title: "Make student teams, read their team chats" }, icon("users"), "Teams");
   // the everyday buttons stay in the bar; the rest go under "More" (one row, also on phones)
   const more = menuButton("More", [videoBtn, linksBtn, exportBtn, gradesBtn, settings, logout]);
-  const gradeAllBtn = el("button", { class: "btn small", type: "button", title: "Grade every submission of this day that is waiting, in one click: the trainer points get the same % as the auto score" }, "Grade all");
+  const gradeAllBtn = el("button", { class: "btn small", type: "button", title: "Grade every submission of this day that is waiting, in one click: same % as the auto score, full points when there is no auto score" }, "Grade all");
   shell("Trainer board", "#/", el("div", { class: "boardbar" }, daySel, live, el("div", { class: "grow" }), queueBtn, gradeAllBtn, teamsBtn, shareLinksBtn(), more),
     toggles, table, legendBox, { __cls: "page work" });
   let data = null;
@@ -2123,28 +2123,29 @@ async function viewTrainer() {
     const day = await getDay(Number(daySel.value)), tag = day.tag;
     const q = pendingList().filter((x) => x.day === tag);
     if (!q.length) return toast(`Nothing on Day ${day.day} is waiting for a grade.`, "good");
-    const auto = q.filter((x) => Number(x.autoMax) > 0), manual = q.length - auto.length;
+    const manual = q.filter((x) => !(Number(x.autoMax) > 0)).length;
     const per = {};
-    for (const x of auto) per[x.act] = (per[x.act] || 0) + 1;
-    const go = el("button", { class: "btn primary", type: "button" }, `Grade ${auto.length} now`);
+    for (const x of q) per[x.act] = (per[x.act] || 0) + 1;
+    const go = el("button", { class: "btn primary", type: "button" }, `Grade ${q.length} now`);
     const box = el("div", { class: "form" },
       el("p", {}, el("b", {}, `${q.length} submission${q.length === 1 ? "" : "s"} on Day ${day.day} ${q.length === 1 ? "is" : "are"} waiting for your grade.`)),
       el("p", {}, "Each one gets its trainer points at the same % as its auto score. Example: 12 of 15 auto points = 80%, so 4 of 5 trainer points. " +
         "Nobody needs typing. Grades you already gave stay as they are."),
-      auto.length ? el("ul", { class: "small" }, ...Object.keys(per).sort().map((a) => el("li", {}, `Activity ${a}: ${per[a]}`))) : "",
-      manual ? el("p", { class: "note" }, `${manual} submission${manual === 1 ? " has" : "s have"} no auto score (only written work or a file), so ${manual === 1 ? "it stays" : "they stay"} amber for you to grade by hand.`) : "",
-      el("div", { class: "actions" }, auto.length ? go : "", el("button", { class: "btn", type: "button", onclick: () => m.close() }, "Cancel")));
+      el("ul", { class: "small" }, ...Object.keys(per).sort().map((a) => el("li", {}, `Activity ${a}: ${per[a]}`))),
+      manual ? el("p", { class: "note" }, `${manual} submission${manual === 1 ? " has" : "s have"} no auto score (only written work or a file): ${manual === 1 ? "it gets" : "they get"} full points.`) : "",
+      el("p", { class: "small muted" }, "Work a student sent on Messenger (not in the lab) is not here: use the Grade button next to that student's name."),
+      el("div", { class: "actions" }, go, el("button", { class: "btn", type: "button", onclick: () => m.close() }, "Cancel")));
     const m = modal(`Grade all: Day ${day.day}`, box);
     go.addEventListener("click", async () => {
       go.disabled = true; go.textContent = "Grading…";
       try {
-        const r = await trainerCall("gradeAll", { day: tag });
+        const r = await trainerCall("gradeAll", { day: tag, noAutoFull: true });
         m.close();
         toast(`Graded ${r.graded} submission${r.graded === 1 ? "" : "s"} on Day ${day.day}.` +
           (r.needsYou && r.needsYou.length ? ` ${r.needsYou.length} still need${r.needsYou.length === 1 ? "s" : ""} your grade (no auto score).` : ""), "good");
         await refresh(true);
       } catch (err) {
-        go.disabled = false; go.textContent = `Grade ${auto.length} now`;
+        go.disabled = false; go.textContent = `Grade ${q.length} now`;
         toast(/unknown action/i.test(err.message) ? "The class server needs the new Code.gs first (Apps Script: paste Code.gs, then Deploy › Manage deployments › New version)." : err.message, "bad");
       }
     });
@@ -2475,24 +2476,30 @@ async function viewTrainer() {
       const nameBtn = el("button", { class: "sbtn", type: "button", title: `${st.name}: unlock activities for this student, sign-in lock` }, st.name,
         el("span", { class: "sid" }, st.id), locked ? el("span", { class: "tag bad" }, "LOCKED") : "");
       nameBtn.addEventListener("click", () => studentTools(st));
-      // one click: grade everything this student submitted on this day that is waiting (same % as the auto score)
-      const mine = pend.filter((x) => x.day === tag && String(x.id).toUpperCase() === st.id.toUpperCase() && Number(x.autoMax) > 0);
+      // one click for this student on this day: waiting work with an auto score -> same % as the auto score; waiting work
+      // with no auto score -> full points; activities NOT submitted in the lab (sent on Messenger) -> full points, recorded
+      // as "Sent outside the lab". The quiz is never filled in.
+      const mine = pend.filter((x) => x.day === tag && String(x.id).toUpperCase() === st.id.toUpperCase());
+      const missing = items.filter((it) => it.id !== "quiz" && !sub[`${st.id}|${it.id}`]).map((it) => ({ act: it.id, points: it.points }));
+      const n = mine.length + missing.length;
       let gBtn = "";
-      if (mine.length) {
+      if (n) {
         gBtn = el("button", { class: "btn small primary sgrade", type: "button",
-          title: `Grade ${st.name}'s ${mine.length} waiting submission${mine.length === 1 ? "" : "s"} on this day: trainer points at the same % as the auto score` },
-          icon("check"), `Grade ${mine.length}`);
+          title: `Grade ${st.name} on this day in one click: ${mine.length} waiting (same % as the auto score, full points if there is no auto score)` +
+            (missing.length ? ` + ${missing.length} not in the lab (${missing.map((m) => m.act).join(", ")}): full points as sent on Messenger` : "") },
+          icon("check"), `Grade ${n}`);
         gBtn.addEventListener("click", async (e) => {
           e.stopPropagation();
           gBtn.disabled = true; gBtn.textContent = "Grading…";
           try {
-            const r = await trainerCall("gradeAll", { day: tag, sid: st.id });
-            mine.forEach((x) => { const k = `${st.id}|${tag}|${x.act}`; justGraded.add(k); arrivals.delete(k); setTimeout(() => justGraded.delete(k), 2500); });
-            toast(`${st.name}: graded ${r.graded} activit${r.graded === 1 ? "y" : "ies"}.` +
-              (r.needsYou && r.needsYou.length ? ` ${r.needsYou.length} still need${r.needsYou.length === 1 ? "s" : ""} your grade (no auto score).` : ""), "good");
+            const r = await trainerCall("gradeAll", { day: tag, sid: st.id, noAutoFull: true, missing });
+            [...mine.map((x) => x.act), ...missing.map((m) => m.act)].forEach((a) => { const k = `${st.id}|${tag}|${a}`; justGraded.add(k); arrivals.delete(k); setTimeout(() => justGraded.delete(k), 2500); });
+            const nAdd = (r.added || []).length;
+            toast(`${st.name}: graded ${r.graded + nAdd} activit${r.graded + nAdd === 1 ? "y" : "ies"}` +
+              (nAdd ? ` (${nAdd} sent outside the lab: ${r.added.join(", ")}, full points)` : "") + ".", "good");
             await refresh(true);
           } catch (err) {
-            gBtn.disabled = false; gBtn.replaceChildren(icon("check"), `Grade ${mine.length}`);
+            gBtn.disabled = false; gBtn.replaceChildren(icon("check"), `Grade ${n}`);
             toast(/unknown action/i.test(err.message) ? "The class server needs the new Code.gs first (Apps Script: paste Code.gs, then Deploy › Manage deployments › New version)." : err.message, "bad");
           }
         });
