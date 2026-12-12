@@ -1186,3 +1186,14 @@ table.grid td.s-t { font-weight: 700; background: var(--panel-2, #f3f2f1); box-s
 .tcard .tproj .btn.small { padding: 1px 8px; margin-left: auto; }
 .projpreview { display: flex; flex-direction: column; gap: 8px; }
 .projpreview .label { margin: 4px 0 0; }
+
+/* Days 9–11 Project Build Guide (#/build) */
+.bgnote { background: var(--accent-soft); border-left: 4px solid var(--accent); padding: 12px 16px; margin: 6px 0 14px; line-height: 1.55; }
+.bgnote p { margin: 6px 0 0; }
+.bgnote.warn { background: var(--warn-bg); border-left-color: var(--warn); }
+.bgnote ul { margin: 6px 0 0; padding-left: 20px; }
+.bgsteps { margin: 0 0 8px; padding-left: 22px; line-height: 1.8; }
+.bgvid { margin-bottom: 18px; }
+.bgvid > p { margin: 2px 0 8px; }
+.projcard .pguide { margin: 10px 14px; width: auto; display: flex; justify-content: center; gap: 6px; }
+.sn-day[href="#/build"] .sn-dn { white-space: nowrap; font-size: 11px; letter-spacing: -.3px; }
