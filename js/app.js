@@ -988,6 +988,19 @@ function clipBox(first, heading, sub, { list = null, next = null, label = "Watch
 // ------------------------------------------------------------------ Days 9–11: Project Build Guide (the three pipeline demos in one place)
 const DEMO_REPO = "https://github.com/vervanttechlab/aling-nena-data-cleaning-demo";
 function viewBuild() {
+  const linkRow = (type, href, label, sub, dl) => el("div", { class: "frow" },
+    el("span", { class: "ftype ft-" + (type === "ZIP" ? "zip" : type === "PBIX" ? "pbix" : "pdf") }, type),
+    el("div", { class: "fmain" }, el("div", { class: "fname" }, label), el("div", { class: "fsub" }, sub)),
+    el("div", { class: "fact" }, dl ? el("a", { class: "btn small primary", href, download: dl }, icon("download"), el("span", { class: "hide-sm" }, "Download"))
+      : el("a", { class: "btn small primary", href, target: "_blank", rel: "noopener" }, type === "ZIP" ? "Download" : "Open")));
+  const follow = (f) => el("div", { class: "bgfollow" },
+    el("div", { class: "bgf-h" }, "To follow this video"),
+    el("dl", {},
+      el("dt", {}, "Guide"), el("dd", {}, f.guide),
+      el("dt", {}, "Start from"), el("dd", {}, f.start),
+      el("dt", {}, "Files it uses"), el("dd", {}, el("ul", {}, ...f.use.map((u) => el("li", {}, u))))),
+    f.skip ? el("p", { class: "bgskip" }, f.skip) : "",
+    f.download ? el("div", { class: "flist" }, linkRow("PBIX", f.download.path, f.download.label, `${f.download.name} · ${kb(f.download.size)}`, f.download.name)) : "");
   const vbox = (v) => {
     const clips = v.clips.map((c, k) => ({ ...c, k }));
     const list = el("table", { class: "vchapters" }, el("tbody", {}, ...clips.map((c) =>
@@ -997,38 +1010,39 @@ function viewBuild() {
     return el("section", { class: "bgvid", id: v.key },
       el("div", { class: "label" }, `${v.title} · ${v.length}`),
       el("p", { class: "small muted" }, v.about),
-      clipBox(clips[0], clips[0].title, "Short parts. Each part stops at its end: tap Next, or pick a part below.", { list, label: v.title.split(" · ")[0] }));
+      clipBox(clips[0], clips[0].title, "Short parts. Each part stops at its end: tap Next, or pick a part below.", { list, label: v.title.split(" · ")[0] }),
+      v.follow ? follow(v.follow) : "");
   };
-  const link = (href, label, sub) => el("div", { class: "frow" },
-    el("span", { class: "ftype ft-pdf" }, label.startsWith("All") ? "ZIP" : "PDF"),
-    el("div", { class: "fmain" }, el("div", { class: "fname" }, label), el("div", { class: "fsub" }, sub)),
-    el("div", { class: "fact" }, el("a", { class: "btn small primary", href, target: "_blank", rel: "noopener" }, "Open")));
   shell("Days 9–11 · Project Build Guide", "#/",
     el("div", { class: "pagehead" }, el("div", { class: "kicker" }, "Days 9–11 · Aling Nena demo, start to finish"),
       el("h2", {}, "Project Build Guide")),
     el("div", { class: "bgnote" }, el("b", {}, "This is your summary guide for building the project assigned to your team."),
-      el("p", {}, "The three videos below show the whole job on Aling Nena's data: load the raw files, profile and clean them with SQL, " +
+      el("p", {}, "The three demonstrations below show the whole job on Aling Nena's data: load the raw files, profile and clean them with SQL, " +
         "check and export the clean data, clean it again with Power Query, and build a Power BI dashboard. Your team project follows the " +
         "same steps on your own business data. Watch one part, then do the same step on your project."),
       el("p", { class: "small" }, "Open ", el("a", { href: "#/team" }, "My team"), " to see your project brief and data package.")),
+    el("div", { class: "label" }, "Get the files first (to follow along on a PC)"),
+    el("div", { class: "flist" },
+      linkRow("ZIP", `${DEMO_REPO}/archive/refs/heads/main.zip`, "Demo files: raw data, SQL scripts, tools, checkpoints",
+        "The same folder the videos use. Unzip it, for example to D:\\Training."),
+      linkRow("PDF", `${DEMO_REPO}/blob/main/Guide_1_Data_Cleaning_SQL_and_Power_Query.pdf`, "Guide 1: Data cleaning with SQL and Power Query",
+        "Step by step for Day 9 and Demo A"),
+      linkRow("PDF", `${DEMO_REPO}/blob/main/Guide_2_Building_the_Power_BI_Dashboard.pdf`, "Guide 2: Building the Power BI dashboard",
+        "Step by step for Demo B")),
+    el("p", { class: "small bgtools" }, el("b", {}, "Install on the PC: "), "VS Code with the extensions SQLTools and SQLTools SQLite, and Power BI Desktop " +
+      "(free, from the Microsoft Store). sqlite3.exe is already in the tools folder of the ZIP. On a phone you can watch the videos and plan with your team."),
     el("ol", { class: "bgsteps" },
       el("li", {}, el("a", { href: "#b09" }, "Day 9: load, profile and clean with SQL")),
       el("li", {}, el("a", { href: "#b10a" }, "Day 10 · Demo A: validate, export and Power Query")),
       el("li", {}, el("a", { href: "#b10b" }, "Day 10 · Demo B: build the Power BI dashboard"))),
     ...BUILD_VIDEOS.map(vbox),
-      el("div", { class: "label" }, "Guides and files"),
-      el("div", { class: "flist" },
-        link(`${DEMO_REPO}/blob/main/Guide_1_Data_Cleaning_SQL_and_Power_Query.pdf`, "Guide 1: Data cleaning with SQL and Power Query", "Step by step for Day 9 and Demo A"),
-        link(`${DEMO_REPO}/blob/main/Guide_2_Building_the_Power_BI_Dashboard.pdf`, "Guide 2: Building the Power BI dashboard", "Step by step for Demo B"),
-        link(`${DEMO_REPO}/archive/refs/heads/main.zip`, "All demo files (raw data, SQL scripts, checkpoints)", "The same files the videos use · for a Windows PC")),
-      el("div", { class: "bgnote warn" }, el("b", {}, "Power BI has changed a little since the guides were written. Follow the video where they differ:"),
-        el("ul", {},
-          el("li", {}, "Power Query on an Excel sheet adds Promoted Headers and Changed Type by itself. Delete those two steps before Remove Top Rows."),
-          el("li", {}, "Replace Errors is in Transform › Replace Values ▾ › Replace Errors (type null), not in the right-click menu."),
-          el("li", {}, "The new Card visual always shortens big numbers (₱2.62M). Use the format ₱#,0.00."),
-          el("li", {}, "Show Net Sales and Target as a clustered column chart."),
-          el("li", {}, "Make the Date relationships in Manage relationships › New relationship."))),
-      el("p", { class: "small muted" }, "The videos need a PC to follow along (VS Code, Power BI Desktop). On a phone you can still watch them and plan with your team."));
+    el("div", { class: "bgnote warn" }, el("b", {}, "Power BI has changed a little since the guides were written. Follow the video where they differ:"),
+      el("ul", {},
+        el("li", {}, "Power Query on an Excel sheet adds Promoted Headers and Changed Type by itself. Delete those two steps before Remove Top Rows."),
+        el("li", {}, "Replace Errors is in Transform › Replace Values ▾ › Replace Errors (type null), not in the right-click menu."),
+        el("li", {}, "The new Card visual always shortens big numbers (₱2.62M). Use the format ₱#,0.00."),
+        el("li", {}, "Show Net Sales and Target as a clustered column chart."),
+        el("li", {}, "Make the Date relationships in Manage relationships › New relationship."))));
   // the in-page links use ids, not the router: scroll instead of changing the hash
   document.querySelectorAll(".bgsteps a").forEach((a) => a.addEventListener("click", (e) => {
     e.preventDefault(); const t = document.getElementById(a.getAttribute("href").slice(1)); if (t) t.scrollIntoView({ behavior: "smooth" });

@@ -2,6 +2,15 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v52",
+      "student": [
+        "Project Build Guide (Days 9–11): each video now says which guide, start file and files it uses. Download the demo files at the top, and the Demo B start file if you skipped Demo A."
+      ],
+      "trainer": [
+        "Project Build Guide: a 'Get the files first' block (demo ZIP, Guide 1, Guide 2, what to install) and a 'To follow this video' box under each video (guide part, start point, files used, what to do if a video was skipped). Demo B's start file (the Power BI file at the end of Demo A) is now downloadable."
+      ]
+    },
+    {
       "v": "dal3-lab-v51",
       "student": [
         "New: Days 9–11 Project Build Guide (on Home, in the menu, and on My team). Three videos show the whole job from start to finish: Day 9 load, profile and clean with SQL; Day 10 Demo A validate, export and Power Query; Day 10 Demo B build the Power BI dashboard. Use it as your summary guide for building your team's project."
