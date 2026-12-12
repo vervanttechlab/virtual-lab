@@ -5,6 +5,7 @@ import { Workbook } from "./workbook.js";
 import { SheetUI } from "./grid.js";
 import { buildSubmissionFile, downloadBlob } from "./export.js";
 import { VIDEOS, embedUrl, driveId } from "./videos.js";
+import { BUILD_VIDEOS } from "./buildguide.js";
 import { el, esc, modal, toast, store, sha, timeAgo, icon } from "./ui.js";
 import { loadSql, runSql, fingerprintOf, sqlEditor, schemaPanel, insertAtCursor, resultTable, downloadCsv } from "./sqllab.js";
 
@@ -35,6 +36,7 @@ function projectCard(p) {
     el("div", { class: "phd" }, el("div", { class: "ptrack" }, `Team project · ${p.track}`), el("div", { class: "pname" }, p.business),
       el("div", { class: "ptag" }, p.tagline), el("div", { class: "small muted" }, p.place)),
     el("div", { class: "flist" }, ...p.files.map(fileRow)),
+    el("a", { class: "btn wide pguide", href: "#/build" }, icon("play"), "How to build it: Days 9–11 Project Build Guide (videos)"),
     fold("What the owner wants to know", el("ol", {}, ...p.questions.map((q) => el("li", {}, q)))),
     fold("Milestones", el("ul", { class: "pms" }, ...p.milestones.map(([m, t]) => el("li", {}, el("b", {}, m), " ", t))),
       el("p", { class: "small muted" }, "Your trainer gives the date for each milestone. The project brief explains each one.")),
@@ -251,7 +253,12 @@ function sideNav(rail, work) {
       demoMode() ? "" : (() => { const tn = teamNotices(cfg); return link("#/team", "users", "My team", h.startsWith("#/team"),
         tn.count ? el("span", { class: "sn-dot", title: "New team messages or shared work" }, String(tn.shares.length || "•")) : ""); })()),
     days.length ? el("div", { class: "sn-label sn-t" }, "Training days") : "",
-    el("nav", { class: "sn-days", "aria-label": "Training days" }, ...dayRows),
+    el("nav", { class: "sn-days", "aria-label": "Training days" }, ...dayRows,
+      days.length ? el("a", { class: "sn-day live" + (h.startsWith("#/build") ? " on" : ""), href: "#/build", title: "Days 9–11: Project Build Guide (videos)",
+        "aria-current": h.startsWith("#/build") ? "page" : null },
+        el("span", { class: "sn-dn mono" }, "9–11"),
+        el("span", { class: "sn-t sn-dbody" }, el("span", { class: "sn-dt" }, "Project Build Guide")),
+        el("span", { class: "sn-t sn-c" }, icon("play"))) : ""),
     el("div", { class: "sn-foot" },
       el("button", { class: "sn-link", type: "button", title: "Account, text size, theme, sign out", onclick: () => accountMenu() }, icon("gear"), el("span", { class: "sn-t" }, "Settings")),
       toggle));
@@ -422,8 +429,14 @@ async function viewHome() {
             first.note ? el("span", { class: "nt" }, `“${first.note}”`) : ""), el("span", { class: "go" }, "Open", icon("chev")));
       })(),
       el("div", { class: "label" }, "Training days"),
-      el("div", { class: "list" }, ...rows),
-      el("p", { class: "small muted", style: "margin-top:10px" }, "Days 4 to 15 are added as the course progresses."));
+      el("div", { class: "list" }, ...rows,
+        el("a", { class: "row daysrow", href: "#/build" },
+          el("div", { class: "num" }, "DAYS 9–11"),
+          el("div", {}, el("div", { class: "title" }, "Project Build Guide"),
+            el("div", { class: "sub" }, "Your summary guide for building your team's project: 3 videos, start to finish")),
+          el("div", { class: "status c-count" }, el("span", { class: "tag info" }, "3 VIDEOS")),
+          el("div", { class: "chev" }, icon("chev")))),
+      el("p", { class: "small muted", style: "margin-top:10px" }, "More days are added as the course progresses."));
   });
 }
 
@@ -923,7 +936,7 @@ function videoBox(url, title, sub, chapterList, start = 0) {
 /** A lesson-part video: a short clip that holds ONLY this topic, so it stops at the end of the part (no running on into the
  *  next topic). Loads only when tapped (mobile data). At the end: Watch again / Next part. On the Demo video page the chapter
  *  list switches clips. */
-function clipBox(first, heading, sub, { list = null, next = null } = {}) {
+function clipBox(first, heading, sub, { list = null, next = null, label = "Watch it in Excel" } = {}) {
   const stage = el("div", { class: "vstage" });
   const len = (c) => fmtSec(toSec(c.end) - toSec(c.start));
   const titleEl = el("div", { class: "vtitle" }, heading);
@@ -968,8 +981,58 @@ function clipBox(first, heading, sub, { list = null, next = null } = {}) {
     tr.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } });
   });
   return el("div", { class: "vbox" },
-    el("div", { class: "vhead" }, el("div", { class: "vlabel" }, "Watch it in Excel"), titleEl, sub ? el("div", { class: "vsub" }, sub) : ""),
+    el("div", { class: "vhead" }, el("div", { class: "vlabel" }, label), titleEl, sub ? el("div", { class: "vsub" }, sub) : ""),
     stage, list || "");
+}
+
+// ------------------------------------------------------------------ Days 9–11: Project Build Guide (the three pipeline demos in one place)
+const DEMO_REPO = "https://github.com/vervanttechlab/aling-nena-data-cleaning-demo";
+function viewBuild() {
+  const vbox = (v) => {
+    const clips = v.clips.map((c, k) => ({ ...c, k }));
+    const list = el("table", { class: "vchapters" }, el("tbody", {}, ...clips.map((c) =>
+      el("tr", { "data-k": c.k, tabindex: 0, role: "button", title: `Play: ${c.title}` },
+        el("td", { class: "mono" }, el("span", { class: "vtri-sm" }), fmtSec(toSec(c.end) - toSec(c.start))), el("td", {}, c.title)))));
+    list.__clips = clips;
+    return el("section", { class: "bgvid", id: v.key },
+      el("div", { class: "label" }, `${v.title} · ${v.length}`),
+      el("p", { class: "small muted" }, v.about),
+      clipBox(clips[0], clips[0].title, "Short parts. Each part stops at its end: tap Next, or pick a part below.", { list, label: v.title.split(" · ")[0] }));
+  };
+  const link = (href, label, sub) => el("div", { class: "frow" },
+    el("span", { class: "ftype ft-pdf" }, label.startsWith("All") ? "ZIP" : "PDF"),
+    el("div", { class: "fmain" }, el("div", { class: "fname" }, label), el("div", { class: "fsub" }, sub)),
+    el("div", { class: "fact" }, el("a", { class: "btn small primary", href, target: "_blank", rel: "noopener" }, "Open")));
+  shell("Days 9–11 · Project Build Guide", "#/",
+    el("div", { class: "pagehead" }, el("div", { class: "kicker" }, "Days 9–11 · Aling Nena demo, start to finish"),
+      el("h2", {}, "Project Build Guide")),
+    el("div", { class: "bgnote" }, el("b", {}, "This is your summary guide for building the project assigned to your team."),
+      el("p", {}, "The three videos below show the whole job on Aling Nena's data: load the raw files, profile and clean them with SQL, " +
+        "check and export the clean data, clean it again with Power Query, and build a Power BI dashboard. Your team project follows the " +
+        "same steps on your own business data. Watch one part, then do the same step on your project."),
+      el("p", { class: "small" }, "Open ", el("a", { href: "#/team" }, "My team"), " to see your project brief and data package.")),
+    el("ol", { class: "bgsteps" },
+      el("li", {}, el("a", { href: "#b09" }, "Day 9: load, profile and clean with SQL")),
+      el("li", {}, el("a", { href: "#b10a" }, "Day 10 · Demo A: validate, export and Power Query")),
+      el("li", {}, el("a", { href: "#b10b" }, "Day 10 · Demo B: build the Power BI dashboard"))),
+    ...BUILD_VIDEOS.map(vbox),
+      el("div", { class: "label" }, "Guides and files"),
+      el("div", { class: "flist" },
+        link(`${DEMO_REPO}/blob/main/Guide_1_Data_Cleaning_SQL_and_Power_Query.pdf`, "Guide 1: Data cleaning with SQL and Power Query", "Step by step for Day 9 and Demo A"),
+        link(`${DEMO_REPO}/blob/main/Guide_2_Building_the_Power_BI_Dashboard.pdf`, "Guide 2: Building the Power BI dashboard", "Step by step for Demo B"),
+        link(`${DEMO_REPO}/archive/refs/heads/main.zip`, "All demo files (raw data, SQL scripts, checkpoints)", "The same files the videos use · for a Windows PC")),
+      el("div", { class: "bgnote warn" }, el("b", {}, "Power BI has changed a little since the guides were written. Follow the video where they differ:"),
+        el("ul", {},
+          el("li", {}, "Power Query on an Excel sheet adds Promoted Headers and Changed Type by itself. Delete those two steps before Remove Top Rows."),
+          el("li", {}, "Replace Errors is in Transform › Replace Values ▾ › Replace Errors (type null), not in the right-click menu."),
+          el("li", {}, "The new Card visual always shortens big numbers (₱2.62M). Use the format ₱#,0.00."),
+          el("li", {}, "Show Net Sales and Target as a clustered column chart."),
+          el("li", {}, "Make the Date relationships in Manage relationships › New relationship."))),
+      el("p", { class: "small muted" }, "The videos need a PC to follow along (VS Code, Power BI Desktop). On a phone you can still watch them and plan with your team."));
+  // the in-page links use ids, not the router: scroll instead of changing the hash
+  document.querySelectorAll(".bgsteps a").forEach((a) => a.addEventListener("click", (e) => {
+    e.preventDefault(); const t = document.getElementById(a.getAttribute("href").slice(1)); if (t) t.scrollIntoView({ behavior: "smooth" });
+  }));
 }
 
 /** The video link for a day: the one the trainer saved on the board (Google Sheet), else the default in videos.js. */
@@ -2966,6 +3029,7 @@ async function route_() {
     if (h[0] === "files") return await viewFiles(Number(h[1]));
     if (h[0] === "login") return await viewLogin();
     if (h[0] === "progress") return await viewProgress();
+    if (h[0] === "build") return viewBuild();
     return await viewHome();
   } catch (e) {
     console.error(e);
