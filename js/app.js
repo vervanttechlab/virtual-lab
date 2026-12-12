@@ -2504,6 +2504,9 @@ function shareLinks() {
     "This link opens YOUR team's project: the brief, the data package and your team chat. Sign in with your Student ID and PIN if asked.",
     "▶ " + team,
     "",
+    "💻 Power BI Desktop (free download, Windows PC)",
+    "▶ " + POWER_BI_DOWNLOAD,
+    "",
     "Use a PC to follow along (VS Code + Power BI Desktop). On a phone you can watch the videos and plan with your team.",
   ].join("\n");
   const copyBtn = (text, label = "Copy") => {
@@ -2521,6 +2524,7 @@ function shareLinks() {
   const box = el("div", { class: "form sharelinks" },
     row("Project Build Guide (Days 9–11)", "The 3 demo videos and the files to follow them.", guide),
     row("Team project", "Each student lands on their OWN team: project brief, data package, team chat. One link for all teams.", team),
+    row("Power BI Desktop (free)", "Official Microsoft download page, for a Windows PC.", POWER_BI_DOWNLOAD),
     el("div", { class: "label", style: "padding-top:8px" }, "Message for the group chat"),
     el("textarea", { readonly: true, rows: 12, class: "slmsg" }, msg),
     el("div", { class: "actions" }, copyBtn(msg, "Copy the message")),
