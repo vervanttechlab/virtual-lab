@@ -5,6 +5,16 @@ export const BUILD_VIDEOS = [
     "title": "Day 9 · Load, profile and clean with SQL",
     "about": "Load the raw branch files into SQLite, look at the problems, and clean them with SQL (VS Code + SQLTools).",
     "length": "10:35",
+    "follow": {
+      "guide": "Guide 1, Part A (A1 to A4)",
+      "start": "The demo folder, just as you unzipped it. Open the folder in VS Code.",
+      "use": [
+        "01_Raw_Data (25 branch CSVs in POS_Exports, the HQ database alingnena_hq.db)",
+        "02_SQL: 00_load_raw_files.sql, 01_profile_raw_data.sql, 02_clean_sales.sql",
+        "tools\\sqlite3.exe (loads the CSV files)"
+      ],
+      "skip": ""
+    },
     "clips": [
       {
         "title": "Introduction",
@@ -43,6 +53,16 @@ export const BUILD_VIDEOS = [
     "title": "Day 10 · Demo A: Validate, export and Power Query",
     "about": "Prove the clean data is right, export it as CSV, then load and clean the tables with Power Query in Power BI.",
     "length": "20:55",
+    "follow": {
+      "guide": "Guide 1, A5 and A6, then Part B",
+      "start": "Your database at the end of Day 9 (alingnena_hq.db with the clean tables).",
+      "use": [
+        "02_SQL: 03_validate_and_reconcile.sql, 04_export_for_power_bi.sql",
+        "03_Clean_Data: sales_clean.csv, branches.csv, dq_rejects.csv (you export them here)",
+        "01_Raw_Data: Product_Masterlist.xlsx and Branch_Targets_2026.xlsx (cleaned in Power Query)"
+      ],
+      "skip": "Skipped Day 9? Copy the 3 CSV files from checkpoints\\A_clean_data into 03_Clean_Data, then start at Chapter 3 (Power Query)."
+    },
     "clips": [
       {
         "title": "Introduction",
@@ -93,6 +113,20 @@ export const BUILD_VIDEOS = [
     "title": "Day 10 · Demo B: Build the Power BI dashboard",
     "about": "Connect the tables, add a Date table, write the measures, build two report pages, test, save and share.",
     "length": "23:24",
+    "follow": {
+      "guide": "Guide 2",
+      "start": "Your Power BI file at the end of Demo A: 04_Power_BI\\My_Sales_Dashboard.pbix (4 clean tables, no visuals yet).",
+      "use": [
+        "checkpoints\\finished_dashboard: the finished dashboard (.pbix) and its PDF, to compare with yours"
+      ],
+      "skip": "Skipped Demo A? Download the start file below, save it as 04_Power_BI\\My_Sales_Dashboard.pbix, and open it.",
+      "download": {
+        "label": "Start file for Demo B (end of Demo A)",
+        "path": "files/build/My_Sales_Dashboard_DemoB_start.pbix",
+        "name": "My_Sales_Dashboard.pbix",
+        "size": 469791
+      }
+    },
     "clips": [
       {
         "title": "Introduction",
