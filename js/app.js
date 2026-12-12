@@ -2107,7 +2107,8 @@ async function viewTrainer() {
   const teamsBtn = el("a", { class: "btn small", href: "#/trainer/teams", title: "Make student teams, read their team chats" }, icon("users"), "Teams");
   // the everyday buttons stay in the bar; the rest go under "More" (one row, also on phones)
   const more = menuButton("More", [videoBtn, linksBtn, exportBtn, gradesBtn, settings, logout]);
-  shell("Trainer board", "#/", el("div", { class: "boardbar" }, daySel, live, el("div", { class: "grow" }), queueBtn, teamsBtn, shareLinksBtn(), more),
+  const gradeAllBtn = el("button", { class: "btn small", type: "button", title: "Grade every submission of this day that is waiting, in one click: the trainer points get the same % as the auto score" }, "Grade all");
+  shell("Trainer board", "#/", el("div", { class: "boardbar" }, daySel, live, el("div", { class: "grow" }), queueBtn, gradeAllBtn, teamsBtn, shareLinksBtn(), more),
     toggles, table, legendBox, { __cls: "page work" });
   let data = null;
   settings.addEventListener("click", trainerSettings);
@@ -2115,6 +2116,39 @@ async function viewTrainer() {
   exportBtn.addEventListener("click", () => data && exportCsv(data, Number(daySel.value)));
   gradesBtn.addEventListener("click", () => data && exportGrades(data));
   queueBtn.addEventListener("click", () => data && openQueue());
+  gradeAllBtn.addEventListener("click", () => data && gradeAllDay());
+  /** One click for the whole day: every waiting submission gets trainer points at the same % as its auto score
+   *  (12/15 auto = 80% -> 4 of 5). Grades already given stay. Activities with no auto part stay for the trainer. */
+  async function gradeAllDay() {
+    const day = await getDay(Number(daySel.value)), tag = day.tag;
+    const q = pendingList().filter((x) => x.day === tag);
+    if (!q.length) return toast(`Nothing on Day ${day.day} is waiting for a grade.`, "good");
+    const auto = q.filter((x) => Number(x.autoMax) > 0), manual = q.length - auto.length;
+    const per = {};
+    for (const x of auto) per[x.act] = (per[x.act] || 0) + 1;
+    const go = el("button", { class: "btn primary", type: "button" }, `Grade ${auto.length} now`);
+    const box = el("div", { class: "form" },
+      el("p", {}, el("b", {}, `${q.length} submission${q.length === 1 ? "" : "s"} on Day ${day.day} ${q.length === 1 ? "is" : "are"} waiting for your grade.`)),
+      el("p", {}, "Each one gets its trainer points at the same % as its auto score. Example: 12 of 15 auto points = 80%, so 4 of 5 trainer points. " +
+        "Nobody needs typing. Grades you already gave stay as they are."),
+      auto.length ? el("ul", { class: "small" }, ...Object.keys(per).sort().map((a) => el("li", {}, `Activity ${a}: ${per[a]}`))) : "",
+      manual ? el("p", { class: "note" }, `${manual} submission${manual === 1 ? " has" : "s have"} no auto score (only written work or a file), so ${manual === 1 ? "it stays" : "they stay"} amber for you to grade by hand.`) : "",
+      el("div", { class: "actions" }, auto.length ? go : "", el("button", { class: "btn", type: "button", onclick: () => m.close() }, "Cancel")));
+    const m = modal(`Grade all: Day ${day.day}`, box);
+    go.addEventListener("click", async () => {
+      go.disabled = true; go.textContent = "Grading…";
+      try {
+        const r = await trainerCall("gradeAll", { day: tag });
+        m.close();
+        toast(`Graded ${r.graded} submission${r.graded === 1 ? "" : "s"} on Day ${day.day}.` +
+          (r.needsYou && r.needsYou.length ? ` ${r.needsYou.length} still need${r.needsYou.length === 1 ? "s" : ""} your grade (no auto score).` : ""), "good");
+        await refresh(true);
+      } catch (err) {
+        go.disabled = false; go.textContent = `Grade ${auto.length} now`;
+        toast(/unknown action/i.test(err.message) ? "The class server needs the new Code.gs first (Apps Script: paste Code.gs, then Deploy › Manage deployments › New version)." : err.message, "bad");
+      }
+    });
+  }
   /** Everything waiting for a grade (latest attempts with ungraded written answers or a shared file), oldest first. */
   const pendingList = () => data.subs.filter((x) => Number(x.manualMax) > 0 && (x.manual === "" || x.manual == null))
     .sort((a, b) => new Date(a.ts) - new Date(b.ts));
@@ -2386,6 +2420,9 @@ async function viewTrainer() {
     queueBtn.replaceChildren(nPend ? `Grade next` : "Nothing to grade", nPend ? el("span", { class: "gcount" }, nPend) : "");
     queueBtn.classList.toggle("primary", !!nPend);
     queueBtn.disabled = !nPend;
+    const nDay = pend.filter((x) => x.day === tag).length;
+    gradeAllBtn.replaceChildren("Grade all",nDay ? el("span", { class: "gcount" }, nDay) : "");
+    gradeAllBtn.disabled = !nDay;
     document.title = (nPend ? `(${nPend}) ` : "") + baseTitle;
     for (const o of daySel.options) {
       const d = idx.days.find((x) => String(x.day) === o.value), n = perDay[d.tag] || 0;
