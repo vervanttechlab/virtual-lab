@@ -1209,3 +1209,8 @@ table.grid td.s-t { font-weight: 700; background: var(--panel-2, #f3f2f1); box-s
 .bgfollow .flist { margin-top: 6px; }
 .bgtools { margin: 8px 0 12px; }
 @media (max-width: 600px) { .bgfollow dl { grid-template-columns: 1fr; } .bgfollow dt { margin-top: 4px; } }
+/* trainer Share links window */
+.sharelinks .slrow { display: grid; gap: 6px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.sharelinks .slurl { display: flex; gap: 6px; }
+.sharelinks .slurl input { flex: 1; min-width: 0; font: 13px var(--mono); }
+.sharelinks .slmsg { width: 100%; font: 13px/1.45 var(--ui); resize: vertical; }

@@ -2,6 +2,15 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v53",
+      "student": [
+        "Links from your trainer now open the right page: if you are not signed in, sign in and the lab takes you straight there."
+      ],
+      "trainer": [
+        "New Share links button (trainer board bar and Teams page): copy the Project Build Guide link, the Team project link (each student lands on their OWN team and project), and a ready message for the group chat or Google Classroom."
+      ]
+    },
+    {
       "v": "dal3-lab-v52",
       "student": [
         "Project Build Guide (Days 9–11): each video now says which guide, start file and files it uses. Download the demo files at the top, and the Demo B start file if you skipped Demo A."
