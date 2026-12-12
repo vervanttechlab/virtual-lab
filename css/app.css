@@ -1217,3 +1217,6 @@ table.grid td.s-t { font-weight: 700; background: var(--panel-2, #f3f2f1); box-s
 
 .boardtable th.sname .sgrade { margin-left: 8px; padding: 2px 8px; min-height: 22px; font-size: 11px; vertical-align: middle; }
 .boardtable th.sname .sgrade svg { width: 12px; height: 12px; }
+
+/* work sent on Messenger, filled with the answer key by the trainer (v59) */
+.note.filledkey { border-left-width: 5px; }
