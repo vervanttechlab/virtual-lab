@@ -329,6 +329,9 @@ function accountMenu() {
 
 // ------------------------------------------------------------------ views
 async function viewLogin() {
+  // a shared link (e.g. #/build or #/team from Google Classroom) opened while signed out: go there after signing in
+  const back = /^#\/(?!login\b)\S/.test(location.hash) ? location.hash : "#/";
+  const goBack = () => { if (location.hash === back) route(); else location.hash = back; };
   const f = el("form", { class: "form signin" });
   f.innerHTML = `
     <h2>Sign in</h2>
@@ -349,7 +352,7 @@ async function viewLogin() {
     if (demoMode()) {
       const name = f.name.value.trim();
       session.set({ id: "demo-" + name.toLowerCase().replace(/\W+/g, "-"), name, demo: true });
-      location.hash = "#/";
+      goBack();
       return;
     }
     btn.disabled = true;
@@ -359,7 +362,7 @@ async function viewLogin() {
       session.set({ id: r.id, name: r.name, token: r.token, section: r.section });
       if (r.config) store.set(`dal3_cfg_${r.id}`, { ...r.config, at: Date.now(), fromLogin: true });   // Home opens without another round trip
       queue.flush();
-      location.hash = "#/";
+      goBack();
     } catch (err) {
       toast(err.message, "bad");
       btn.disabled = false;
@@ -2101,7 +2104,7 @@ async function viewTrainer() {
   const teamsBtn = el("a", { class: "btn small", href: "#/trainer/teams", title: "Make student teams, read their team chats" }, icon("users"), "Teams");
   // the everyday buttons stay in the bar; the rest go under "More" (one row, also on phones)
   const more = menuButton("More", [videoBtn, linksBtn, exportBtn, gradesBtn, settings, logout]);
-  shell("Trainer board", "#/", el("div", { class: "boardbar" }, daySel, live, el("div", { class: "grow" }), queueBtn, teamsBtn, more),
+  shell("Trainer board", "#/", el("div", { class: "boardbar" }, daySel, live, el("div", { class: "grow" }), queueBtn, teamsBtn, shareLinksBtn(), more),
     toggles, table, legendBox, { __cls: "page work" });
   let data = null;
   settings.addEventListener("click", trainerSettings);
@@ -2471,6 +2474,57 @@ function menuButton(label, items) {
 }
 
 // ------------------------------------------------------------------ trainer: Teams (make teams, read and write in their chats)
+// ---- links the trainer pastes in Google Classroom / the group chat. #/team opens the signed-in student's OWN team (and
+// project), so one link serves every team; a signed-out student signs in first and then lands on the linked page.
+const appBase = () => location.origin + location.pathname.replace(/index\.html$/, "");
+async function copyText(text) {
+  try { await navigator.clipboard.writeText(text); return true; } catch { /* old browser or no permission: fall back */ }
+  const ta = el("textarea", { style: "position:fixed;top:-1000px" }, text);
+  document.body.append(ta); ta.select();
+  let ok = false; try { ok = document.execCommand("copy"); } catch { ok = false; }
+  ta.remove();
+  return ok;
+}
+function shareLinksBtn() {
+  const b = el("button", { class: "btn small", type: "button", title: "Links for Google Classroom and the group chat: Project Build Guide and each team's project" }, icon("users"), "Share links");
+  b.addEventListener("click", shareLinks);
+  return b;
+}
+function shareLinks() {
+  const guide = appBase() + "#/build", team = appBase() + "#/team";
+  const msg = [
+    "📘 Days 9–11 · Project Build Guide",
+    "This is your summary guide in building the project assigned to your team. Watch the 3 demos (Day 9, Day 10 Demo A and Demo B), then do the same steps on your team's data. The files and guides are on the same page.",
+    "▶ " + guide,
+    "",
+    "👥 Your team project",
+    "This link opens YOUR team's project: the brief, the data package and your team chat. Sign in with your Student ID and PIN if asked.",
+    "▶ " + team,
+    "",
+    "Use a PC to follow along (VS Code + Power BI Desktop). On a phone you can watch the videos and plan with your team.",
+  ].join("\n");
+  const copyBtn = (text, label = "Copy") => {
+    const b = el("button", { class: "btn small primary", type: "button" }, label);
+    b.addEventListener("click", async () => {
+      const ok = await copyText(text);
+      toast(ok ? "Copied. Paste it in Google Classroom or the group chat." : "Could not copy. Select the text and copy it yourself.", ok ? "good" : "bad");
+      if (ok) { b.textContent = "Copied ✓"; setTimeout(() => { b.textContent = label; }, 2000); }
+    });
+    return b;
+  };
+  const row = (title, sub, url) => el("div", { class: "slrow" },
+    el("div", { class: "slt" }, el("b", {}, title), el("div", { class: "small muted" }, sub)),
+    el("div", { class: "slurl" }, el("input", { type: "text", readonly: true, value: url, onfocus: (e) => e.target.select() }), copyBtn(url)));
+  const box = el("div", { class: "form sharelinks" },
+    row("Project Build Guide (Days 9–11)", "The 3 demo videos and the files to follow them.", guide),
+    row("Team project", "Each student lands on their OWN team: project brief, data package, team chat. One link for all teams.", team),
+    el("div", { class: "label", style: "padding-top:8px" }, "Message for the group chat"),
+    el("textarea", { readonly: true, rows: 12, class: "slmsg" }, msg),
+    el("div", { class: "actions" }, copyBtn(msg, "Copy the message")),
+    el("p", { class: "hint" }, "A student who is not signed in sees Sign in first, then the linked page opens. A student who is not in a team yet sees a note saying so."));
+  modal("Share links", box, { wide: true });
+}
+
 async function viewTeams() {
   if (!trainer.get()) return trainerLogin();
   let data = { roster: [], teams: [] }, q = "", onlyFree = false;
@@ -2482,7 +2536,7 @@ async function viewTeams() {
   shell("Trainer board › Teams", "#/trainer",
     el("div", { class: "pagehead" }, el("div", { class: "kicker" }, "Trainer"), el("h2", {}, "Teams"),
       el("div", { class: "meta" }, "Put students in teams. Each team gets its own chat (you can read and write in every team's chat), and members can share submitted work with each other.")),
-    el("div", { class: "toolrow" }, newBtn, autoBtn, refreshBtn), body, { __cls: "page narrow wide" });
+    el("div", { class: "toolrow" }, newBtn, autoBtn, refreshBtn, shareLinksBtn()), body, { __cls: "page narrow wide" });
   const teamOf = (id) => data.teams.find((t) => t.members.some((m) => m.toUpperCase() === id.toUpperCase()));
   const nameOf = (id) => (data.roster.find((r) => r.id.toUpperCase() === id.toUpperCase()) || { name: id }).name;
   let projects = [];
