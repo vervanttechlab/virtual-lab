@@ -6,6 +6,7 @@ import { SheetUI } from "./grid.js";
 import { buildSubmissionFile, downloadBlob } from "./export.js";
 import { VIDEOS, embedUrl, driveId } from "./videos.js";
 import { BUILD_VIDEOS } from "./buildguide.js";
+import { viewPostTest, viewPostBoard } from "./posttest.js";
 import { el, esc, modal, toast, store, sha, timeAgo, icon } from "./ui.js";
 import { loadSql, runSql, fingerprintOf, sqlEditor, schemaPanel, insertAtCursor, resultTable, downloadCsv } from "./sqllab.js";
 
@@ -410,6 +411,13 @@ async function viewHome() {
         el("h2", {}, `Welcome, ${(session.get().name || "").split(" ")[0] || "trainee"}`),
         el("div", { class: "meta" }, cfg.offline ? "Offline. Keep working: answers are sent when the connection returns." :
           "Activities appear as your trainer opens them.")),
+      (() => {                                                   // the post-test, while the trainer has it open
+        const pt = cfg.enabled && cfg.enabled.post && cfg.enabled.post.test, done = cfg.results && cfg.results.post && cfg.results.post.test;
+        if (!pt && !done) return "";
+        return el("a", { class: "ptcard" + (done ? " done" : ""), href: "#/posttest" }, el("span", { class: "k" }, "POST-TEST"),
+          el("span", {}, el("b", {}, done ? `Submitted: ${done.auto} / ${done.autoMax}` : "The post-test is open"),
+            done ? "" : " · 50 questions · 60 minutes · camera required"), el("span", { class: "go" }, done ? "View" : "Start", icon("chev")));
+      })(),
       (() => {
         const ng = demoMode() ? [] : newGrades(cfg);
         return ng.length ? el("a", { class: "newgrades", href: "#/progress" }, el("span", { class: "dot" }),
@@ -2108,11 +2116,12 @@ async function viewTrainer() {
   const logout = el("button", { class: "btn small", type: "button", title: "Log out of the trainer board on this browser" }, icon("logout"), "Log out");
   logout.addEventListener("click", trainerLogout);
   const teamsBtn = el("a", { class: "btn small", href: "#/trainer/teams", title: "Make student teams, read their team chats" }, icon("users"), "Teams");
+  const postBtn = el("a", { class: "btn small", href: "#/trainer/posttest", title: "Open the post-test, watch it live: scores, rule breaks, camera photos" }, "Post-test");
   // the everyday buttons stay in the bar; the rest go under "More" (one row, also on phones)
   const fillBtn = el("button", { class: "btn small", type: "button", title: "Put the answer key in the work you graded with the Grade button (sent on Messenger)" }, "Fill the graded work");
   const more = menuButton("More", [videoBtn, linksBtn, exportBtn, gradesBtn, fillBtn, settings, logout]);
   const gradeAllBtn = el("button", { class: "btn small", type: "button", title: "Grade every submission of this day that is waiting, in one click: same % as the auto score, full points when there is no auto score" }, "Grade all");
-  shell("Trainer board", "#/", el("div", { class: "boardbar" }, daySel, live, el("div", { class: "grow" }), queueBtn, gradeAllBtn, teamsBtn, shareLinksBtn(), more),
+  shell("Trainer board", "#/", el("div", { class: "boardbar" }, daySel, live, el("div", { class: "grow" }), queueBtn, gradeAllBtn, teamsBtn, postBtn, shareLinksBtn(), more),
     toggles, table, legendBox, { __cls: "page work" });
   let data = null;
   settings.addEventListener("click", trainerSettings);
@@ -3131,7 +3140,7 @@ async function exportGrades(data) {
     head.push(`D${d.day} Quiz`); maxRow.push(d.quiz.items.length); cols.push({ tag: d.tag, id: "quiz" });
     head.push(`Day ${d.day} total`); maxRow.push(d.activities.reduce((s, a) => s + a.points, 0) + d.quiz.items.length); cols.push({ tag: d.tag, total: true });
   }
-  head.push("Grand total", "Waiting for grade"); maxRow.push(maxRow.slice(2).filter((_, i) => cols[i].total).reduce((s, v) => s + Number(v), 0), "");
+  head.push("Grand total", "Waiting for grade", "Post-test"); maxRow.push(maxRow.slice(2).filter((_, i) => cols[i].total).reduce((s, v) => s + Number(v), 0), "", 50);
   const sub = indexBy(data.subs, (s) => `${s.id}|${s.day}|${s.act}`);
   const lines = [head.map(q).join(","), maxRow.map(q).join(",")];
   for (const st of data.roster) {
@@ -3146,7 +3155,8 @@ async function exportGrades(data) {
       dayTot += v;
       row.push(round(v));
     }
-    row.push(round(grand), waiting);
+    const pt = sub[`${st.id}|post|test`];                       // the post-test (its own column, not in the grand total)
+    row.push(round(grand), waiting, pt ? Number(pt.auto || 0) : "");
     lines.push(row.map(q).join(","));
   }
   const a = el("a", { href: URL.createObjectURL(new Blob(["﻿" + lines.join("\r\n")], { type: "text/csv" })),
@@ -3193,6 +3203,7 @@ async function route_() {
   const h = location.hash.replace(/^#\/?/, "").split("/");
   try {
     if (h[0] === "trainer" && h[1] === "teams") return await viewTeams();
+    if (h[0] === "trainer" && h[1] === "posttest") return trainer.get() ? await viewPostBoard({ shell, el, trainerCall, toast, modal, onLeave }) : trainerLogin();
     if (h[0] === "trainer") return await viewTrainer();
     if (!session.get()) return await viewLogin();
     if (h[0] === "day") return await viewDay(Number(h[1]));
@@ -3206,6 +3217,7 @@ async function route_() {
     if (h[0] === "login") return await viewLogin();
     if (h[0] === "progress") return await viewProgress();
     if (h[0] === "build") return viewBuild();
+    if (h[0] === "posttest") return await viewPostTest({ app, el, call, toast, session, onLeave });   // asks the server itself: never re-rendered mid-test
     return await viewHome();
   } catch (e) {
     console.error(e);
@@ -3235,7 +3247,7 @@ function updateNotes(versions) {
 }
 let updateOpen = false;
 async function showUpdate() {
-  if (updateOpen) return;
+  if (updateOpen || window.__dal3Exam) return;                 // never during the post-test
   updateOpen = true;
   const { list, newest } = updateNotes(await whatsNew());
   const trainerView = isTrainerView(), working = /^#\/(act|sheet|sql|quiz)\//.test(location.hash);

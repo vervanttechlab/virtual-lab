@@ -2,6 +2,16 @@
   "_how": "Newest first. When sw.js VERSION changes, add an entry with the SAME v. 'student' items are shown to students in the update window, 'trainer' items on the trainer board. Leave a list empty if that side has nothing new (they then see 'Small fixes and improvements').",
   "versions": [
     {
+      "v": "dal3-lab-v60",
+      "student": [
+        "Post-test: when your trainer opens it, a card appears on Home. It has 50 questions and 60 minutes, and your camera must stay on. It runs in full screen. Leaving the page, Print Screen and leaving full screen are rule breaks: after 2 warnings, the 3rd submits your test."
+      ],
+      "trainer": [
+        "Post-test page (board › Post-test): open or close the 50-item post-test (Days 1–11) and watch it live. You see each student's status, score, rule breaks and camera photos, can allow a retake for one student, and can download the results as CSV.",
+        "The questions and the key stay on the class server. Needs Code.gs, PostTest.gs and PostTestServer.gs in Apps Script, and permission for Google Drive (for the photos)."
+      ]
+    },
+    {
       "v": "dal3-lab-v59",
       "student": [
         "An activity you sent on Messenger now shows the answer key that your trainer filled in for your record, marked 'Answer key, filled by trainer'."
