@@ -1220,3 +1220,54 @@ table.grid td.s-t { font-weight: 700; background: var(--panel-2, #f3f2f1); box-s
 
 /* work sent on Messenger, filled with the answer key by the trainer (v59) */
 .note.filledkey { border-left-width: 5px; }
+
+/* ---- post-test (v60) */
+.ptcard { display: flex; align-items: center; gap: 12px; padding: 12px 14px; margin-bottom: 12px; border-radius: 10px; background: #1F4E79; color: #fff; text-decoration: none; }
+.ptcard .k { font: 700 11px/1 ui-monospace, monospace; letter-spacing: .08em; background: rgba(255,255,255,.18); padding: 4px 6px; border-radius: 4px; }
+.ptcard .go { margin-left: auto; display: flex; align-items: center; gap: 4px; font-weight: 600; }
+.ptcard.done { background: var(--panel, #f4f6f8); color: inherit; border: 1px solid var(--line, #d9dee3); }
+.ptrules ol { margin: 0; padding-left: 20px; line-height: 1.6; }
+.ptcamwrap { display: flex; align-items: center; gap: 12px; margin: 12px 0; }
+.ptcam { width: 220px; aspect-ratio: 4 / 3; background: #111; border-radius: 8px; object-fit: cover; transform: scaleX(-1); }
+.ptcam.small { width: 96px; border-radius: 6px; }
+.ptchecks { list-style: none; padding: 0; margin: 8px 0 12px; }
+.ptchecks li { padding: 4px 0; }
+.ptchecks li.ok b { color: #1e7e34; } .ptchecks li.bad b { color: #c0392b; } .ptchecks li.na b { color: #888; }
+.ptchecks li.bad { color: #c0392b; font-weight: 600; }
+.ptconsent { display: block; margin: 10px 0 14px; line-height: 1.5; }
+.ptdone { text-align: center; padding: 30px 10px; }
+.ptscore { font-size: 48px; font-weight: 800; margin: 12px 0; }
+body.ptlock, body.ptlock * { -webkit-user-select: none !important; user-select: none !important; -webkit-touch-callout: none !important; }
+@media print { body.ptlock * { display: none !important; } }
+.ptexam { position: fixed; inset: 0; z-index: 900; background: var(--bg, #fff); display: flex; flex-direction: column; }
+.ptbar { display: flex; align-items: center; gap: 14px; padding: 8px 14px; background: #1F4E79; color: #fff; flex-wrap: wrap; }
+.ptbar .grow, .ptnav .grow { flex: 1; }
+.pttime { font: 700 22px/1 ui-monospace, monospace; }
+.pttime.low { color: #ffd166; }
+.ptwarn.on { background: #c0392b; padding: 3px 8px; border-radius: 4px; font-weight: 700; font-size: 13px; }
+.ptcount { font-size: 13px; opacity: .9; }
+.ptbody { position: relative; flex: 1; overflow: auto; padding: 20px; max-width: 900px; width: 100%; margin: 0 auto; }
+.ptwater { position: absolute; inset: 0; overflow: hidden; pointer-events: none; opacity: .07; transform: rotate(-18deg) scale(1.3); font: 700 18px/2.4 sans-serif; white-space: nowrap; z-index: 0; }
+.ptq, .ptnav, .ptgrid { position: relative; z-index: 1; }
+.ptqn { font-size: 13px; color: #666; margin-bottom: 6px; }
+.ptqt { font-size: 19px; font-weight: 600; line-height: 1.45; margin-bottom: 16px; }
+.ptopts { display: grid; gap: 10px; }
+.ptopt { display: flex; gap: 12px; align-items: flex-start; text-align: left; padding: 12px 14px; border: 2px solid var(--line, #d9dee3); border-radius: 10px; background: var(--bg, #fff); font-size: 16px; cursor: pointer; color: inherit; }
+.ptopt .k { font-weight: 800; color: #1F4E79; min-width: 18px; }
+.ptopt.sel { border-color: #1F4E79; background: #e8f0f8; }
+.ptnav { display: flex; gap: 10px; margin: 20px 0 14px; }
+.ptgrid { display: flex; flex-wrap: wrap; gap: 6px; }
+.ptdot { width: 36px; height: 32px; border-radius: 6px; border: 1px solid var(--line, #d9dee3); background: var(--bg, #fff); font-size: 13px; cursor: pointer; color: inherit; }
+.ptdot.done { background: #1F4E79; color: #fff; border-color: #1F4E79; }
+.ptdot.cur { outline: 3px solid #f0a500; }
+.ptexam.blurred .ptbody { filter: blur(14px); }
+.ptveil[hidden] { display: none; }
+.ptveil { position: absolute; inset: 0; z-index: 950; background: rgba(20, 30, 45, .96); display: flex; align-items: center; justify-content: center; padding: 20px; }
+.ptmsg { background: #fff; color: #222; border-radius: 12px; padding: 22px 24px; max-width: 480px; width: 100%; }
+.ptmsg.bad { border-top: 6px solid #c0392b; }
+.ptmsg h3 { margin-top: 0; }
+.pttable { width: 100%; border-collapse: collapse; font-size: 14px; }
+.pttable th, .pttable td { padding: 8px; border-bottom: 1px solid var(--line, #e3e6ea); text-align: left; vertical-align: top; }
+.pttable td.num { font-weight: 700; white-space: nowrap; }
+.pttable td.ptv.warn { color: #b7791f; font-weight: 700; } .pttable td.ptv.bad { color: #c0392b; font-weight: 700; }
+.pttable td .btn { margin: 0 4px 4px 0; }
